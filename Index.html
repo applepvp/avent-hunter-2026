@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avent Hunter 2026</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg:#10131c; --panel:#191e2b; --border:#2b3345;
+  --text:#f4f5fa; --muted:#9ba5b8; --accent:#e5a83b;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
+header{padding:28px 5%;background:#191e2b;border-bottom:1px solid var(--border)}
+h1{margin:0;font-size:28px}
+h1 span{color:var(--accent)}
+header p{color:var(--muted);margin-bottom:0}
+main{max-width:1200px;margin:auto;padding:25px 18px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:24px}
+.stat,.filters,.contest{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:17px}
+.stat strong{font-size:27px;color:var(--accent);display:block}
+.stat small{color:var(--muted)}
+.filters{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:18px}
+input,select{width:100%;padding:13px;border-radius:8px;border:1px solid var(--border);background:#10131c;color:white}
+#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.contest h3{margin:10px 0;line-height:1.4}
+.contest p{color:var(--muted);font-size:13px;line-height:1.5}
+.tag{display:inline-block;background:#343044;color:#f1c875;padding:5px 9px;border-radius:20px;font-size:11px}
+.score{float:right;color:var(--accent);font-weight:bold}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+button,.open{border:0;border-radius:7px;padding:9px 12px;cursor:pointer;text-decoration:none;font-size:12px}
+.open{background:var(--accent);color:#171717}
+button{background:#343e53;color:white}
+button.active{background:#267b59}
+.empty{color:var(--muted);padding:30px;text-align:center;grid-column:1/-1}
+footer{padding:25px;text-align:center;color:var(--muted);font-size:12px}
+@media(max-width:550px){.stats{grid-template-columns:1fr}.filters{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<h1>🎄 AVENT <span>HUNTER</span> 2026</h1>
+<p>Ton radar personnel des jeux concours et calendriers de l'Avent.</p>
+</header>
+<main>
+<section class="stats">
+<div class="stat"><strong id="total">–</strong><small>Concours détectés</small></div>
+<div class="stat"><strong id="high">–</strong><small>Scores prioritaires (50+)</small></div>
+<div class="stat"><strong id="saved">0</strong><small>Concours sauvegardés</small></div>
+</section>
+<section class="filters">
+<input id="search" placeholder="🔎 Rechercher un concours..." oninput="render()">
+<select id="category" onchange="render()">
+<option value="">Toutes les catégories</option>
+<option>High-tech</option>
+<option>Argent et bons d'achat</option>
+<option>Voyages et séjours</option>
+<option>Électroménager</option>
+<option>Jeux vidéo</option>
+<option>Autres</option>
+</select>
+</section>
+<div id="list"><div class="empty">Chargement des concours...</div></div>
+</main>
+<footer>
+Avent Hunter 2026 · Détection automatique des sources publiques ·
+Actualisation des données après chaque scan
+</footer>
+<script>
+let contests=[];
+let saved=JSON.parse(localStorage.getItem("ah_saved")||"[]");
+
+function esc(value){
+ return String(value??"").replace(/[&<>"']/g,c=>({
+ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+ })[c]);
+}
+function safeUrl(value){
+ try{
+  const u=new URL(value);
+  return ["http:","https:"].includes(u.protocol)?u.href:"#";
+ }catch{return "#";}
+}
+function updateStats(){
+ document.getElementById("total").textContent=contests.length;
+ document.getElementById("high").textContent=contests.filter(x=>(x.score||0)>=50).length;
+ document.getElementById("saved").textContent=saved.length;
+}
+function toggleSaved(id){
+ saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];
+ localStorage.setItem("ah_saved",JSON.stringify(saved));
+ render();
+}
+function render(){
+ const q=document.getElementById("search").value.toLowerCase();
+ const cat=document.getElementById("category").value;
+ const filtered=contests.filter(x=>
+  (!cat||x.category===cat)&&
+  ((x.title||"")+" "+(x.description||"")).toLowerCase().includes(q)
+ );
+ const list=document.getElementById("list");
+ if(!filtered.length){
+  list.innerHTML='<div class="empty">Aucun concours correspondant.</div>';
+  return;
+ }
+ list.innerHTML=filtered.map(x=>{
+  const id=esc(x.id||x.url);
+  const isSaved=saved.includes(x.id||x.url);
+  return `<article class="contest">
+   <span class="tag">${esc(x.category||"Autres")}</span>
+   <span class="score">${Number(x.score)||0}/100</span>
+   <h3>${esc(x.title)}</h3>
+   <p>${esc(x.description||"Aucune description disponible").slice(0,240)}</p>
+   <p>Source : ${esc(x.source||"Inconnue")}<br>
+   Détecté : ${esc(x.found_at||"Date inconnue").slice(0,10)}</p>
+   <div class="actions">
+    <a class="open" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">Voir le concours ↗</a>
+    <button class="${isSaved?"active":""}" onclick="toggleSaved('${id.replace(/'/g,"&#39;")}')">${isSaved?"★ Sauvegardé":"☆ Sauvegarder"}</button>
+   </div>
+  </article>`;
+ }).join("");
+}
+async function load(){
+ try{
+  const response=await fetch("data/contests.json?refresh="+Date.now());
+  if(!response.ok)throw Error("Fichier indisponible");
+  const data=await response.json();
+  if(!Array.isArray(data))throw Error("Format incorrect");
+  contests=data;
+  updateStats();
+  render();
+ }catch(e){
+  document.getElementById("list").innerHTML=
+  '<div class="empty">Impossible de charger les concours. Réessaie dans quelques instants.</div>';
+ }
+}
+load();
+</script>
+</body>
+</html>
