@@ -1,0 +1,30 @@
+
+{
+  "scan_interval_hours": 4,
+  "max_results": 300,
+  "sources": {
+    "google_news": true,
+    "bing_news": true,
+    "reddit": true
+  },
+  "search_queries": [
+    "calendrier de l'avent concours 2026",
+    "concours Instagram décembre 2026",
+    "jeu concours Instagram décembre 2026",
+    "concours gagner iPhone 2026",
+    "concours gagner voyage 2026",
+    "concours gagner argent 2026",
+    "concours high tech décembre 2026",
+    "concours bons d'achat décembre 2026",
+    "concours électroménager décembre 2026",
+    "site:instagram.com/p/ concours calendrier avent 2026"
+  ],
+  "categories": [
+    "High-tech",
+    "Argent et bons d'achat",
+    "Voyages et séjours",
+    "Électroménager",
+    "Jeux vidéo",
+    "Autres"
+  ]
+}
