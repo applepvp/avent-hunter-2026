@@ -21,6 +21,32 @@ HEADERS = {
 
 MIN_INTEREST_SCORE = 75
 
+# Bonus de pertinence : ce sont des points de classement, pas des chances de gagner.
+LOCAL_BONUSES = {
+    "local_city": 30,
+    "local_business": 20,
+    "coffee_specialist": 25,
+    "gift_card": 15
+}
+
+LOCAL_BUSINESS_KEYWORDS = [
+    "restaurant", "mcdonald", "fast-food", "fast food",
+    "torréfacteur", "torrefacteur", "coffee shop", "café", "cafe",
+    "magasin indépendant", "commerce local", "boutique", "artisan",
+    "commerçant", "commerce", "boulangerie", "pâtisserie",
+    "librairie", "fleuriste", "épicerie", "garage", "concessionnaire"
+]
+
+COFFEE_KEYWORDS = [
+    "café", "cafe", "coffee", "torréfacteur", "torrefacteur",
+    "café en grains", "coffee shop", "brûlerie", "brulerie"
+]
+
+GIFT_CARD_KEYWORDS = [
+    "carte cadeau", "bon cadeau", "bon d'achat", "chèque cadeau",
+    "cheque cadeau", "gift card", "voucher"
+]
+
 CATEGORIES = {
     "High-tech": [
         "iphone", "samsung", "ordinateur", "pc", "console",
@@ -224,11 +250,34 @@ def competition_analysis(participants, winners):
     return result
 
 
-def interest_score(base, comments=None, winners=None):
+def contextual_bonus(text, config):
+    """
+    Bonus de pertinence géographique et thématique.
+    Ne mesure jamais les chances de gagner ni le nombre de participants.
+    """
+    lower = (text or "").lower()
+    cities = config.get("local_cities", [])
+
+    local_city = any(city.lower() in lower for city in cities)
+    local_business = any(word in lower for word in LOCAL_BUSINESS_KEYWORDS)
+    coffee_specialist = any(word in lower for word in COFFEE_KEYWORDS)
+    gift_card = any(word in lower for word in GIFT_CARD_KEYWORDS)
+
+    details = {
+        "local_city": LOCAL_BONUSES["local_city"] if local_city else 0,
+        "local_business": LOCAL_BONUSES["local_business"] if local_city and local_business else 0,
+        "coffee_specialist": LOCAL_BONUSES["coffee_specialist"] if coffee_specialist else 0,
+        "gift_card": LOCAL_BONUSES["gift_card"] if gift_card else 0
+    }
+
+    return details, sum(details.values())
+
+
+def interest_score(base, comments=None, winners=None, bonus=0):
     """
     Le score d'intérêt est indépendant de la probabilité de gagner.
     """
-    return min(100, max(0, int(base or 0)))
+    return min(100, max(0, int(base or 0) + int(bonus or 0)))
 
 
 def assign_priority(contest):
@@ -251,7 +300,8 @@ def assign_priority(contest):
     return "Sous les seuils", 3
 
 
-def parse_feed(content, source):
+def parse_feed(content, source, config=None):
+    config = config or {}
     root = ET.fromstring(content)
 
     entries = root.findall(".//item")
@@ -306,7 +356,8 @@ def parse_feed(content, source):
         analysis = competition_analysis(participants, winners)
 
         base = basic_score(text)
-        score = interest_score(base, comments, winners)
+        bonus_details, bonus_total = contextual_bonus(text, config)
+        score = interest_score(base, comments, winners, bonus_total)
 
         contest = {
             "id": hashlib.sha256(
@@ -322,6 +373,8 @@ def parse_feed(content, source):
 
             "score": base,
             "interest_score": score,
+            "context_bonus": bonus_total,
+            "context_bonus_details": bonus_details,
 
             "comments_count": comments,
             "winners_count": winners,
@@ -395,7 +448,7 @@ def main():
             try:
                 content = fetch(url)
 
-                for item in parse_feed(content, source):
+                for item in parse_feed(content, source, config):
                     if item["url"] not in by_url:
                         by_url[item["url"]] = item
                         found += 1
@@ -416,9 +469,13 @@ def main():
         analysis = competition_analysis(participants, winners)
 
         base = item.get("score", 0) or 0
+        text = (item.get("title", "") + " " + item.get("description", ""))
+        bonus_details, bonus_total = contextual_bonus(text, config)
 
+        item["context_bonus"] = bonus_total
+        item["context_bonus_details"] = bonus_details
         item["interest_score"] = interest_score(
-            base, comments, winners
+            base, comments, winners, bonus_total
         )
 
         item["competition_level"] = analysis["competition_level"]
