@@ -598,6 +598,7 @@ def scrape_jcg_pages(config):
                 results.append(item)
         except Exception as error:
             print(f"[JCG] Échec {page_url}: {error}")
+        time.sleep(1)
 
     # Convertit les résultats dans le même format que les flux RSS.
     if not results:
