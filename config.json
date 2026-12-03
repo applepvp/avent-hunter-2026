@@ -1,14 +1,11 @@
-
 {
   "scan_interval_hours": 4,
   "max_results": 500,
-
   "sources": {
     "google_news": true,
     "bing_news": true,
     "reddit": true
   },
-
   "local_cities": [
     "Tarbes",
     "Saint-Gaudens",
@@ -20,7 +17,6 @@
     "Souillac",
     "Gaillac"
   ],
-
   "local_business_types": [
     "restaurant",
     "McDonald's",
@@ -33,7 +29,6 @@
     "concessionnaire",
     "artisan"
   ],
-
   "national_specialties": [
     "torréfacteur France jeu concours",
     "concours café en grains France",
@@ -42,7 +37,6 @@
     "concours coffret dégustation café",
     "giveaway coffee France"
   ],
-
   "search_queries": [
     "jeux concours France à gagner",
     "concours Instagram France",
@@ -64,7 +58,6 @@
     "concours gagner week-end hôtel",
     "concours gagner vélo électrique",
     "concours gagner produits gratuitement",
-
     "jeu concours restaurant Tarbes",
     "jeu concours commerce magasin Tarbes",
     "jeu concours restaurant Saint-Gaudens",
@@ -83,7 +76,6 @@
     "jeu concours commerce magasin Souillac",
     "jeu concours restaurant Gaillac",
     "jeu concours commerce magasin Gaillac",
-
     "jeu concours McDonald's France restaurant local",
     "concours torréfacteur café artisanal France",
     "jeu concours boutique café indépendant",
@@ -91,7 +83,6 @@
     "jeu concours coffee shop France",
     "concours café artisanal abonnement France"
   ],
-
   "categories": [
     "High-tech",
     "Argent et bons d'achat",
@@ -99,5 +90,7 @@
     "Électroménager",
     "Jeux vidéo",
     "Autres"
-  ]
+  ],
+  "local_radius_km": 50,
+  "minimum_local_prize_eur": 50
 }
