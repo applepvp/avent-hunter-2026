@@ -270,12 +270,12 @@ def extract_prize_value(text):
     """Repère une valeur de lot explicitement annoncée en euros."""
     values = []
     patterns = [
-        r"(?:valeur|d'une valeur|d’une valeur|pour une valeur de|estimé à|estimée à)\\s*(?:de)?\\s*([\\d\\s.,]+)\\s*(?:€|euros?)",
-        r"([\\d\\s.,]+)\\s*(?:€|euros?)\\s*(?:de lots?|de cadeaux?)?"
+        r"(?:valeur|d'une valeur|d’une valeur|pour une valeur de|estimé à|estimée à)\s*(?:de)?\s*([\d\s.,]+)\s*(?:€|euros?)",
+        r"([\d\s.,]+)\s*(?:€|euros?)\s*(?:de lots?|de cadeaux?)?"
     ]
     for pattern in patterns:
         for match in re.finditer(pattern, text or "", re.IGNORECASE):
-            raw = match.group(1).replace(" ", "").replace("\\u00a0", "").replace(",", ".")
+            raw = match.group(1).replace(" ", "").replace("\u00a0", "").replace(",", ".")
             try:
                 value = float(raw)
                 if 1 <= value <= 100000:
@@ -288,9 +288,9 @@ def extract_prize_value(text):
 def extract_location_candidates(text):
     """Extrait quelques noms de lieux explicitement introduits dans le texte."""
     pattern = (
-        r"\\b(?:à|a|près de|proche de|situé à|située à|basé à|basée à|"
-        r"se trouve à|dans la commune de|dans la ville de)\\s+"
-        r"([A-ZÀ-ÖØ-Þ][\\wÀ-ÿ'’.-]*(?:\\s+[A-ZÀ-ÖØ-Þ][\\wÀ-ÿ'’.-]*){0,3})"
+        r"\b(?:à|a|près de|proche de|situé à|située à|basé à|basée à|"
+        r"se trouve à|dans la commune de|dans la ville de)\s+"
+        r"([A-ZÀ-ÖØ-Þ][\wÀ-ÿ'’.-]*(?:\s+[A-ZÀ-ÖØ-Þ][\wÀ-ÿ'’.-]*){0,3})"
     )
     candidates = []
     for match in re.finditer(pattern, text or ""):
