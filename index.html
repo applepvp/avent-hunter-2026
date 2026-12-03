@@ -35,7 +35,7 @@ main{max-width:1300px;margin:auto;padding:25px 18px}
 
 .stats{
   display:grid;
-  grid-template-columns:repeat(4,1fr);
+  grid-template-columns:repeat(5,1fr);
   gap:12px;
   margin-bottom:24px
 }
@@ -215,13 +215,20 @@ footer{
     <small>Priorité 2 : 1 à 5 %</small>
   </div>
   <div class="stat">
+    <strong id="local">0</strong>
+    <small>Concours locaux ≥ 50 €</small>
+  </div>
+  <div class="stat">
     <strong id="saved">0</strong>
     <small>Favoris sauvegardés</small>
   </div>
 </section>
 
 <section class="tabs">
-  <button class="tab p1 active" data-tab="1">
+  <button class="tab active" data-tab="all">
+    📋 Tous les concours
+  </button>
+  <button class="tab p1" data-tab="1">
     🟢 Priorité 1 · Plus de 5 %
   </button>
   <button class="tab p2" data-tab="2">
@@ -272,7 +279,7 @@ footer{
 
 <script>
 let contests = [];
-let currentTab = "1";
+let currentTab = "all";
 
 let saved = JSON.parse(localStorage.getItem("ah_saved") || "[]");
 
@@ -349,6 +356,8 @@ function updateStats(){
     contests.filter(x => getPriority(x) === 2).length;
 
   document.getElementById("saved").textContent = saved.length;
+  document.getElementById("local").textContent =
+    contests.filter(x => x.local_eligible === true).length;
 }
 
 function toggleSaved(id){
@@ -379,8 +388,10 @@ function render(){
     const id = String(x.id || x.url || "");
 
     const tabMatch = currentTab === "saved"
-      ? saved.includes(id) && priority !== 0
-      : priority === Number(currentTab);
+      ? saved.includes(id)
+      : currentTab === "all"
+        ? true
+        : priority === Number(currentTab);
 
     const categoryMatch = !cat || x.category === cat;
 
@@ -415,7 +426,9 @@ function render(){
   if(!filtered.length){
     const message = currentTab === "saved"
       ? "Aucun favori correspondant. Ajoute des concours avec le bouton ☆ Sauvegarder."
-      : "Aucun concours ne correspond à cette priorité pour le moment. Le scanner ajoutera les nouveaux résultats lors de ses prochains passages.";
+      : currentTab === "all"
+        ? "Aucun concours détecté pour le moment."
+        : "Aucun concours ne correspond à cette priorité pour le moment. Les concours sans statistiques restent visibles dans l'onglet Tous les concours.";
 
     list.innerHTML = `<div class="empty">${message}</div>`;
     return;
@@ -440,11 +453,19 @@ function render(){
 
     const priorityLabel = priority === 1
       ? "🟢 PRIORITÉ 1 · Plus de 5 %"
-      : "🟡 PRIORITÉ 2 · 1 à 5 %";
+      : priority === 2
+        ? "🟡 PRIORITÉ 2 · 1 à 5 %"
+        : (getScore(x) >= 75 ? "⚪ Probabilité inconnue" : "⚪ Score d'intérêt inférieur à 75");
 
     const reliability = x.statistics_reliable === true
       ? "Chiffres annoncés dans la source · probabilité indicative"
       : "Statistiques non confirmées";
+    const localInfo = x.local_eligible === true
+      ? `<p class="good"><strong>📍 Concours local · ${esc(x.local_distance_km)} km de ${esc(x.local_reference_city)}</strong></p>`
+      : "";
+    const prizeInfo = number(x.prize_value_eur) !== null
+      ? `<p>Valeur du lot détectée : <strong>${number(x.prize_value_eur).toLocaleString("fr-FR")} €</strong></p>`
+      : "";
 
     return `
     <article class="contest">
@@ -452,9 +473,11 @@ function render(){
       <span class="tag">${esc(x.category || "Autres")}</span>
       <span class="score">${interest}/100</span>
 
-      <div class="priority ${priority === 1 ? "priority1" : "priority2"}">
+      <div class="priority ${priority === 1 ? "priority1" : priority === 2 ? "priority2" : "unknown"}">
         ${priorityLabel}
       </div>
+      ${localInfo}
+      ${prizeInfo}
 
       <h3>${esc(x.title || "Concours sans titre")}</h3>
 
