@@ -27,7 +27,7 @@ MIN_INTEREST_SCORE = 75
 # Coordonnées approximatives des 9 villes de référence.
 LOCAL_CENTERS = {
     "Tarbes": (43.2327, -0.0781),
-    "Saint-Gaudens": (43.1080, -0.7240),
+    "Saint-Gaudens": (43.1080, 0.7240),
     "Toulouse": (43.6045, 1.4440),
     "Agen": (44.2049, 0.6210),
     "Auch": (43.6460, 0.5880),
