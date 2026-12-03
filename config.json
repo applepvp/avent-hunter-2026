@@ -2,11 +2,47 @@
 {
   "scan_interval_hours": 4,
   "max_results": 500,
+
   "sources": {
     "google_news": true,
     "bing_news": true,
     "reddit": true
   },
+
+  "local_cities": [
+    "Tarbes",
+    "Saint-Gaudens",
+    "Toulouse",
+    "Agen",
+    "Auch",
+    "Cahors",
+    "Rocamadour",
+    "Souillac",
+    "Gaillac"
+  ],
+
+  "local_business_types": [
+    "restaurant",
+    "McDonald's",
+    "fast-food",
+    "torréfacteur",
+    "café",
+    "magasin indépendant",
+    "commerce local",
+    "boutique",
+    "concessionnaire",
+    "artisan"
+  ],
+
+  "national_specialties": [
+    "torréfacteur France jeu concours",
+    "concours café en grains France",
+    "jeu concours carte cadeau café",
+    "concours abonnement café",
+    "concours coffret dégustation café",
+    "giveaway coffee France"
+  ],
+
   "search_queries": [
     "jeux concours France à gagner",
     "concours Instagram France",
@@ -27,8 +63,35 @@
     "concours gagner PlayStation Xbox Nintendo",
     "concours gagner week-end hôtel",
     "concours gagner vélo électrique",
-    "concours gagner produits gratuitement"
+    "concours gagner produits gratuitement",
+
+    "jeu concours restaurant Tarbes",
+    "jeu concours commerce magasin Tarbes",
+    "jeu concours restaurant Saint-Gaudens",
+    "jeu concours commerce magasin Saint-Gaudens",
+    "jeu concours restaurant Toulouse",
+    "jeu concours commerce magasin Toulouse",
+    "jeu concours restaurant Agen",
+    "jeu concours commerce magasin Agen",
+    "jeu concours restaurant Auch",
+    "jeu concours commerce magasin Auch",
+    "jeu concours restaurant Cahors",
+    "jeu concours commerce magasin Cahors",
+    "jeu concours restaurant Rocamadour",
+    "jeu concours commerce magasin Rocamadour",
+    "jeu concours restaurant Souillac",
+    "jeu concours commerce magasin Souillac",
+    "jeu concours restaurant Gaillac",
+    "jeu concours commerce magasin Gaillac",
+
+    "jeu concours McDonald's France restaurant local",
+    "concours torréfacteur café artisanal France",
+    "jeu concours boutique café indépendant",
+    "concours carte cadeau torréfacteur",
+    "jeu concours coffee shop France",
+    "concours café artisanal abonnement France"
   ],
+
   "categories": [
     "High-tech",
     "Argent et bons d'achat",
