@@ -99,24 +99,24 @@ for contest in eligible:
     probability = contest.get("theoretical_probability_percent")
     probability_text = f"{probability}%" if probability is not None else "non calculables (statistiques absentes)"
     prize = contest.get("prize_value_eur")
-    prize_text = f"\\n🎁 Valeur détectée : {prize} €" if prize is not None else ""
+    prize_text = f"\n🎁 Valeur détectée : {prize} €" if prize is not None else ""
     local_text = ""
     if contest.get("local_eligible"):
         local_text = (
-            f"\\n📍 Local : {escape(str(contest.get('local_place') or ''))}"
+            f"\n📍 Local : {escape(str(contest.get('local_place') or ''))}"
             f" à {contest.get('local_distance_km')} km de "
             f"{escape(str(contest.get('local_reference_city') or ''))}"
         )
     link = escape(contest.get("url", ""), quote=True)
 
     message = (
-        "🎁 <b>AVENT HUNTER — NOUVEAU CONCOURS</b>\\n\\n"
-        f"<b>{title}</b>\\n"
-        f"📊 Score d'intérêt : {score}/100\\n"
+        "🎁 <b>AVENT HUNTER — NOUVEAU CONCOURS</b>\n\n"
+        f"<b>{title}</b>\n"
+        f"📊 Score d'intérêt : {score}/100\n"
         f"🍀 Chances : {probability_text}"
-        f"{prize_text}{local_text}\\n"
-        f"📁 Catégorie : {category}\\n"
-        f"🔎 Source : {escape(str(contest.get('source', 'Inconnue')))}\\n\\n"
+        f"{prize_text}{local_text}\n"
+        f"📁 Catégorie : {category}\n"
+        f"🔎 Source : {escape(str(contest.get('source', 'Inconnue')))}\n\n"
         f'<a href="{link}">Voir le concours</a>'
     )
 
