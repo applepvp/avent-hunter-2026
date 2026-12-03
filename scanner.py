@@ -551,6 +551,63 @@ def parse_feed(content, source, config=None):
     return results
 
 
+
+
+def scrape_jcg_pages(config):
+    """Importe les concours publics listés par JeuxConcoursGratuits.fr."""
+    pages = config.get("aggregator_pages", [])
+    results = []
+    for page_url in pages:
+        try:
+            html = fetch(page_url).decode("utf-8", errors="replace")
+            matches = list(re.finditer(
+                r'''href=["']([^"']*/concours/[^"']+)["']''',
+                html,
+                re.IGNORECASE
+            ))
+            previous_end = 0
+            for match in matches:
+                href = unescape(match.group(1))
+                if href.startswith("/"):
+                    link = urllib.parse.urljoin(page_url, href)
+                else:
+                    link = href
+                if not link.startswith("https://jeuxconcoursgratuits.fr/concours/"):
+                    continue
+
+                raw_context = html[max(previous_end, match.start() - 1800):match.start()]
+                previous_end = match.end()
+                clean = unescape(re.sub(r"<[^>]+>", " ", raw_context))
+                clean = re.sub(r"\s+", " ", clean).strip()
+                clean = clean[-900:]
+                slug = urllib.parse.urlparse(link).path.rstrip("/").split("/")[-1]
+                title = re.sub(r"-[a-z0-9]{3,}$", "", slug)
+                title = title.replace("-", " ").strip().capitalize()
+                if not title:
+                    title = "Jeu concours importé de JCG"
+
+                item = {
+                    "title": title[:240],
+                    "link": link,
+                    "description": clean
+                }
+                results.append(item)
+        except Exception as error:
+            print(f"[JCG] Échec {page_url}: {error}")
+
+    # Convertit les résultats dans le même format que les flux RSS.
+    if not results:
+        return []
+    root = ET.Element("rss")
+    channel = ET.SubElement(root, "channel")
+    for result in results:
+        node = ET.SubElement(channel, "item")
+        ET.SubElement(node, "title").text = result["title"]
+        ET.SubElement(node, "link").text = result["link"]
+        ET.SubElement(node, "description").text = result["description"]
+    return parse_feed(ET.tostring(root, encoding="utf-8"), "JeuxConcoursGratuits", config)
+
+
 def main():
     config = load_json(CONFIG_FILE, {})
 
@@ -572,6 +629,7 @@ def main():
 
     sources = config.get("sources", {})
     queries = config.get("search_queries", [])
+    reddit_queries = config.get("reddit_queries", [])
 
     found = 0
 
@@ -584,7 +642,7 @@ def main():
         if sources.get("bing_news", True):
             feeds.append(("Bing News", bing_url(query)))
 
-        if sources.get("reddit", True):
+        if sources.get("reddit", True) and query in reddit_queries:
             feeds.append(("Reddit", reddit_url(query)))
 
         for source, url in feeds:
@@ -598,6 +656,11 @@ def main():
 
             except Exception as error:
                 print(f"[ERREUR] {source} / {query}: {error}")
+
+    for item in scrape_jcg_pages(config):
+        if item["url"] not in by_url:
+            by_url[item["url"]] = item
+            found += 1
 
     results = list(by_url.values())
 
@@ -648,7 +711,7 @@ def main():
         )
     )
 
-    maximum = int(config.get("max_results", 500))
+    maximum = int(config.get("max_results", 5000))
     results = results[:maximum]
 
     GEOCACHE_FILE.write_text(json.dumps(GEO_CACHE, ensure_ascii=False, indent=2), encoding="utf-8")
