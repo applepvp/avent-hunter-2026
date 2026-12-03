@@ -275,7 +275,11 @@ def extract_prize_value(text):
     ]
     for pattern in patterns:
         for match in re.finditer(pattern, text or "", re.IGNORECASE):
-            raw = match.group(1).replace(" ", "").replace("\u00a0", "").replace(",", ".")
+            raw = match.group(1).replace(" ", "").replace("\u00a0", "")
+            if "," in raw:
+                raw = raw.replace(".", "").replace(",", ".")
+            elif re.search(r"\.\d{3}$", raw):
+                raw = raw.replace(".", "")
             try:
                 value = float(raw)
                 if 1 <= value <= 100000:
