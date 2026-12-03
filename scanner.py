@@ -27,7 +27,7 @@ MIN_INTEREST_SCORE = 75
 # Coordonnées approximatives des 9 villes de référence.
 LOCAL_CENTERS = {
     "Tarbes": (43.2327, -0.0781),
-    "Saint-Gaudens": (43.1080, 0.7240),
+    "Saint-Gaudens": (43.1080, -0.7240),
     "Toulouse": (43.6045, 1.4440),
     "Agen": (44.2049, 0.6210),
     "Auch": (43.6460, 0.5880),
@@ -271,7 +271,7 @@ def extract_prize_value(text):
     values = []
     patterns = [
         r"(?:valeur|d'une valeur|d’une valeur|pour une valeur de|estimé à|estimée à)\s*(?:de)?\s*([\d\s.,]+)\s*(?:€|euros?)",
-        r"([\d\s.,]+)\s*(?:€|euros?)\s*(?:de lots?|de cadeaux?)?"
+        r"(?:lot|cadeau|à gagner|a gagner|carte cadeau)[^\n€]{0,40}([\d\s.,]+)\s*(?:€|euros?)"
     ]
     for pattern in patterns:
         for match in re.finditer(pattern, text or "", re.IGNORECASE):
