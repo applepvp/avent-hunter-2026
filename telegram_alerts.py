@@ -37,6 +37,7 @@ def send_message(message):
 
 
 contests = load_contests()
+send_message("✅ Avent Hunter : notifications Telegram opérationnelles !")
 NOTIFIED_FILE.parent.mkdir(parents=True, exist_ok=True)
 
 if NOTIFIED_FILE.exists():
