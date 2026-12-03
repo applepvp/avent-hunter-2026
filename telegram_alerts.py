@@ -9,7 +9,7 @@ from html import escape
 DATA_FILE = Path("data/contests.json")
 NOTIFIED_FILE = Path("data/notified.json")
 
-MIN_SCORE = 35
+MIN_SCORE = 0
 MAX_ALERTS_PER_RUN = 30
 
 TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
