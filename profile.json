@@ -1,0 +1,11 @@
+
+{
+  "instagram_username": "zoee.is.heree",
+  "participation_mode": "prepare",
+  "automatic_likes": false,
+  "automatic_follows": false,
+  "automatic_comments": false,
+  "automatic_messages": false,
+  "require_manual_validation": true,
+  "max_contests": 300
+}
