@@ -1,23 +1,33 @@
 
 {
   "scan_interval_hours": 4,
-  "max_results": 300,
+  "max_results": 500,
   "sources": {
     "google_news": true,
     "bing_news": true,
     "reddit": true
   },
   "search_queries": [
-    "calendrier de l'avent concours 2026",
-    "concours Instagram décembre 2026",
-    "jeu concours Instagram décembre 2026",
-    "concours gagner iPhone 2026",
-    "concours gagner voyage 2026",
-    "concours gagner argent 2026",
-    "concours high tech décembre 2026",
-    "concours bons d'achat décembre 2026",
-    "concours électroménager décembre 2026",
-    "site:instagram.com/p/ concours calendrier avent 2026"
+    "jeux concours France à gagner",
+    "concours Instagram France",
+    "jeu concours Instagram ouvert",
+    "concours Facebook à gagner",
+    "concours influenceur France",
+    "concours marques cadeaux",
+    "concours high tech smartphone console",
+    "concours voyage séjour vacances",
+    "concours voiture moto vélo",
+    "concours argent carte cadeau bon achat",
+    "concours jeux vidéo gaming",
+    "concours électroménager maison",
+    "jeu concours tirage au sort gratuit",
+    "giveaway France Instagram",
+    "concours gagner iPhone",
+    "concours gagner ordinateur portable",
+    "concours gagner PlayStation Xbox Nintendo",
+    "concours gagner week-end hôtel",
+    "concours gagner vélo électrique",
+    "concours gagner produits gratuitement"
   ],
   "categories": [
     "High-tech",
