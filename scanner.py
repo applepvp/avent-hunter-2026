@@ -298,7 +298,7 @@ def extract_location_candidates(text):
         if place and place.lower() not in ("france", "instagram", "facebook"):
             if place not in candidates:
                 candidates.append(place)
-    return candidates[:3]
+    return candidates[:1]
 
 
 def geocode_place(place):
