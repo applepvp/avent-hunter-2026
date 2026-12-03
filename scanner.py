@@ -267,11 +267,11 @@ def competition_analysis(participants, winners):
 
 
 def extract_prize_value(text):
-    """Repère une valeur de lot explicitement annoncée en euros."""
+    """Repère les valeurs de lots en euros annoncées explicitement."""
     values = []
     patterns = [
         r"(?:valeur|d'une valeur|d’une valeur|pour une valeur de|estimé à|estimée à)\s*(?:de)?\s*([\d\s.,]+)\s*(?:€|euros?)",
-        r"(?:lot|cadeau|à gagner|a gagner|carte cadeau)[^\n€]{0,40}([\d\s.,]+)\s*(?:€|euros?)"
+        r"(?:bon d'achat|bon cadeau|carte cadeau|chèque cadeau|lot|cadeau|à gagner|a gagner)\s*[^€\n]{0,60}?([\d\s.,]+)\s*(?:€|euros?)"
     ]
     for pattern in patterns:
         for match in re.finditer(pattern, text or "", re.IGNORECASE):
@@ -298,7 +298,7 @@ def extract_location_candidates(text):
         if place and place.lower() not in ("france", "instagram", "facebook"):
             if place not in candidates:
                 candidates.append(place)
-    return candidates[:1]
+    return candidates[:3]
 
 
 def geocode_place(place):
@@ -344,11 +344,22 @@ def distance_km(point_a, point_b):
 
 
 def find_local_match(text, config):
-    """Renvoie le lieu et la distance les plus proches parmi les 9 centres."""
-    candidates = extract_location_candidates(text)
-    best = None
+    """Repère d'abord les villes-centres, puis géocode les communes citées."""
+    lower = (text or "").lower()
     radius = float(config.get("local_radius_km", 50))
-    for place in candidates:
+
+    for city in LOCAL_CENTERS:
+        if re.search(r"(?<!\w)" + re.escape(city.lower()) + r"(?!\w)", lower):
+            return {
+                "place": city,
+                "reference_city": city,
+                "distance_km": 0.0
+            }
+
+    best = None
+    for place in extract_location_candidates(text):
+        if place.lower() in {"gagner", "remporter", "participer", "découvrir", "tenter"}:
+            continue
         point = geocode_place(place)
         if not point:
             continue
