@@ -8,7 +8,11 @@
     "category": "Jeux vidéo",
     "score": 60,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862856+00:00"
+    "found_at": "2026-12-01T18:56:17.862856+00:00",
+    "interest_score": 50,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "38a585b2afc251c2",
@@ -19,7 +23,11 @@
     "category": "Autres",
     "score": 50,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864030+00:00"
+    "found_at": "2026-12-01T18:56:17.864030+00:00",
+    "interest_score": 50,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "6351f28dc33b7a30",
@@ -30,7 +38,11 @@
     "category": "Autres",
     "score": 50,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864426+00:00"
+    "found_at": "2026-12-01T18:56:17.864426+00:00",
+    "interest_score": 50,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "f7629f6051df1b42",
@@ -41,7 +53,11 @@
     "category": "Argent et bons d'achat",
     "score": 50,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865396+00:00"
+    "found_at": "2026-12-01T18:56:17.865396+00:00",
+    "interest_score": 50,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "15f177973889a817",
@@ -52,7 +68,11 @@
     "category": "Autres",
     "score": 50,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.549079+00:00"
+    "found_at": "2026-12-02T16:06:19.549079+00:00",
+    "interest_score": 50,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "319f9fb53414c031",
@@ -63,7 +83,11 @@
     "category": "Autres",
     "score": 50,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.549118+00:00"
+    "found_at": "2026-12-02T16:06:19.549118+00:00",
+    "interest_score": 50,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "5626daa3a786de9a",
@@ -74,7 +98,11 @@
     "category": "Jeux vidéo",
     "score": 45,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349271+00:00"
+    "found_at": "2026-12-01T18:56:09.349271+00:00",
+    "interest_score": 45,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "b16721048fe10314",
@@ -85,7 +113,11 @@
     "category": "Autres",
     "score": 45,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.727798+00:00"
+    "found_at": "2026-12-01T18:56:09.727798+00:00",
+    "interest_score": 45,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "5984b1c9c9357db2",
@@ -96,7 +128,11 @@
     "category": "Autres",
     "score": 45,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:15.228752+00:00"
+    "found_at": "2026-12-01T18:56:15.228752+00:00",
+    "interest_score": 45,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "3de6385b92ebaa2b",
@@ -107,7 +143,11 @@
     "category": "Autres",
     "score": 45,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:15.556411+00:00"
+    "found_at": "2026-12-01T18:56:15.556411+00:00",
+    "interest_score": 45,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "2ad5491ff69d2b15",
@@ -118,7 +158,11 @@
     "category": "Autres",
     "score": 45,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863928+00:00"
+    "found_at": "2026-12-01T18:56:17.863928+00:00",
+    "interest_score": 45,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "b5e19b8224888032",
@@ -129,7 +173,11 @@
     "category": "Autres",
     "score": 45,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.494562+00:00"
+    "found_at": "2026-12-02T16:06:12.494562+00:00",
+    "interest_score": 45,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "1d5c644740d58cca",
@@ -140,7 +188,11 @@
     "category": "Voyages et séjours",
     "score": 45,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.494744+00:00"
+    "found_at": "2026-12-02T16:06:12.494744+00:00",
+    "interest_score": 45,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "46ebe9573d9ddef4",
@@ -151,7 +203,79 @@
     "category": "Autres",
     "score": 45,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.394929+00:00"
+    "found_at": "2026-12-02T16:06:17.394929+00:00",
+    "interest_score": 45,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
+  },
+  {
+    "id": "c1886e28d28cfffb",
+    "title": "Concours calendrier de l'Avent 2026 : Plus de 15 000 € de cadeaux à gagner avec 20 Minutes",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11272bd3ec45dea0588d2dc126032a&url=https%3a%2f%2fwww.20minutes.fr%2farts-stars%2floisirs%2f4264572-20261127-24-cases-24-surprises-calendrier-avent-20-minutes-retour-lots-exceptionnels-vraiment&c=18207041399501105977&mkt=en-us",
+    "description": "Du 1er au 24 décembre 2026, ouvrez chaque jour une nouvelle case du Calendrier de l'Avent et tentez de remporter l'un des lots high-tech, sport, sorties et bien-être de notre hotte de Noël 20 Minutes, ...",
+    "source": "Bing News",
+    "category": "Autres",
+    "score": 45,
+    "interest_score": 45,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:11.397348+00:00"
+  },
+  {
+    "id": "d527e9de3472adce",
+    "title": "Calendrier de l'Avent bel RTL : tentez de gagner un cadeau chaque jour",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11272bd3ec45dea0588d2dc126032a&url=https%3a%2f%2fwww.rtl.be%2fbelrtl%2fconcours%2fcalendrier-de-lavent-bel-rtl-tentez-de-gagner-un-cadeau-chaque-jour%2f2026-11-26%2farticle%2f807921&c=16524048971057633213&mkt=en-us",
+    "description": "Concours du 1er au 24 décembre Du 1er au 24 décembre 2026, tentez chaque jour de remporter un cadeau avec le Calendrier de l'Avent bel RTL. Voyages, concerts, gastronomie ou bien-être : plus de 10.000 ...",
+    "source": "Bing News",
+    "category": "Voyages et séjours",
+    "score": 45,
+    "interest_score": 45,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:11.397777+00:00"
+  },
+  {
+    "id": "ee837e7e5740db7a",
+    "title": "Concours calendrier de l'Avent 2026 : Plus de 15 000 € de cadeaux à gagner avec 20 Minutes",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b112730cf59448e8885de29e4b5b492&url=https%3a%2f%2fwww.20minutes.fr%2farts-stars%2floisirs%2f4264572-20261127-24-cases-24-surprises-calendrier-avent-20-minutes-retour-lots-exceptionnels-vraiment&c=18207041399501105977&mkt=en-us",
+    "description": "Du 1er au 24 décembre 2026, ouvrez chaque jour une nouvelle case du Calendrier de l'Avent et tentez de remporter l'un des lots high-tech, sport, sorties et bien-être de notre hotte de Noël 20 Minutes, ...",
+    "source": "Bing News",
+    "category": "Autres",
+    "score": 45,
+    "interest_score": 45,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:16.353803+00:00"
+  },
+  {
+    "id": "25942ea9b9420c6d",
+    "title": "🎄CALENDRIER DE L’AVENT GAMEPHINE - JOUR 2 1 jour = 1 jeu à gagner ! Case #2 ouverte : Among Us Comment participer au jeu concours ? • 1 commentaire = 1 participation au tirage au sort pour gagner le jeu du jour ! • Commente autant que tu veux (e - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLU2U1dUJCU2FjaGtoVUN3MElWMGd1REFWUTQzbjJOdTdFbXRVN3pHeTNmMlJaODYxbFFCZGtiZVN5N3ExTldDWlRhOWJOOXFObEE?oc=5",
+    "description": " 🎄CALENDRIER DE L’AVENT GAMEPHINE - JOUR 2 1 jour = 1 jeu à gagner ! Case #2 ouverte : Among Us Comment participer au jeu concours ? • 1 commentaire = 1 participation au tirage au sort pour gagner le jeu du jour ! • Commente autant que tu veux (e    Instagram ",
+    "source": "Google News",
+    "category": "Jeux vidéo",
+    "score": 45,
+    "interest_score": 45,
+    "comments_count": 1,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.416335+00:00"
   },
   {
     "id": "6e8aa171c8f5e608",
@@ -162,7 +286,11 @@
     "category": "Autres",
     "score": 40,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.728037+00:00"
+    "found_at": "2026-12-01T18:56:09.728037+00:00",
+    "interest_score": 40,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "a9714a508c56f7e9",
@@ -173,7 +301,11 @@
     "category": "Jeux vidéo",
     "score": 40,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863155+00:00"
+    "found_at": "2026-12-01T18:56:17.863155+00:00",
+    "interest_score": 40,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "62ffce7787cf98cb",
@@ -184,7 +316,11 @@
     "category": "Autres",
     "score": 40,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863487+00:00"
+    "found_at": "2026-12-01T18:56:17.863487+00:00",
+    "interest_score": 40,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "e05a126e694099e5",
@@ -195,7 +331,11 @@
     "category": "Jeux vidéo",
     "score": 40,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864565+00:00"
+    "found_at": "2026-12-01T18:56:17.864565+00:00",
+    "interest_score": 40,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "c6e0b1b78ae82135",
@@ -206,7 +346,11 @@
     "category": "Autres",
     "score": 40,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865441+00:00"
+    "found_at": "2026-12-01T18:56:17.865441+00:00",
+    "interest_score": 40,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "d3cabc2beb7203a9",
@@ -217,7 +361,11 @@
     "category": "Jeux vidéo",
     "score": 40,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.549038+00:00"
+    "found_at": "2026-12-02T16:06:19.549038+00:00",
+    "interest_score": 40,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "d4af6057df94315f",
@@ -228,7 +376,11 @@
     "category": "Jeux vidéo",
     "score": 40,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.549238+00:00"
+    "found_at": "2026-12-02T16:06:19.549238+00:00",
+    "interest_score": 40,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "ff8ac861419ea26c",
@@ -239,7 +391,11 @@
     "category": "Argent et bons d'achat",
     "score": 40,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.550248+00:00"
+    "found_at": "2026-12-02T16:06:19.550248+00:00",
+    "interest_score": 40,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "57c19ca4ffe7f96c",
@@ -250,7 +406,45 @@
     "category": "Autres",
     "score": 40,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.551069+00:00"
+    "found_at": "2026-12-02T16:06:19.551069+00:00",
+    "interest_score": 40,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
+  },
+  {
+    "id": "3509ad3720ff4588",
+    "title": "CALENDRIER DE L’AVENT 2026 🎄 Un jeu-concours chaque mardi jusqu’à Noël ! À GAGNER: 1 SEANCE PHOTO EN FORÊT PROCHE DE CAZOULS-LES-BEZIERS, seule, en famille, en couple ou pour une grossesse ✨. Pour participer : 🎄 Commente ce qu - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4OUxvcVAxNFptbGhEMzB6WHlGZDZTcklqX3BxT1AtNXpzYTFvTDVKTUxsWmlmTEg0ZWxjRHpCeDVONEJveU5rZWlBbkM4RURJSmc?oc=5",
+    "description": " CALENDRIER DE L’AVENT 2026 🎄 Un jeu-concours chaque mardi jusqu’à Noël ! À GAGNER: 1 SEANCE PHOTO EN FORÊT PROCHE DE CAZOULS-LES-BEZIERS, seule, en famille, en couple ou pour une grossesse ✨. Pour participer : 🎄 Commente ce qu    Instagram ",
+    "source": "Google News",
+    "category": "Jeux vidéo",
+    "score": 40,
+    "interest_score": 40,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.415461+00:00"
+  },
+  {
+    "id": "c3dfa58442f97f0a",
+    "title": "Concours terminé ✅ Vous êtes déjà très nombreux à nous témoigner votre enthousiasme pour Mon premier calendrier éphéméride 2026-2027 💛📅 Pour vous remercier, nous avons décidé de vous gâter avec 3 exemplaires à gagner ! ✨ Pour participer : 🤗 Suiv - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TQnlqVFNjWU51NGNQTnROSGRBMmNwa2s5djQxYWxBNE9DTWEydHJBM2J5RHRXVnZvdTlpalN5cl9vUGRnLWhGWXFKRFJsMnJrX0E?oc=5",
+    "description": " Concours terminé ✅ Vous êtes déjà très nombreux à nous témoigner votre enthousiasme pour Mon premier calendrier éphéméride 2026-2027 💛📅 Pour vous remercier, nous avons décidé de vous gâter avec 3 exemplaires à gagner ! ✨ Pour participer : 🤗 Suiv    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 40,
+    "interest_score": 40,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.417184+00:00"
   },
   {
     "id": "3b2bf15543eb0ac7",
@@ -261,7 +455,11 @@
     "category": "High-tech",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349362+00:00"
+    "found_at": "2026-12-01T18:56:09.349362+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "53d4859f76b33cc9",
@@ -272,7 +470,11 @@
     "category": "High-tech",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349638+00:00"
+    "found_at": "2026-12-01T18:56:09.349638+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "69316e36a7a81485",
@@ -283,7 +485,11 @@
     "category": "Jeux vidéo",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:16.425753+00:00"
+    "found_at": "2026-12-01T18:56:16.425753+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "d5df7c626596bc46",
@@ -294,7 +500,11 @@
     "category": "Jeux vidéo",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863375+00:00"
+    "found_at": "2026-12-01T18:56:17.863375+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "9a487467c2e01ca5",
@@ -305,7 +515,11 @@
     "category": "Jeux vidéo",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863700+00:00"
+    "found_at": "2026-12-01T18:56:17.863700+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "dd76a2e5361996fa",
@@ -316,7 +530,11 @@
     "category": "Jeux vidéo",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864932+00:00"
+    "found_at": "2026-12-01T18:56:17.864932+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "24562bb028cbad01",
@@ -327,7 +545,11 @@
     "category": "Autres",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864985+00:00"
+    "found_at": "2026-12-01T18:56:17.864985+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "0e5f9b9601bcc344",
@@ -338,7 +560,11 @@
     "category": "Autres",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865079+00:00"
+    "found_at": "2026-12-01T18:56:17.865079+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "2bc6fcefb8a5a50b",
@@ -349,7 +575,11 @@
     "category": "Autres",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865658+00:00"
+    "found_at": "2026-12-01T18:56:17.865658+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "ce90e16b058a6451",
@@ -360,7 +590,11 @@
     "category": "Jeux vidéo",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865746+00:00"
+    "found_at": "2026-12-01T18:56:17.865746+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "4cd1c4acbd8a7e21",
@@ -371,7 +605,11 @@
     "category": "Jeux vidéo",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865790+00:00"
+    "found_at": "2026-12-01T18:56:17.865790+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "00eee76debcb4407",
@@ -382,7 +620,11 @@
     "category": "Jeux vidéo",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:18.160113+00:00"
+    "found_at": "2026-12-02T16:06:18.160113+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "25d86b5926afd25b",
@@ -393,7 +635,11 @@
     "category": "Jeux vidéo",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548088+00:00"
+    "found_at": "2026-12-02T16:06:19.548088+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "237135261e02a1c6",
@@ -404,7 +650,11 @@
     "category": "Autres",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548621+00:00"
+    "found_at": "2026-12-02T16:06:19.548621+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "67040a76f34dd4c6",
@@ -415,7 +665,11 @@
     "category": "Argent et bons d'achat",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548724+00:00"
+    "found_at": "2026-12-02T16:06:19.548724+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "e1fa46cb4202172c",
@@ -426,7 +680,11 @@
     "category": "Jeux vidéo",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548763+00:00"
+    "found_at": "2026-12-02T16:06:19.548763+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "fa5804f87e308657",
@@ -437,7 +695,11 @@
     "category": "Autres",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.549552+00:00"
+    "found_at": "2026-12-02T16:06:19.549552+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "e02644262e18e71a",
@@ -448,7 +710,11 @@
     "category": "Autres",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.550063+00:00"
+    "found_at": "2026-12-02T16:06:19.550063+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "8de6d770d7a3fe8e",
@@ -459,7 +725,11 @@
     "category": "Jeux vidéo",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.550138+00:00"
+    "found_at": "2026-12-02T16:06:19.550138+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "0f0be215432098e2",
@@ -470,7 +740,11 @@
     "category": "Autres",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.551285+00:00"
+    "found_at": "2026-12-02T16:06:19.551285+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "fd7d744ddec66299",
@@ -481,7 +755,130 @@
     "category": "Autres",
     "score": 35,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.551461+00:00"
+    "found_at": "2026-12-02T16:06:19.551461+00:00",
+    "interest_score": 35,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
+  },
+  {
+    "id": "7a6f19242846b0c4",
+    "title": "🎁 CALENDRIER DE L'AVENT 🎁 Un cadeau pour les gouverner tous ! Tente aujourd'hui de remporter l’incroyable set LEGO Le Seigneur des Anneaux : Fondcombe. Pour participer, il te suffit de : 👉 Suivre notre compte @pathecinemas 👉 Taguer la personne a - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HSV9pelNNSVAybE15RXNaVzAtSmNZcDBZbnZPZ3FkbFRlZkhZNWw1WHhFWVRzanhpeExPUGhCWUdLLWdKcUFGTGR3ZnRLWlM1Unc?oc=5",
+    "description": " 🎁 CALENDRIER DE L'AVENT 🎁 Un cadeau pour les gouverner tous ! Tente aujourd'hui de remporter l’incroyable set LEGO Le Seigneur des Anneaux : Fondcombe. Pour participer, il te suffit de : 👉 Suivre notre compte @pathecinemas 👉 Taguer la personne a    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 35,
+    "interest_score": 35,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.409758+00:00"
+  },
+  {
+    "id": "fd818f5eacb2c5fc",
+    "title": "CALENDRIER DE L'AVENT · JOUR 2 🎁⁣ ⁣ Aujourd'hui, on te fait gagner un casque Bose QuietComfort 🎧🔥⁣ ⁣ Pour participer, c'est simple 👇🏻⁣ ⁣ 1️⃣ Abonne-toi à notre compte⁣ 2️⃣ Like ce post ❤️⁣ 3️⃣ Identifie 3 personnes qui doivent absolument vo - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOaEJkQjlNUEUzQk5vM2IydzBYQm1uVnJqWFZCMEV6SUZSUlVlVFhTbzNFdmNQZlJjY0dISE05ZDlWZlotVlRJSWVNMXdNYlpvNmc?oc=5",
+    "description": " CALENDRIER DE L'AVENT · JOUR 2 🎁⁣ ⁣ Aujourd'hui, on te fait gagner un casque Bose QuietComfort 🎧🔥⁣ ⁣ Pour participer, c'est simple 👇🏻⁣ ⁣ 1️⃣ Abonne-toi à notre compte⁣ 2️⃣ Like ce post ❤️⁣ 3️⃣ Identifie 3 personnes qui doivent absolument vo    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 35,
+    "interest_score": 35,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.411462+00:00"
+  },
+  {
+    "id": "3f0d4691da838304",
+    "title": "[CONCOURS] 24 cases, 24 surprises ! 🎁 Tentez de gagner un calendrier de l’Avent Robert Laffont 100 % personnalisé ! Afin de participer : 👉 Je suis abonné.e au compte Instagram Robert Laffont 👉Je remplis le formulaire via le lien en bio Fin du concours le 3 - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VdlVwak5DZTJLS1pEd3VKQ21Ka2lyRVVLSWExa2FEUGFWUll5Y1ZHQU90b1FNeWRhUk5HUmtjNzhlVTNLYWdHSE5RZmtUVHdMdVE?oc=5",
+    "description": " [CONCOURS] 24 cases, 24 surprises ! 🎁 Tentez de gagner un calendrier de l’Avent Robert Laffont 100 % personnalisé ! Afin de participer : 👉 Je suis abonné.e au compte Instagram Robert Laffont 👉Je remplis le formulaire via le lien en bio Fin du concours le 3    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 35,
+    "interest_score": 35,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.417416+00:00"
+  },
+  {
+    "id": "c905ce06dadb6fc5",
+    "title": "JEU CONCOURS : Calendrier de l’avent Dancefloor Paris x La Voix de Constance 2 gagnant.e.s, chacun.e repart avec 2 cadeaux : 1 offert par @lavoixdeconstance et 1 offert par @dancefloorparis ! À gagner : • 2 formations en ligne « Prise de parole sur les ré - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFdlFJX1luTmRTOXBxWktsWXpaWGpUWFc0Tm9PQlJyeVVmREJ5WlJHY0ZXYnB1TDFNclJuVTAtS2c0b3pzRGdud19OTXVnamRwcWc?oc=5",
+    "description": " JEU CONCOURS : Calendrier de l’avent Dancefloor Paris x La Voix de Constance 2 gagnant.e.s, chacun.e repart avec 2 cadeaux : 1 offert par @lavoixdeconstance et 1 offert par @dancefloorparis ! À gagner : • 2 formations en ligne « Prise de parole sur les ré    Instagram ",
+    "source": "Google News",
+    "category": "Jeux vidéo",
+    "score": 35,
+    "interest_score": 35,
+    "comments_count": null,
+    "winners_count": 2,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.417666+00:00"
+  },
+  {
+    "id": "a3be64ce8a7de63f",
+    "title": "🎅 JOUR 1 🎁 Aujourd'hui, on démarre fort notre calendrier de l'avent en vous faisant gagner une PS5 avec GT6 🤩🎉 ! Pour participer, rien de plus simple : 🎄 Abonnez-vous à notre compte @shoppingetrembieres ❤️ Likez cette publication 💬 Taguez 3 amis en c - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yeW5ocHpSb1dhT2pBNU8yRXBHdVFKVHpmckw4R3BXU1ZRMlNGZmtPZmRQcXBFWmlyRlBZbExfMTI2NVVLa1d0VHhsZVZib1V4SkE?oc=5",
+    "description": " 🎅 JOUR 1 🎁 Aujourd'hui, on démarre fort notre calendrier de l'avent en vous faisant gagner une PS5 avec GT6 🤩🎉 ! Pour participer, rien de plus simple : 🎄 Abonnez-vous à notre compte @shoppingetrembieres ❤️ Likez cette publication 💬 Taguez 3 amis en c    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 35,
+    "interest_score": 35,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.418305+00:00"
+  },
+  {
+    "id": "341bf5976e6adfff",
+    "title": "🎁 JEU CONCOURS DE NOËL 1/24🎄 C’est le premier jour de notre calendrier de l’avent ! Pour l’occasion, tentez de gagner... un appareil photo Kodak ! 📸 Idéal pour prendre en photo votre loulou 🐶🐱 Pour participer : 1. Abonnez-vous à @dalma_app 2. Likez - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wYjBFbkxCSVlmeGRLWXdUN3lLZ3BGQ3dwOGNGdElCU2MtMHB5MDN4Y1RCNzlGdnFrQzAxSXR3QTdINHdUcV9JbV9QeTBLek1Kd1E?oc=5",
+    "description": " 🎁 JEU CONCOURS DE NOËL 1/24🎄 C’est le premier jour de notre calendrier de l’avent ! Pour l’occasion, tentez de gagner... un appareil photo Kodak ! 📸 Idéal pour prendre en photo votre loulou 🐶🐱 Pour participer : 1. Abonnez-vous à @dalma_app 2. Likez    Instagram ",
+    "source": "Google News",
+    "category": "Jeux vidéo",
+    "score": 35,
+    "interest_score": 35,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.418569+00:00"
+  },
+  {
+    "id": "48414b4bcbcc3475",
+    "title": "🎄🎁 J-1… DEMAIN, ON VOUS GÂTE ! Le compte à rebours touche à sa fin ! Demain matin, le grand Calendrier de l'Avent de La Couvinoise fait son retour avec plus de 4 000 € de cadeaux à gagner ! 🤩 24 jours de surprises, de cadeaux et d'expériences à vivre - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SN0xxVWVkdHNRdzJ3TUwwUWZFTElGRjJQdUwyaGtlZThHdldBUFcwb0tIcHZqZU16WjAzb3p6eW9OTm41OVpfSzZ6c244VHUzWnc?oc=5",
+    "description": " 🎄🎁 J-1… DEMAIN, ON VOUS GÂTE ! Le compte à rebours touche à sa fin ! Demain matin, le grand Calendrier de l'Avent de La Couvinoise fait son retour avec plus de 4 000 € de cadeaux à gagner ! 🤩 24 jours de surprises, de cadeaux et d'expériences à vivre    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 35,
+    "interest_score": 35,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.418874+00:00"
   },
   {
     "id": "b39f019995edc9fa",
@@ -492,7 +889,11 @@
     "category": "Jeux vidéo",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349943+00:00"
+    "found_at": "2026-12-01T18:56:09.349943+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "6861cd1813307f8d",
@@ -503,7 +904,11 @@
     "category": "High-tech",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.350144+00:00"
+    "found_at": "2026-12-01T18:56:09.350144+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "5f89e04d6418513a",
@@ -514,7 +919,11 @@
     "category": "Jeux vidéo",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.639304+00:00"
+    "found_at": "2026-12-01T18:56:12.639304+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "d0946161414f2bfe",
@@ -525,7 +934,11 @@
     "category": "Jeux vidéo",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:16.199428+00:00"
+    "found_at": "2026-12-01T18:56:16.199428+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "4b9a0e0ad9bc0572",
@@ -536,7 +949,11 @@
     "category": "Argent et bons d'achat",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862462+00:00"
+    "found_at": "2026-12-01T18:56:17.862462+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "0ea6f13113893a75",
@@ -547,7 +964,11 @@
     "category": "Autres",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862509+00:00"
+    "found_at": "2026-12-01T18:56:17.862509+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "61c9ecdeaf527366",
@@ -558,7 +979,11 @@
     "category": "Autres",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862554+00:00"
+    "found_at": "2026-12-01T18:56:17.862554+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "c0745e7e414e0879",
@@ -569,7 +994,11 @@
     "category": "High-tech",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862699+00:00"
+    "found_at": "2026-12-01T18:56:17.862699+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "203652b84a7abd0c",
@@ -580,7 +1009,11 @@
     "category": "Autres",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862743+00:00"
+    "found_at": "2026-12-01T18:56:17.862743+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "5a629a5b31d0b194",
@@ -591,7 +1024,11 @@
     "category": "Autres",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862900+00:00"
+    "found_at": "2026-12-01T18:56:17.862900+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "ac0b7fc036b0b536",
@@ -602,7 +1039,11 @@
     "category": "Autres",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863006+00:00"
+    "found_at": "2026-12-01T18:56:17.863006+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "7ccd2edf244c86ac",
@@ -613,7 +1054,11 @@
     "category": "Argent et bons d'achat",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863065+00:00"
+    "found_at": "2026-12-01T18:56:17.863065+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "30b527748d3ce7b5",
@@ -624,7 +1069,11 @@
     "category": "Autres",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863110+00:00"
+    "found_at": "2026-12-01T18:56:17.863110+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "14c2ed6c64df97c4",
@@ -635,7 +1084,11 @@
     "category": "Jeux vidéo",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863243+00:00"
+    "found_at": "2026-12-01T18:56:17.863243+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "c1b949f95aeaea47",
@@ -646,7 +1099,11 @@
     "category": "Jeux vidéo",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863883+00:00"
+    "found_at": "2026-12-01T18:56:17.863883+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "41cbae90f6b349fe",
@@ -657,7 +1114,11 @@
     "category": "Autres",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864340+00:00"
+    "found_at": "2026-12-01T18:56:17.864340+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "56022f33db6e0aad",
@@ -668,7 +1129,11 @@
     "category": "Autres",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864706+00:00"
+    "found_at": "2026-12-01T18:56:17.864706+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "494d43b23a02ca7c",
@@ -679,7 +1144,11 @@
     "category": "High-tech",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864845+00:00"
+    "found_at": "2026-12-01T18:56:17.864845+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "c3b7f3bd5fb6f774",
@@ -690,7 +1159,11 @@
     "category": "Autres",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865124+00:00"
+    "found_at": "2026-12-01T18:56:17.865124+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "9336e1086583a4c3",
@@ -701,7 +1174,11 @@
     "category": "High-tech",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865235+00:00"
+    "found_at": "2026-12-01T18:56:17.865235+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "5b1f800aa462b7c0",
@@ -712,7 +1189,11 @@
     "category": "Jeux vidéo",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:13.759813+00:00"
+    "found_at": "2026-12-02T16:06:13.759813+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "74cf3a576e42df27",
@@ -723,7 +1204,11 @@
     "category": "High-tech",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548884+00:00"
+    "found_at": "2026-12-02T16:06:19.548884+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "f16a5cf3fbf95265",
@@ -734,7 +1219,11 @@
     "category": "Jeux vidéo",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548996+00:00"
+    "found_at": "2026-12-02T16:06:19.548996+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "4ffb8edc8def35e6",
@@ -745,7 +1234,11 @@
     "category": "Autres",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.549409+00:00"
+    "found_at": "2026-12-02T16:06:19.549409+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "a0b9c89c7e96d5e6",
@@ -756,7 +1249,11 @@
     "category": "Autres",
     "score": 30,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.550783+00:00"
+    "found_at": "2026-12-02T16:06:19.550783+00:00",
+    "interest_score": 30,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "77afcbb1d0774438",
@@ -767,7 +1264,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349580+00:00"
+    "found_at": "2026-12-01T18:56:09.349580+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "d4b72d39bf9def6c",
@@ -778,7 +1279,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349728+00:00"
+    "found_at": "2026-12-01T18:56:09.349728+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "d8539ff09d4f776c",
@@ -789,7 +1294,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.727845+00:00"
+    "found_at": "2026-12-01T18:56:09.727845+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "7aaad8019f952153",
@@ -800,7 +1309,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.727923+00:00"
+    "found_at": "2026-12-01T18:56:09.727923+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "3a9bb1559318f810",
@@ -811,7 +1324,11 @@
     "category": "High-tech",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.639034+00:00"
+    "found_at": "2026-12-01T18:56:12.639034+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "12e39740b3382161",
@@ -822,7 +1339,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.639607+00:00"
+    "found_at": "2026-12-01T18:56:12.639607+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "91c2fe90eb8fe13c",
@@ -833,7 +1354,11 @@
     "category": "High-tech",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527430+00:00"
+    "found_at": "2026-12-01T18:56:13.527430+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "a300f373b18cf1cb",
@@ -844,7 +1369,11 @@
     "category": "Voyages et séjours",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527683+00:00"
+    "found_at": "2026-12-01T18:56:13.527683+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "07352d8ae154677a",
@@ -855,7 +1384,11 @@
     "category": "Voyages et séjours",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527777+00:00"
+    "found_at": "2026-12-01T18:56:13.527777+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "a1767cc3ba3f8e7d",
@@ -866,7 +1399,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.465504+00:00"
+    "found_at": "2026-12-01T18:56:14.465504+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "232dd368b106dbc3",
@@ -877,7 +1414,11 @@
     "category": "High-tech",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.466986+00:00"
+    "found_at": "2026-12-01T18:56:14.466986+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "dff6813bb605dcbd",
@@ -888,7 +1429,11 @@
     "category": "High-tech",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.467314+00:00"
+    "found_at": "2026-12-01T18:56:14.467314+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "a62d260e3bb6c49c",
@@ -899,7 +1444,11 @@
     "category": "Voyages et séjours",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:15.556454+00:00"
+    "found_at": "2026-12-01T18:56:15.556454+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "eedcb2a8c45dbc43",
@@ -910,7 +1459,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862220+00:00"
+    "found_at": "2026-12-01T18:56:17.862220+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "510f0d7d5d623bd0",
@@ -921,7 +1474,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862431+00:00"
+    "found_at": "2026-12-01T18:56:17.862431+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "fcdf7e174ec0f591",
@@ -932,7 +1489,11 @@
     "category": "High-tech",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862580+00:00"
+    "found_at": "2026-12-01T18:56:17.862580+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "10f31eab15499adb",
@@ -943,7 +1504,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862626+00:00"
+    "found_at": "2026-12-01T18:56:17.862626+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "4dde025e50965d80",
@@ -954,7 +1519,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862786+00:00"
+    "found_at": "2026-12-01T18:56:17.862786+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "e2592055da68cf92",
@@ -965,7 +1534,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862957+00:00"
+    "found_at": "2026-12-01T18:56:17.862957+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "1fd3ff3b211b1587",
@@ -976,7 +1549,11 @@
     "category": "High-tech",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863035+00:00"
+    "found_at": "2026-12-01T18:56:17.863035+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "107fe18d189a6c03",
@@ -987,7 +1564,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863199+00:00"
+    "found_at": "2026-12-01T18:56:17.863199+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "0146ed6846c04bb3",
@@ -998,7 +1579,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863419+00:00"
+    "found_at": "2026-12-01T18:56:17.863419+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "74e191e52be4ff05",
@@ -1009,7 +1594,11 @@
     "category": "High-tech",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863441+00:00"
+    "found_at": "2026-12-01T18:56:17.863441+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "f784aa1ef2198aa2",
@@ -1020,7 +1609,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863610+00:00"
+    "found_at": "2026-12-01T18:56:17.863610+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "e97b1099090d9001",
@@ -1031,7 +1624,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863748+00:00"
+    "found_at": "2026-12-01T18:56:17.863748+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "98380ad353c0f5e9",
@@ -1042,7 +1639,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863793+00:00"
+    "found_at": "2026-12-01T18:56:17.863793+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "156411df0c14c3d8",
@@ -1053,7 +1654,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863983+00:00"
+    "found_at": "2026-12-01T18:56:17.863983+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "090f63d161df4ec0",
@@ -1064,7 +1669,11 @@
     "category": "High-tech",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864078+00:00"
+    "found_at": "2026-12-01T18:56:17.864078+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "19217f13ae7ce524",
@@ -1075,7 +1684,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864122+00:00"
+    "found_at": "2026-12-01T18:56:17.864122+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "10cb8d16cc121e3c",
@@ -1086,7 +1699,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864166+00:00"
+    "found_at": "2026-12-01T18:56:17.864166+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "276936adb7ffefd2",
@@ -1097,7 +1714,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864248+00:00"
+    "found_at": "2026-12-01T18:56:17.864248+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "776ee6e554db62e2",
@@ -1108,7 +1729,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864519+00:00"
+    "found_at": "2026-12-01T18:56:17.864519+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "531329e8409fad18",
@@ -1119,7 +1744,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864887+00:00"
+    "found_at": "2026-12-01T18:56:17.864887+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "3d3e859fad147709",
@@ -1130,7 +1759,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865167+00:00"
+    "found_at": "2026-12-01T18:56:17.865167+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "c9ca6b7cecaf86ac",
@@ -1141,7 +1774,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865280+00:00"
+    "found_at": "2026-12-01T18:56:17.865280+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "8cbdae576555a03b",
@@ -1152,7 +1789,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865325+00:00"
+    "found_at": "2026-12-01T18:56:17.865325+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "70e26e044dfae244",
@@ -1163,7 +1804,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865523+00:00"
+    "found_at": "2026-12-01T18:56:17.865523+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "2ede1fe7104795bf",
@@ -1174,7 +1819,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865614+00:00"
+    "found_at": "2026-12-01T18:56:17.865614+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "3135d53e8def4334",
@@ -1185,7 +1834,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865702+00:00"
+    "found_at": "2026-12-01T18:56:17.865702+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "91478f447243c345",
@@ -1196,7 +1849,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865879+00:00"
+    "found_at": "2026-12-01T18:56:17.865879+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "60c496df09e8686c",
@@ -1207,7 +1864,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865925+00:00"
+    "found_at": "2026-12-01T18:56:17.865925+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "07e962379e0a571f",
@@ -1218,7 +1879,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.866037+00:00"
+    "found_at": "2026-12-01T18:56:17.866037+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "8e99d60476076aa5",
@@ -1229,7 +1894,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.866125+00:00"
+    "found_at": "2026-12-01T18:56:17.866125+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "e15ba26bf04724f9",
@@ -1240,7 +1909,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.866218+00:00"
+    "found_at": "2026-12-01T18:56:17.866218+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "383b4dc57562ca4f",
@@ -1251,7 +1924,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.866305+00:00"
+    "found_at": "2026-12-01T18:56:17.866305+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "f1a9617c5bccc8ba",
@@ -1262,7 +1939,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.866395+00:00"
+    "found_at": "2026-12-01T18:56:17.866395+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "e1a65e7144cdfae7",
@@ -1273,7 +1954,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.866482+00:00"
+    "found_at": "2026-12-01T18:56:17.866482+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "50eca1714a2d7ea5",
@@ -1284,7 +1969,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.209591+00:00"
+    "found_at": "2026-12-02T16:06:12.209591+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "793a311c13dd6eb7",
@@ -1295,7 +1984,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.209814+00:00"
+    "found_at": "2026-12-02T16:06:12.209814+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "5a9c26487e11a4c2",
@@ -1306,7 +1999,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.494631+00:00"
+    "found_at": "2026-12-02T16:06:12.494631+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "31ef4ef43eedd018",
@@ -1317,7 +2014,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.494653+00:00"
+    "found_at": "2026-12-02T16:06:12.494653+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "971025a606824cf3",
@@ -1328,7 +2029,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:13.081054+00:00"
+    "found_at": "2026-12-02T16:06:13.081054+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "cfd641807a95f73e",
@@ -1339,7 +2044,11 @@
     "category": "High-tech",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.106464+00:00"
+    "found_at": "2026-12-02T16:06:17.106464+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "3962fb1d407d930a",
@@ -1350,7 +2059,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.107457+00:00"
+    "found_at": "2026-12-02T16:06:17.107457+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "b51f1ded1a17406f",
@@ -1361,7 +2074,11 @@
     "category": "Voyages et séjours",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.394972+00:00"
+    "found_at": "2026-12-02T16:06:17.394972+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "6a4b82b89e0c9aed",
@@ -1372,7 +2089,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.934548+00:00"
+    "found_at": "2026-12-02T16:06:17.934548+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "8d31b97f33e1b3b1",
@@ -1383,7 +2104,11 @@
     "category": "Argent et bons d'achat",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.547721+00:00"
+    "found_at": "2026-12-02T16:06:19.547721+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "e1899aa756bea566",
@@ -1394,7 +2119,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.547766+00:00"
+    "found_at": "2026-12-02T16:06:19.547766+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "9bfa3dfe8c8f1643",
@@ -1405,7 +2134,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.547808+00:00"
+    "found_at": "2026-12-02T16:06:19.547808+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "fa40233732aac87f",
@@ -1416,7 +2149,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.547851+00:00"
+    "found_at": "2026-12-02T16:06:19.547851+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "ee8cfdb8389baa3c",
@@ -1427,7 +2164,11 @@
     "category": "High-tech",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.547890+00:00"
+    "found_at": "2026-12-02T16:06:19.547890+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "6a5776ddd78a0fa4",
@@ -1438,7 +2179,11 @@
     "category": "High-tech",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.547922+00:00"
+    "found_at": "2026-12-02T16:06:19.547922+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "fa15cb73c7e8c864",
@@ -1449,7 +2194,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548127+00:00"
+    "found_at": "2026-12-02T16:06:19.548127+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "03a23a750997f86e",
@@ -1460,7 +2209,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548296+00:00"
+    "found_at": "2026-12-02T16:06:19.548296+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "fff1edc2dafb81d1",
@@ -1471,7 +2224,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548380+00:00"
+    "found_at": "2026-12-02T16:06:19.548380+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "1e6c3dce1623d9e8",
@@ -1482,7 +2239,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548694+00:00"
+    "found_at": "2026-12-02T16:06:19.548694+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "228b9a9bf4b77303",
@@ -1493,7 +2254,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548803+00:00"
+    "found_at": "2026-12-02T16:06:19.548803+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "67edff603f742da0",
@@ -1504,7 +2269,11 @@
     "category": "Jeux vidéo",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.549841+00:00"
+    "found_at": "2026-12-02T16:06:19.549841+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "799ac480fd1a89f0",
@@ -1515,7 +2284,11 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.550322+00:00"
+    "found_at": "2026-12-02T16:06:19.550322+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "b018afc1d61b91ef",
@@ -1526,7 +2299,317 @@
     "category": "Autres",
     "score": 25,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.550823+00:00"
+    "found_at": "2026-12-02T16:06:19.550823+00:00",
+    "interest_score": 25,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
+  },
+  {
+    "id": "ad3e1ba727cbb4e1",
+    "title": "Participez à notre quiz version \"calendrier de l'Avent\" et remportez un chèque de 2000 € chez Belambra mais aussi de nombreux lots au quotidien",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11272bd3ec45dea0588d2dc126032a&url=https%3a%2f%2fwww.dhnet.be%2fsports%2fconcours%2f2026%2f12%2f01%2fparticipez-a-notre-quiz-version-calendrier-de-lavent-et-remportez-un-cheque-de-2000-chez-belambra-mais-aussi-de-nombreux-lots-au-quotidien-7CKJMPOVMFE37MUC3SAJXTMZNU%2f&c=503291544506967715&mkt=en-us",
+    "description": "Vous êtes incollables sur l'année sportive 2026 et naviguez tous les jours sur DH. be ? Notre concours récompense nos plus fidèles lecteurs avec des ...",
+    "source": "Bing News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:11.397456+00:00"
+  },
+  {
+    "id": "d8652dd3ccf2b109",
+    "title": "Le Grand calendrier de l’Avent RTBF 2026 : un cadeau à gagner chaque jour jusqu’à Noël",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11272bd3ec45dea0588d2dc126032a&url=https%3a%2f%2fwww.rtbf.be%2farticle%2fle-grand-calendrier-de-l-avent-rtbf-2026-un-cadeau-a-gagner-chaque-jour-jusqu-a-noel-11817783&c=10390647884799435239&mkt=en-us",
+    "description": "Comme chaque année, le mois de décembre est le rendez-vous incontournable sur la RTBF qui propose son Grand calendrier ...",
+    "source": "Bing News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:11.397501+00:00"
+  },
+  {
+    "id": "8c4013be86365fe4",
+    "title": "PARIS : Programme de fidélité – La Poste Pro lance un jeu-concours pour le Black Friday",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b112730cf59448e8885de29e4b5b492&url=https%3a%2f%2fpresseagence.fr%2fparis-programme-de-fidelite-la-poste-pro-lance-un-jeu-concours-pour-le-black-friday%2f&c=12403421505290201082&mkt=en-us",
+    "description": "La Poste Pro lance un jeu-concours spécial Black Friday du 16 nov. au 6 déc. 2026 pour ses clients professionnels. Tentez de gagner des lots high-tech et voyages avec vos points fidélité.",
+    "source": "Bing News",
+    "category": "Voyages et séjours",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:16.353876+00:00"
+  },
+  {
+    "id": "a243c403165ca016",
+    "title": "Concours de Noël 2026 à Courcelles : décorez votre maison ou votre commerce et tentez de remporter un prix, voici comment participer ! - Sudinfo",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdUcyeUlYaFhqUEZ0YzN1LWtWUHFYdlhoLUtpemo3ZFcyaWtEQVE3cWNsWmNqZVZ0RC1nWHJSNzNyR18wYk1ZT2FKa1FQRXkwOWhFQ0FWUkJYczlfa1BjeVF3U0NRSkd0UklHOFFYaUFhU3pIYklOb1RIejFYRzdwWEZheFdac3JLVDM5N0NwdmZjWEh2N0VSZmZ3WmdsVHlDTFRwYlEtaTc0SXdOVmNXdlpVTi1PVHlQak9JQVB0Z1ZLWkdB?oc=5",
+    "description": " Concours de Noël 2026 à Courcelles : décorez votre maison ou votre commerce et tentez de remporter un prix, voici comment participer !    Sudinfo ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:17.530578+00:00"
+  },
+  {
+    "id": "55cdb2eca3fb08b4",
+    "title": "CONCOURS 💜 Calendrier de l'Avent – Jour 1 🎄 On ouvre la première case en beauté : aujourd'hui on mise sur les parfums et on gâte 5 d'entre vous avec un coffret Montblanc Legend Elixir ! L'élégance Montblanc réunie dans un coffret, à garder pour soi ou à - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zZzBzdkRIYjhJUEMwVllzZlBITW1IczREcnBEUV85b2l1WVNEcFNGQV9ZeFBEVktpMmNZS1VJdjU2TDhQWGgwMlhHUDBScUhCeHc?oc=5",
+    "description": " CONCOURS 💜 Calendrier de l'Avent – Jour 1 🎄 On ouvre la première case en beauté : aujourd'hui on mise sur les parfums et on gâte 5 d'entre vous avec un coffret Montblanc Legend Elixir ! L'élégance Montblanc réunie dans un coffret, à garder pour soi ou à    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.409853+00:00"
+  },
+  {
+    "id": "05629f795f9e9c6a",
+    "title": "🎄 Concours · Calendrier de l’Avent · Jour 2 Et si votre prochain coup de cœur Doriane vous attendait sous le sapin ? 🎁 On ouvre ensemble la deuxième case du calendrier de l’Avent Doriane Bijoux. À l’intérieur, une Carte Cadeau Doriane Bijoux de 100 € à g - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90M01UeFJ4UFI1TkZNY21nN3JkTmVTRjR4NVNjUkI2SGNLbW5semVqOS1ES19tWERyOEl6NGtZeUF0TjFKMmhDSjlOSzU2cG9MWmc?oc=5",
+    "description": " 🎄 Concours · Calendrier de l’Avent · Jour 2 Et si votre prochain coup de cœur Doriane vous attendait sous le sapin ? 🎁 On ouvre ensemble la deuxième case du calendrier de l’Avent Doriane Bijoux. À l’intérieur, une Carte Cadeau Doriane Bijoux de 100 € à g    Instagram ",
+    "source": "Google News",
+    "category": "Argent et bons d'achat",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.410140+00:00"
+  },
+  {
+    "id": "9bb69c8c941b5f4b",
+    "title": "#CONCOURS JOUR 02 🎄 Gagnez un casque beyerdynamic AVENTHO Y ! 🎧 ▶️ Pour participer, dites-nous quel morceau vous écouterez en premier avec ! 1️⃣ Tag un ami qui ne quitte jamais son casque ! 2️⃣ Partage en story 3️⃣ Follow @frandroid_off - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0aHVHSC02dkJQdU1MdWxvZkFNMWE1Y09aSVdodUZuTW1YSW55R2pEM2tQQlBqdDVpODZmU3F5WHkxTG5OVC1CR2lwNjVFNTVxWHc?oc=5",
+    "description": " #CONCOURS JOUR 02 🎄 Gagnez un casque beyerdynamic AVENTHO Y ! 🎧 ▶️ Pour participer, dites-nous quel morceau vous écouterez en premier avec ! 1️⃣ Tag un ami qui ne quitte jamais son casque ! 2️⃣ Partage en story 3️⃣ Follow @frandroid_off    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.412095+00:00"
+  },
+  {
+    "id": "a84dc2e031ee30ac",
+    "title": "🎄🎁 JEU CONCOURS – CALENDRIER DE L’AVENT 🎁🎄 ✨ JOUR 1 – À vous de jouer ! ✨ La magie de Noël s’invite à la ludothèque ! Pour patienter jusqu’aux fêtes, place aux énigmes, aux surprises et aux cadeaux ! 🎅 🔎 Aujourd’hui, on commence avec un gra - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rSkhlUm05MlhmcHFxZUhTWWxzQ1R5c3dJeXpqZkZTWm5ETllpcnVMaHVCMGVqRTRyYWlkTTF0N0ktMlZzZm43TF9FZ0dRYW1ZNkE?oc=5",
+    "description": " 🎄🎁 JEU CONCOURS – CALENDRIER DE L’AVENT 🎁🎄 ✨ JOUR 1 – À vous de jouer ! ✨ La magie de Noël s’invite à la ludothèque ! Pour patienter jusqu’aux fêtes, place aux énigmes, aux surprises et aux cadeaux ! 🎅 🔎 Aujourd’hui, on commence avec un gra    Instagram ",
+    "source": "Google News",
+    "category": "Jeux vidéo",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.415372+00:00"
+  },
+  {
+    "id": "4e73f73a6e19d5f2",
+    "title": "🎄 CALENDRIER DE L’AVENT 🎄 Ouvrez une nouvelle case chaque jour et tentez de gagner un cadeau ! 🎁 Concerts, spectacles, parcs et autres surprises… Lien en bio pour découvrir la première case dès demain 💙 - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CQ1hYdmN1aEVmdEM0S0FzUjF5QWhUYjllbi0wTzl1V1pNaTFPNHBkbmpuZWQyeE00MkZ3QWhBMTJNTU1QNXo0aEREdmNkNlRaYVE?oc=5",
+    "description": " 🎄 CALENDRIER DE L’AVENT 🎄 Ouvrez une nouvelle case chaque jour et tentez de gagner un cadeau ! 🎁 Concerts, spectacles, parcs et autres surprises… Lien en bio pour découvrir la première case dès demain 💙    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.415666+00:00"
+  },
+  {
+    "id": "f332822f23665373",
+    "title": "CALENDRIER DE L’AVENT - CONCOURS DE NOËL Nᵒ1 Gagne un coffret circuit à billes magnétiques Connetix grâce à @ilovejouets ❤️ On ouvre la première case du calendrier de l'Avent avec ce jeu concours pour gâter les enfants à la maison ou en class - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53NmJpd09CcnpZeS1KN2IxQTlUTEtHbFUwZnphRmZudTNwSUl0b21SWHJ2MlplVXdQMHljMkNrLWpTLV9xSENlYmlVLV9CVmpfbmc?oc=5",
+    "description": " CALENDRIER DE L’AVENT - CONCOURS DE NOËL Nᵒ1 Gagne un coffret circuit à billes magnétiques Connetix grâce à @ilovejouets ❤️ On ouvre la première case du calendrier de l'Avent avec ce jeu concours pour gâter les enfants à la maison ou en class    Instagram ",
+    "source": "Google News",
+    "category": "Jeux vidéo",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.416260+00:00"
+  },
+  {
+    "id": "8d6a4815dd65e801",
+    "title": "CONCOURS Calendrier de l'avent Yves Rocher Terminé Félicitations @audreynewtongo Pour jouer il faut : Être abonné à mon compte @simkovaj Inviter ses amis (1ami=1commentaire=1chance) Bonus 1: partager en story sans oublier de me tag Bonus 2: lik - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PdWZVWjY3ZkNSZ19ZeE1uTWZuaTVTZGRrd0pFZlJpVjJWdnZFcUtGZzBVN3lBVDB0bTNjR1JXaDVGR1QwUEs3NW1uV3l6a1FjNXc?oc=5",
+    "description": " CONCOURS Calendrier de l'avent Yves Rocher Terminé Félicitations @audreynewtongo Pour jouer il faut : Être abonné à mon compte @simkovaj Inviter ses amis (1ami=1commentaire=1chance) Bonus 1: partager en story sans oublier de me tag Bonus 2: lik    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": 1,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.416501+00:00"
+  },
+  {
+    "id": "f23aa173bd8e1100",
+    "title": "Concours Jour N°1 Bienvenue sur le calendrier de l'avent des 10 ans du média culturel Les Chroniques d'une Nantaise 🥳 Et comme 10 ans ça se fête, on te réserve une surprise chaque jour ! Aujourd'hui, avec KRUMPP, on t'offre 2 places pour le concert de Li - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zcEZILTNiNTN1dVMwdGtxMWl0bHlWbk9hUThWeHlwaFJKVDNZbE4tcW1qSHRub1hDVUo0WFZMNjNnTGo4bzBkMU9YUVRlUkg0RHc?oc=5",
+    "description": " Concours Jour N°1 Bienvenue sur le calendrier de l'avent des 10 ans du média culturel Les Chroniques d'une Nantaise 🥳 Et comme 10 ans ça se fête, on te réserve une surprise chaque jour ! Aujourd'hui, avec KRUMPP, on t'offre 2 places pour le concert de Li    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.416603+00:00"
+  },
+  {
+    "id": "cc13a822cb965409",
+    "title": "JEU CONCOURS CALENDRIER DE L’AVENT [Concours clôturé] Pour vous faire patienter jusqu’à Noël, nous vous faisons gagner 2 Calendriers de l’Avent Aroma-Zone : un pour vous et un pour la personne de votre choix. 24 soins iconiques, experts et sens - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aNERmMHZGcnB1cGx1emo3NmR2UWhnRVloT09uMWVQMzJPRGIxUEx5eW5faXdTZ0xoYk9MLVVzbGhjNGhqem01bHlBX1puVkVKNVE?oc=5",
+    "description": " JEU CONCOURS CALENDRIER DE L’AVENT [Concours clôturé] Pour vous faire patienter jusqu’à Noël, nous vous faisons gagner 2 Calendriers de l’Avent Aroma-Zone : un pour vous et un pour la personne de votre choix. 24 soins iconiques, experts et sens    Instagram ",
+    "source": "Google News",
+    "category": "Jeux vidéo",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.416693+00:00"
+  },
+  {
+    "id": "f48f3938255c3b13",
+    "title": "🎄 CONCOURS · Jour 1 du calendrier de l’Avent 🎁 On ouvre le calendrier avec le Collier Lena, l’un de vos grands coups de cœur ✨ Une petite croix brillante, toute en délicatesse 🤍 Pour participer : ❤️ Like ce post 💬 Commente en identifiant 2 ami(e)s (comme - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tYmFsSDVJbHVyNHpuOXdiTk1qZlFUQmNSeGRnWWduUmQ3UzVCRnZxRUJlNnI0UDNHRXdBS19TUW1vdmJ1OVJZT0pHSVp5MmRMbGc?oc=5",
+    "description": " 🎄 CONCOURS · Jour 1 du calendrier de l’Avent 🎁 On ouvre le calendrier avec le Collier Lena, l’un de vos grands coups de cœur ✨ Une petite croix brillante, toute en délicatesse 🤍 Pour participer : ❤️ Like ce post 💬 Commente en identifiant 2 ami(e)s (comme    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.417607+00:00"
+  },
+  {
+    "id": "c8b0ee0dff39303f",
+    "title": "✨🎄CONCOURS LEGAMI 🎄✨ 2 calendriers de l’Avent Legami à gagner J’ai acheté ce calendrier de l’Avent à Victoire et, en voyant ce petit village de Noël avec toutes ses maisonnettes, je me suis dit que j’avais envie de vous gâter aussi ⭐️ Du coup, je vous e - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zMWh3dHN6dWVHYlM0RFdIdVAyUTJ2bHE1X2l5WjlObUFLU2x6ZkMzekM5X1hWb2cydlJfZXFlQ1pxc3ViM3VHaGM1bzFnU1JRWFE?oc=5",
+    "description": " ✨🎄CONCOURS LEGAMI 🎄✨ 2 calendriers de l’Avent Legami à gagner J’ai acheté ce calendrier de l’Avent à Victoire et, en voyant ce petit village de Noël avec toutes ses maisonnettes, je me suis dit que j’avais envie de vous gâter aussi ⭐️ Du coup, je vous e    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.417757+00:00"
+  },
+  {
+    "id": "b745d7841835ff25",
+    "title": "🎄 CONCOURS CLÔTURÉ : 2 calendriers de l’Avent gourmands à gagner ! 🎁 LES GAGNANTS ONT ÉTÉ CONTACTÉS PAR DM ! Cette année, je m’associe à @bienmangercom pour faire gagner 2 calendriers de l’Avent 100 % pépites de producteurs 😍 🤞 PO - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDMTBaV3cxRzQ2cGp2Z3NTLVFQbWJzSS1Pb1RoNFFRekJJZXUtbDRUMjgteHdEUjJVRU9vMWRxU3k3MnVnaXVVUDc1VGlFekpCWWc?oc=5",
+    "description": " 🎄 CONCOURS CLÔTURÉ : 2 calendriers de l’Avent gourmands à gagner ! 🎁 LES GAGNANTS ONT ÉTÉ CONTACTÉS PAR DM ! Cette année, je m’associe à @bienmangercom pour faire gagner 2 calendriers de l’Avent 100 % pépites de producteurs 😍 🤞 PO    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.417947+00:00"
+  },
+  {
+    "id": "82546d145e60b709",
+    "title": "🎁 CONCOURS TERMINÉ, merci à tous ✨🎁 On est 23000 ici ! Mille mercis à tous ! Pour célébrer ce nouveau cap, je vous offre 2 calendriers de l’avent 🎄✨ N’hésitez pas à participer pour vous ou pour l’offrir à quelqu’un fan de papeterie. 🧚 Le calendrier de l’av - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sOFFBcVhDSE93UmpBTnA4azJabEwxQnJxWDZJMHZ0TVJDNGhrdVBnQkxOZHpOY2cxaXR6YkRaNkFzM3Y2WV82X0o2NjVWbDV3X3c?oc=5",
+    "description": " 🎁 CONCOURS TERMINÉ, merci à tous ✨🎁 On est 23000 ici ! Mille mercis à tous ! Pour célébrer ce nouveau cap, je vous offre 2 calendriers de l’avent 🎄✨ N’hésitez pas à participer pour vous ou pour l’offrir à quelqu’un fan de papeterie. 🧚 Le calendrier de l’av    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.418672+00:00"
+  },
+  {
+    "id": "9424f7d4c2a98ca8",
+    "title": "⭐️À l'occasion des fêtes de fin d'année, nous vous proposons un calendrier de l'avent ! 24 cases, 25 chances de remporter un cadeau Pika Édition en cette fin d'année ! Connectez-vous chaque jour (via le l𝗹𝗶𝗲𝗻 𝗱𝗮𝗻𝘀 𝗻𝗼𝘁𝗿𝗲 𝗯𝗶𝗼) pour ouvrir la case du j - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LTWNzMWtLdzZrckZWbVhLNFprRFFtUnhxdXVoS1A3OUZReVRwdy1aeHc5U0Z5Ml9NbHNTcWpiRzRYcFhSRF9hT3kzTnVoV3N5Y0E?oc=5",
+    "description": " ⭐️À l'occasion des fêtes de fin d'année, nous vous proposons un calendrier de l'avent ! 24 cases, 25 chances de remporter un cadeau Pika Édition en cette fin d'année ! Connectez-vous chaque jour (via le l𝗹𝗶𝗲𝗻 𝗱𝗮𝗻𝘀 𝗻𝗼𝘁𝗿𝗲 𝗯𝗶𝗼) pour ouvrir la case du j    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 25,
+    "interest_score": 25,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.418772+00:00"
   },
   {
     "id": "512921437a0ae614",
@@ -1537,7 +2620,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349494+00:00"
+    "found_at": "2026-12-01T18:56:09.349494+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "548975da7bc305a8",
@@ -1548,7 +2635,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349617+00:00"
+    "found_at": "2026-12-01T18:56:09.349617+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "fb5da6b730aa9588",
@@ -1559,7 +2650,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349766+00:00"
+    "found_at": "2026-12-01T18:56:09.349766+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "da6b8cdc6f71794e",
@@ -1570,7 +2665,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349885+00:00"
+    "found_at": "2026-12-01T18:56:09.349885+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "a988c8af230eb934",
@@ -1581,7 +2680,11 @@
     "category": "Voyages et séjours",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.727900+00:00"
+    "found_at": "2026-12-01T18:56:09.727900+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "cc424bf1cbc46738",
@@ -1592,7 +2695,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:10.346121+00:00"
+    "found_at": "2026-12-01T18:56:10.346121+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "10dd2ce395ae29fa",
@@ -1603,7 +2710,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:11.380695+00:00"
+    "found_at": "2026-12-01T18:56:11.380695+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "778d72e26079496f",
@@ -1614,7 +2725,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:11.380964+00:00"
+    "found_at": "2026-12-01T18:56:11.380964+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "3783148a3491e475",
@@ -1625,7 +2740,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:11.381077+00:00"
+    "found_at": "2026-12-01T18:56:11.381077+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "632fef6c751661dd",
@@ -1636,7 +2755,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:11.381112+00:00"
+    "found_at": "2026-12-01T18:56:11.381112+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "42357fe925b63397",
@@ -1647,7 +2770,11 @@
     "category": "Argent et bons d'achat",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:11.621044+00:00"
+    "found_at": "2026-12-01T18:56:11.621044+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "c8c656ba03c99e0f",
@@ -1658,7 +2785,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.638751+00:00"
+    "found_at": "2026-12-01T18:56:12.638751+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "56423793c19a7f59",
@@ -1669,7 +2800,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.638834+00:00"
+    "found_at": "2026-12-01T18:56:12.638834+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "3874c3acb7a32e4d",
@@ -1680,7 +2815,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.639019+00:00"
+    "found_at": "2026-12-01T18:56:12.639019+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "959a5cefe99e3976",
@@ -1691,7 +2830,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.639358+00:00"
+    "found_at": "2026-12-01T18:56:12.639358+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "3c8eea06fde4b7ee",
@@ -1702,7 +2845,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.639568+00:00"
+    "found_at": "2026-12-01T18:56:12.639568+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "2d31b1f41d16469f",
@@ -1713,7 +2860,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.639736+00:00"
+    "found_at": "2026-12-01T18:56:12.639736+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "9e7589dd1812f530",
@@ -1724,7 +2875,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.640149+00:00"
+    "found_at": "2026-12-01T18:56:12.640149+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "dc8faf75a5fedafb",
@@ -1735,7 +2890,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.640195+00:00"
+    "found_at": "2026-12-01T18:56:12.640195+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "3e8df6dfdfd656c0",
@@ -1746,7 +2905,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527497+00:00"
+    "found_at": "2026-12-01T18:56:13.527497+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "6355cb3de4a778f3",
@@ -1757,7 +2920,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527722+00:00"
+    "found_at": "2026-12-01T18:56:13.527722+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "98150a20c7c43c02",
@@ -1768,7 +2935,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527802+00:00"
+    "found_at": "2026-12-01T18:56:13.527802+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "f96db544f41442fc",
@@ -1779,7 +2950,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.465782+00:00"
+    "found_at": "2026-12-01T18:56:14.465782+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "09a0ab53bfef4fbf",
@@ -1790,7 +2965,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.465817+00:00"
+    "found_at": "2026-12-01T18:56:14.465817+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "34d9ecada2da66f0",
@@ -1801,7 +2980,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.466030+00:00"
+    "found_at": "2026-12-01T18:56:14.466030+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "bd37afd6c4ff808c",
@@ -1812,7 +2995,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.466365+00:00"
+    "found_at": "2026-12-01T18:56:14.466365+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "be525028666a739d",
@@ -1823,7 +3010,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.466529+00:00"
+    "found_at": "2026-12-01T18:56:14.466529+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "9ffb702d3f160052",
@@ -1834,7 +3025,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.467156+00:00"
+    "found_at": "2026-12-01T18:56:14.467156+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "6ce0f7808e36f5ee",
@@ -1845,7 +3040,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:15.229695+00:00"
+    "found_at": "2026-12-01T18:56:15.229695+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "54619545232ea759",
@@ -1856,7 +3055,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862672+00:00"
+    "found_at": "2026-12-01T18:56:17.862672+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "9c809e689f245815",
@@ -1867,7 +3070,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863288+00:00"
+    "found_at": "2026-12-01T18:56:17.863288+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "e36e77ba9efc619b",
@@ -1878,7 +3085,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863331+00:00"
+    "found_at": "2026-12-01T18:56:17.863331+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "e262f5da88ea7cd4",
@@ -1889,7 +3100,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863522+00:00"
+    "found_at": "2026-12-01T18:56:17.863522+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "c38c952a4c69ac99",
@@ -1900,7 +3115,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863839+00:00"
+    "found_at": "2026-12-01T18:56:17.863839+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "b8cc9ad039d65c0a",
@@ -1911,7 +3130,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864202+00:00"
+    "found_at": "2026-12-01T18:56:17.864202+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "0e43304d03ab6b76",
@@ -1922,7 +3145,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864613+00:00"
+    "found_at": "2026-12-01T18:56:17.864613+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "d9e815cf27a79244",
@@ -1933,7 +3160,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864660+00:00"
+    "found_at": "2026-12-01T18:56:17.864660+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "d1d8b9be0e21b18f",
@@ -1944,7 +3175,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864794+00:00"
+    "found_at": "2026-12-01T18:56:17.864794+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "adce65113e5e439e",
@@ -1955,7 +3190,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864822+00:00"
+    "found_at": "2026-12-01T18:56:17.864822+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "5af531c2b27ea2cc",
@@ -1966,7 +3205,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865365+00:00"
+    "found_at": "2026-12-01T18:56:17.865365+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "6fe56d74d7cfd5f3",
@@ -1977,7 +3220,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865834+00:00"
+    "found_at": "2026-12-01T18:56:17.865834+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "041525fdd1ef679b",
@@ -1988,7 +3235,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.210346+00:00"
+    "found_at": "2026-12-02T16:06:12.210346+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "cfd84bdba5432ae2",
@@ -1999,7 +3250,11 @@
     "category": "Voyages et séjours",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.494700+00:00"
+    "found_at": "2026-12-02T16:06:12.494700+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "14544d23628e6d76",
@@ -2010,7 +3265,11 @@
     "category": "Argent et bons d'achat",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.494774+00:00"
+    "found_at": "2026-12-02T16:06:12.494774+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "64fa0dbe0ca05ded",
@@ -2021,7 +3280,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:13.080932+00:00"
+    "found_at": "2026-12-02T16:06:13.080932+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "bb129702a6ab3a93",
@@ -2032,7 +3295,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:14.091787+00:00"
+    "found_at": "2026-12-02T16:06:14.091787+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "a9cc87c0bdb97a1a",
@@ -2043,7 +3310,11 @@
     "category": "Argent et bons d'achat",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:14.091851+00:00"
+    "found_at": "2026-12-02T16:06:14.091851+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "cb3257896ce374c6",
@@ -2054,7 +3325,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:15.519209+00:00"
+    "found_at": "2026-12-02T16:06:15.519209+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "29a18319d90d294f",
@@ -2065,7 +3340,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:16.049977+00:00"
+    "found_at": "2026-12-02T16:06:16.049977+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "6caee5ab32647bfd",
@@ -2076,7 +3355,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.106173+00:00"
+    "found_at": "2026-12-02T16:06:17.106173+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "bbcca97da5f80375",
@@ -2087,7 +3370,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.106406+00:00"
+    "found_at": "2026-12-02T16:06:17.106406+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "873c6aea1ec56a85",
@@ -2098,7 +3385,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.106980+00:00"
+    "found_at": "2026-12-02T16:06:17.106980+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "42c93949b6ddff0f",
@@ -2109,7 +3400,11 @@
     "category": "Argent et bons d'achat",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.107186+00:00"
+    "found_at": "2026-12-02T16:06:17.107186+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "815145d73571cfef",
@@ -2120,7 +3415,11 @@
     "category": "Argent et bons d'achat",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.107362+00:00"
+    "found_at": "2026-12-02T16:06:17.107362+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "c5bb4176ebd8ee58",
@@ -2131,7 +3430,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.934609+00:00"
+    "found_at": "2026-12-02T16:06:17.934609+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "74e7fd3f3fbedb81",
@@ -2142,7 +3445,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.934803+00:00"
+    "found_at": "2026-12-02T16:06:17.934803+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "864bba60e378cf26",
@@ -2153,7 +3460,11 @@
     "category": "High-tech",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.936253+00:00"
+    "found_at": "2026-12-02T16:06:17.936253+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "1bdd8ec4ac304e69",
@@ -2164,7 +3475,11 @@
     "category": "Autres",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.936559+00:00"
+    "found_at": "2026-12-02T16:06:17.936559+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "eb10978f97bf4a01",
@@ -2175,7 +3490,11 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.549801+00:00"
+    "found_at": "2026-12-02T16:06:19.549801+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "fbb8dacbaa7b1df8",
@@ -2186,7 +3505,164 @@
     "category": "Jeux vidéo",
     "score": 20,
     "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.550410+00:00"
+    "found_at": "2026-12-02T16:06:19.550410+00:00",
+    "interest_score": 20,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
+  },
+  {
+    "id": "ec1903df614b6e3c",
+    "title": "Le grand Calendrier de l’Avent du groupe Nice-Matin : plus de 25 000 € de cadeaux à gagner",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11272bd3ec45dea0588d2dc126032a&url=https%3a%2f%2fwww.nicematin.com%2floisirs%2fle-grand-calendrier-de-l-avent-du-groupe-nice-matin-plus-de-25-000-de-cadeaux-a-gagner-10768189&c=6397647563199050189&mkt=en-us",
+    "description": "Et si, cette année, le mois de décembre vous réservait bien plus que des chocolats? Des séjours d’exception, des nuits dans des hôtels prestigieux, des expériences inoubliables et de nombreux cadeaux… ...",
+    "source": "Bing News",
+    "category": "Voyages et séjours",
+    "score": 20,
+    "interest_score": 20,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:11.397628+00:00"
+  },
+  {
+    "id": "d11c48476d17d9a1",
+    "title": "Saint-Mihiel. Jeu-concours du calendrier de l’avent de l’office du tourisme : 1 740 euros de lots à gagner",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11272bd3ec45dea0588d2dc126032a&url=https%3a%2f%2fwww.estrepublicain.fr%2fsociete%2f2026%2f11%2f28%2fjeu-concours-du-calendrier-de-l-avent-de-l-office-du-tourisme-1-740-euros-de-lots-a-gagner&c=375621915087556943&mkt=en-us",
+    "description": "Pour le plus grand bonheur de ses visiteurs, l’office de tourisme Cœur de Lorraine renoue avec le jeu-concours du calendrier de l’avent, dont la ...",
+    "source": "Bing News",
+    "category": "Argent et bons d'achat",
+    "score": 20,
+    "interest_score": 20,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:11.397849+00:00"
+  },
+  {
+    "id": "e427fbaa6bf8177e",
+    "title": "Bateaux Parisiens fête ses 70 ans avec 70 croisières à gagner",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11272c9c714655834c7bde62ce68cf&url=https%3a%2f%2fwww.tourmag.com%2fBateaux-Parisiens-fete-ses-70-ans-avec-70-croisieres-a-gagner_a134276.html&c=18270335060301764928&mkt=en-us",
+    "description": "À l’occasion de son 70e anniversaire, Bateaux Parisiens met en jeu 70 croisières sur la Seine. L’opération se déroulera du 3 au 17 décembre 2026 sur le compte Instagram de la compagnie. Fondée en 1956 ...",
+    "source": "Bing News",
+    "category": "Jeux vidéo",
+    "score": 20,
+    "interest_score": 20,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:13.124943+00:00"
+  },
+  {
+    "id": "73ba15d8f445eb5e",
+    "title": "Saint-Mihiel. Jeu-concours du calendrier de l’avent de l’office du tourisme : 1 740 euros de lots à gagner",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11272c9c714655834c7bde62ce68cf&url=https%3a%2f%2fwww.estrepublicain.fr%2fsociete%2f2026%2f11%2f28%2fjeu-concours-du-calendrier-de-l-avent-de-l-office-du-tourisme-1-740-euros-de-lots-a-gagner&c=375621915087556943&mkt=en-us",
+    "description": "Pour le plus grand bonheur de ses visiteurs, l’office de tourisme Cœur de Lorraine renoue avec le jeu-concours du calendrier de l’avent, dont la ...",
+    "source": "Bing News",
+    "category": "Argent et bons d'achat",
+    "score": 20,
+    "interest_score": 20,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:13.125008+00:00"
+  },
+  {
+    "id": "b32dd08a1fe3c673",
+    "title": "#Concours spécial Noël (jour 2) : une enceinte JBL Flip 7 à gagner - iPhoneAddict.fr",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUdMeHhzbnktb2x5VUlwcWxEZFRsRy1rVWlYeTZsTEhJTmF4Qi1TUDAwVnZSb2pkMmcxWDFpX1VGaWU4Ujh1by1WcERVUGlOMS1zTjNacllVaDQzY2dXcUtxeV9UQmNZVGt4elVER3NWM2hSOGUtV0JTYmZsRGd2eXhsSVc2R3RaUld5cQ?oc=5",
+    "description": " #Concours spécial Noël (jour 2) : une enceinte JBL Flip 7 à gagner    iPhoneAddict.fr ",
+    "source": "Google News",
+    "category": "High-tech",
+    "score": 20,
+    "interest_score": 20,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:13.674973+00:00"
+  },
+  {
+    "id": "e45481e97dabcf95",
+    "title": "Miss France 2027 : une candidate âgée de 38 ans et maman de deux enfants, du jamais-vu dans l'histoire du concours, Mandy Goudal pourrait-elle gagner - ladepeche.fr",
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPV1VpQi11M01LczVWSS1rZk1xcWR4Z1NLX212Wkhfbno3YVFfMjZoUkNUbzFtNEZKS25mRmtqQ1c5bm83TWJGMTQtYVZNTVRaZXBTenRlTjl0QVN1RmtVTEhoTTU2eFFVSFBnSkY4Rms3bEtvTUhwUzRZMUVWUzh3elFaSm9HOGkzX0pNX3AwOG4zOGVzczFkakNqR0xmaW00OUpmN084LWZjblNDVUVBcGVhTFpOdE1JMFlFakxRS0w2WUdCaUZBdXIxaXhtQXVPOXlVR0FnTzFtVE1OZmZIZERYNHlDZzIzclhhZUZMZldoekRSTlYxZU9pYl85ZWNGS0VlZnBsdVYyT3RkdXEyY0VLQUlBX2dIbWp6UWR3?oc=5",
+    "description": " Miss France 2027 : une candidate âgée de 38 ans et maman de deux enfants, du jamais-vu dans l'histoire du concours, Mandy Goudal pourrait-elle gagner    ladepeche.fr ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 20,
+    "interest_score": 20,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:14.388110+00:00"
+  },
+  {
+    "id": "18a3c81135821adf",
+    "title": "Créer sa start-up, être accompagné un an et gagner jusqu’à 5 000 euros : un concours pour passer à l’action près d’Agen - ladepeche.fr",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZGk2TmRldUdIUVNOX1htVGN2X2x4U01mamFpSEJZQ2NFRzRyQWxWS0hzQ1JMT19BY2EyOWpjSnEtcnBXWVpCSGJfLVd2NzU1QXdLNGZDMTdPZkV0UDY0Uy16ZVZZTVRLdFNRRk5jQnVKTUUtWG1VcXl5UGE2eHZGTm9qamdlUnNCRlB3WGwxWThVZEc0aGhYNG9RTTdnRktkc2g3QjNRazlyYkh0eVRkSXlFTnNHbDcwczRhRHFwd0N3aW1FUFhvR1NHMkpCeEpSUFgzcHZJOGRXM0J3RG9fQWVYNElWMk83UzVJUi1JOHgySm9q?oc=5",
+    "description": " Créer sa start-up, être accompagné un an et gagner jusqu’à 5 000 euros : un concours pour passer à l’action près d’Agen    ladepeche.fr ",
+    "source": "Google News",
+    "category": "Argent et bons d'achat",
+    "score": 20,
+    "interest_score": 20,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:16.137758+00:00"
+  },
+  {
+    "id": "fbe7b68ac234a059",
+    "title": "LOT 1 — CALENDRIER DE L’AVENT 2026 🎁 C’est parti pour le premier concours de cette édition 2026 ! Pour commencer ce mois de décembre en beauté, je vous propose de remporter un coffret @manucurist avec son kit complet (avec 3 couleurs au choix) - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PcGliTmI4QVNtOXBSQTlsSFNWRnpNcWFzTnNuQ2Z3S25xblFtRjhsWG9ZdEdPaXMwejdPS2s4aW9nQUNUMGhMcGctdHpKbjRSSHc?oc=5",
+    "description": " LOT 1 — CALENDRIER DE L’AVENT 2026 🎁 C’est parti pour le premier concours de cette édition 2026 ! Pour commencer ce mois de décembre en beauté, je vous propose de remporter un coffret @manucurist avec son kit complet (avec 3 couleurs au choix)    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 20,
+    "interest_score": 20,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.412873+00:00"
+  },
+  {
+    "id": "533c6f41787054e4",
+    "title": "✨ CONCOURS TERMINÉ ✨ [gagnante @access_lie | 🫶🏻] 25 biscuits, 25 petites surprises et une belle façon de patienter jusqu’à Noël. Nous vous offrons notre calendrier de l’Avent 2026, avec nos biscuits décorés et fabriqués à la main dans notre atelier. 🤍 P - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NczhNdzFueWtEaGdXRmlSYWpzVXJJMFhUVTBCRjdnWnIydmRNMmRxdTVkb3Z3TFlpSHExZDdXUVBUX0F0WWNrVjV1Umo3bDZtclE?oc=5",
+    "description": " ✨ CONCOURS TERMINÉ ✨ [gagnante @access_lie | 🫶🏻] 25 biscuits, 25 petites surprises et une belle façon de patienter jusqu’à Noël. Nous vous offrons notre calendrier de l’Avent 2026, avec nos biscuits décorés et fabriqués à la main dans notre atelier. 🤍 P    Instagram ",
+    "source": "Google News",
+    "category": "Autres",
+    "score": 20,
+    "interest_score": 20,
+    "comments_count": null,
+    "winners_count": null,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false,
+    "status": "À vérifier",
+    "found_at": "2026-12-03T08:24:18.417088+00:00"
   },
   {
     "id": "94d2b988cb68c93b",
@@ -2197,7 +3673,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349393+00:00"
+    "found_at": "2026-12-01T18:56:09.349393+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "b3da0c5abdec1c76",
@@ -2208,7 +3688,11 @@
     "category": "High-tech",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349550+00:00"
+    "found_at": "2026-12-01T18:56:09.349550+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "03b2d51a821e12ff",
@@ -2219,7 +3703,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349668+00:00"
+    "found_at": "2026-12-01T18:56:09.349668+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "e285b04f709bd449",
@@ -2230,7 +3718,11 @@
     "category": "High-tech",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.349859+00:00"
+    "found_at": "2026-12-01T18:56:09.349859+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "77cbd7d006e9737e",
@@ -2241,7 +3733,11 @@
     "category": "Électroménager",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.350007+00:00"
+    "found_at": "2026-12-01T18:56:09.350007+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "bf6f197e392db261",
@@ -2252,7 +3748,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.350066+00:00"
+    "found_at": "2026-12-01T18:56:09.350066+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "9e4f315139a7a92f",
@@ -2263,7 +3763,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.350097+00:00"
+    "found_at": "2026-12-01T18:56:09.350097+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "016bf89525897918",
@@ -2274,7 +3778,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.350171+00:00"
+    "found_at": "2026-12-01T18:56:09.350171+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "9470d8f7f759d78e",
@@ -2285,7 +3793,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.350194+00:00"
+    "found_at": "2026-12-01T18:56:09.350194+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "a15afea0f0583993",
@@ -2296,7 +3808,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.350222+00:00"
+    "found_at": "2026-12-01T18:56:09.350222+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "0e3b7b81b98b545a",
@@ -2307,7 +3823,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.727873+00:00"
+    "found_at": "2026-12-01T18:56:09.727873+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "ca48de0a41bcc386",
@@ -2318,7 +3838,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:09.727985+00:00"
+    "found_at": "2026-12-01T18:56:09.727985+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "2de6c0fc743a8df9",
@@ -2329,7 +3853,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:10.346254+00:00"
+    "found_at": "2026-12-01T18:56:10.346254+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "d72be077a207463f",
@@ -2340,7 +3868,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:10.346483+00:00"
+    "found_at": "2026-12-01T18:56:10.346483+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "51d0fd5e19b1c708",
@@ -2351,7 +3883,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:10.346647+00:00"
+    "found_at": "2026-12-01T18:56:10.346647+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "52eb4f8fbf772923",
@@ -2362,7 +3898,11 @@
     "category": "High-tech",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:10.346765+00:00"
+    "found_at": "2026-12-01T18:56:10.346765+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "9188a56ad2573ccc",
@@ -2373,7 +3913,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:11.380579+00:00"
+    "found_at": "2026-12-01T18:56:11.380579+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "2d1ea33180943828",
@@ -2384,7 +3928,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:11.380911+00:00"
+    "found_at": "2026-12-01T18:56:11.380911+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "6352e163751ab495",
@@ -2395,7 +3943,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.639889+00:00"
+    "found_at": "2026-12-01T18:56:12.639889+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "41f3ed1b0bc2ae49",
@@ -2406,7 +3958,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.640034+00:00"
+    "found_at": "2026-12-01T18:56:12.640034+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "810b238dbd065005",
@@ -2417,7 +3973,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.640062+00:00"
+    "found_at": "2026-12-01T18:56:12.640062+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "96aa2baf15f53f1e",
@@ -2428,7 +3988,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.640180+00:00"
+    "found_at": "2026-12-01T18:56:12.640180+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "c225e60506d4376b",
@@ -2439,7 +4003,11 @@
     "category": "High-tech",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:12.640341+00:00"
+    "found_at": "2026-12-01T18:56:12.640341+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "3994525a54b9beed",
@@ -2450,7 +4018,11 @@
     "category": "Voyages et séjours",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527472+00:00"
+    "found_at": "2026-12-01T18:56:13.527472+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "479bb932449dc1e3",
@@ -2461,7 +4033,11 @@
     "category": "Voyages et séjours",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527642+00:00"
+    "found_at": "2026-12-01T18:56:13.527642+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "f7b374b921535d32",
@@ -2472,7 +4048,11 @@
     "category": "High-tech",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527663+00:00"
+    "found_at": "2026-12-01T18:56:13.527663+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "cafa7ab767958411",
@@ -2483,7 +4063,11 @@
     "category": "Voyages et séjours",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527707+00:00"
+    "found_at": "2026-12-01T18:56:13.527707+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "be3128dc35b49a79",
@@ -2494,7 +4078,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527848+00:00"
+    "found_at": "2026-12-01T18:56:13.527848+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "8fd8ba4e73604e0d",
@@ -2505,7 +4093,11 @@
     "category": "Voyages et séjours",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527872+00:00"
+    "found_at": "2026-12-01T18:56:13.527872+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "5277250fb4f47990",
@@ -2516,7 +4108,11 @@
     "category": "Voyages et séjours",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.527931+00:00"
+    "found_at": "2026-12-01T18:56:13.527931+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "cf755d15c42312a1",
@@ -2527,7 +4123,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.528182+00:00"
+    "found_at": "2026-12-01T18:56:13.528182+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "ec2906c2f2808d1f",
@@ -2538,7 +4138,11 @@
     "category": "Voyages et séjours",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.528250+00:00"
+    "found_at": "2026-12-01T18:56:13.528250+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "4c6b8ff5934c32fd",
@@ -2549,7 +4153,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:13.528293+00:00"
+    "found_at": "2026-12-01T18:56:13.528293+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "f9ea6bed308a6b6a",
@@ -2560,7 +4168,11 @@
     "category": "Argent et bons d'achat",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.465526+00:00"
+    "found_at": "2026-12-01T18:56:14.465526+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "0cd6e10284e52674",
@@ -2571,7 +4183,11 @@
     "category": "Argent et bons d'achat",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.465688+00:00"
+    "found_at": "2026-12-01T18:56:14.465688+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "eb7d991dff473576",
@@ -2582,7 +4198,11 @@
     "category": "Argent et bons d'achat",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.465867+00:00"
+    "found_at": "2026-12-01T18:56:14.465867+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "28a5a44aa1a852ef",
@@ -2593,7 +4213,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.465940+00:00"
+    "found_at": "2026-12-01T18:56:14.465940+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "b800344e279178d1",
@@ -2604,7 +4228,11 @@
     "category": "High-tech",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.466253+00:00"
+    "found_at": "2026-12-01T18:56:14.466253+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "6d5c738f43b1e24f",
@@ -2615,7 +4243,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.466413+00:00"
+    "found_at": "2026-12-01T18:56:14.466413+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "bd493721d79bb80c",
@@ -2626,7 +4258,11 @@
     "category": "Argent et bons d'achat",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.466785+00:00"
+    "found_at": "2026-12-01T18:56:14.466785+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "77120e789527ab66",
@@ -2637,7 +4273,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.466834+00:00"
+    "found_at": "2026-12-01T18:56:14.466834+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "c96a6c1901b6249b",
@@ -2648,7 +4288,11 @@
     "category": "Argent et bons d'achat",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.466972+00:00"
+    "found_at": "2026-12-01T18:56:14.466972+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "a8a569f76d06d3b1",
@@ -2659,7 +4303,11 @@
     "category": "High-tech",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.467002+00:00"
+    "found_at": "2026-12-01T18:56:14.467002+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "f5cb21b92495a285",
@@ -2670,7 +4318,11 @@
     "category": "Argent et bons d'achat",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.467082+00:00"
+    "found_at": "2026-12-01T18:56:14.467082+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "0c78d60d80955d57",
@@ -2681,7 +4333,11 @@
     "category": "Argent et bons d'achat",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:14.467174+00:00"
+    "found_at": "2026-12-01T18:56:14.467174+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "7dbe3106f54d2a0e",
@@ -2692,7 +4348,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:15.229148+00:00"
+    "found_at": "2026-12-01T18:56:15.229148+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "3096aa40b17dc3d2",
@@ -2703,7 +4363,11 @@
     "category": "High-tech",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:15.229199+00:00"
+    "found_at": "2026-12-01T18:56:15.229199+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "fbcfa0e680c68f0b",
@@ -2714,7 +4378,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:16.198996+00:00"
+    "found_at": "2026-12-01T18:56:16.198996+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "af354891e17e904d",
@@ -2725,7 +4393,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:16.199223+00:00"
+    "found_at": "2026-12-01T18:56:16.199223+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "cea0dff1f39159c2",
@@ -2736,7 +4408,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:16.199920+00:00"
+    "found_at": "2026-12-01T18:56:16.199920+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "c3ff2039c887897e",
@@ -2747,7 +4423,11 @@
     "category": "High-tech",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:16.939132+00:00"
+    "found_at": "2026-12-01T18:56:16.939132+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "4fb638d57fd7ccbc",
@@ -2758,7 +4438,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:16.939221+00:00"
+    "found_at": "2026-12-01T18:56:16.939221+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "f87fde6b2e7aa6cc",
@@ -2769,7 +4453,11 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862289+00:00"
+    "found_at": "2026-12-01T18:56:17.862289+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "b6e6361b0c7f7861",
@@ -2780,7 +4468,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.862384+00:00"
+    "found_at": "2026-12-01T18:56:17.862384+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "06de71013b09f829",
@@ -2791,7 +4483,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863566+00:00"
+    "found_at": "2026-12-01T18:56:17.863566+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "77ac69a5ba274a58",
@@ -2802,7 +4498,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.863655+00:00"
+    "found_at": "2026-12-01T18:56:17.863655+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "81133206fcfccf20",
@@ -2813,7 +4513,11 @@
     "category": "High-tech",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864055+00:00"
+    "found_at": "2026-12-01T18:56:17.864055+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "d9f2ffb3e2eb3e66",
@@ -2824,7 +4528,11 @@
     "category": "High-tech",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864364+00:00"
+    "found_at": "2026-12-01T18:56:17.864364+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "6550f95a4faf90c6",
@@ -2835,7 +4543,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.864472+00:00"
+    "found_at": "2026-12-01T18:56:17.864472+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "e28ee7e9b7563244",
@@ -2846,7 +4558,11 @@
     "category": "Autres",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865212+00:00"
+    "found_at": "2026-12-01T18:56:17.865212+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   },
   {
     "id": "620a33621d0e09c8",
@@ -2857,446 +4573,10 @@
     "category": "Jeux vidéo",
     "score": 15,
     "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.865568+00:00"
-  },
-  {
-    "id": "bdcb85b62fc3593b",
-    "title": "🎁 CONCOURS CALENDRIER DE L’AVENT FDJ d’une valeur de 50€ ! 🎁 Pour tenter de remporter ce super calendrier de l’avent FDJ, c’est très simple : 1️⃣ Reposter cette publication en story 2️⃣ Identifier la personne de ton choix dans les commentaires + ê - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3WDAyenBoOXMzLURaYXlDaTk2SEVzclU5X1hGakZEcHdqZ1dLN3BNNWlhSFB3TTlPRFE4QUhRck9FcjlxVjg0Y2FBQTYweV9WRFE?oc=5",
-    "description": " 🎁 CONCOURS CALENDRIER DE L’AVENT FDJ d’une valeur de 50€ ! 🎁 Pour tenter de remporter ce super calendrier de l’avent FDJ, c’est très simple : 1️⃣ Reposter cette publication en story 2️⃣ Identifier la personne de ton choix dans les commentaires + ê &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.866082+00:00"
-  },
-  {
-    "id": "0095605f5bc6f067",
-    "title": "🎄Concours de Noël 🎄 Gagnes un calendrier de l’avent du Thé Dammann Frère ! Il te suffit de suivre les deux comptes: @lapetitecuillere.25 et @marotteetcharlie, de liker ce post et de laisser un commentaire sous ce post. La personne gagnante pourra récupé - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5va0JBWDVNXzdvbFZGYjFTMy12SlpBUVptREZvWlc5dXdGTUxZZmE0NGw4TGJLRndqWGNSSVFoSG9JdllWOEFtLW9tRVFhMnNwUlE?oc=5",
-    "description": " 🎄Concours de Noël 🎄 Gagnes un calendrier de l’avent du Thé Dammann Frère ! Il te suffit de suivre les deux comptes: @lapetitecuillere.25 et @marotteetcharlie, de liker ce post et de laisser un commentaire sous ce post. La personne gagnante pourra récupé &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.866171+00:00"
-  },
-  {
-    "id": "4489e240defb48f1",
-    "title": "✨ JEU CONCOURS CALENDRIER DE L’AVENT ✨ Attendre Noël sans calendrier de l’Avent, c’est un peu comme une raclette sans fromage, ça n’a aucun sens 😏 Alors cette année, Cap Sud vous bichonne et vous offre un calendrier parmi une sélection ! Pour - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xY1NTTndjaDFVSV9sZXpxWEN2bDlGSkZJVVZ5dHpESlhFdFltczVFRlkwQnJkM1o0dzlZLVdUUU1mT1lpTm1WbWhMcXVEVmZIc1E?oc=5",
-    "description": " ✨ JEU CONCOURS CALENDRIER DE L’AVENT ✨ Attendre Noël sans calendrier de l’Avent, c’est un peu comme une raclette sans fromage, ça n’a aucun sens 😏 Alors cette année, Cap Sud vous bichonne et vous offre un calendrier parmi une sélection ! Pour &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Jeux vidéo",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-01T18:56:17.866350+00:00"
-  },
-  {
-    "id": "955608318d07f8f4",
-    "title": "Calendrier de l'Avent JOL 2026 - Jour 2 : Rangez vos idées avec 41 clés de Wilmot Works It Out ! - JeuxOnLine",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3BHRWpuRnRNbld6MEhld2tTVVRkZnY0VG1uYzRBZXZlekp1TmFOdXR1X1l3NjZheHZsTldYeGh4Qm5Oa1pNdlZZVy1ZYXBIdndDNnZ4R2tQV0NpTXd4X3JWMl9hSy1tQjZ4aklSUHNvNng2OUtBVHZlR0pQOHZpMkRkWk5iTFZraF9wQ3JneE03Z2V0VHU4emM2aWRtaUg4QlFMNEduTEI4Y19LZmJWYXZrZjZpa2NV?oc=5",
-    "description": " Calendrier de l'Avent JOL 2026 - Jour 2 : Rangez vos idées avec 41 clés de Wilmot Works It Out ! &nbsp;&nbsp; JeuxOnLine ",
-    "source": "Google News",
-    "category": "Jeux vidéo",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.209718+00:00"
-  },
-  {
-    "id": "8a6119cf7b56be68",
-    "title": "Calendrier de l’Avent 2026 : Un blender et une machine à dessert à gagner - 20 Minutes",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeTJvUWNYZmxod25RZFloNEtmUUI3YmRwTE5NOWR0clBtM25SYllCUGxJUUk4c0FiTmxjMnJGazZrS1k5VXh1ZjVWWExlcTc3bUJ4ZmQ4U0d3SnV3OEJ4c3dsdEVfNloxQ0NmWnY4T0pNRDNxWFJWUTg0aF9DWk5JQUZBa3gxazRYSEdrLV9HTjNlZnNpVkpsVWhPWlpKMll3dXNkeEE2YUxZdzFYZ0d1VjUySEFpVGp4eDRpc3lFemFVdUM1eUY0RDFreTBKT0QtQmFUM3JlMTZMVVlMV2Iw?oc=5",
-    "description": " Calendrier de l’Avent 2026 : Un blender et une machine à dessert à gagner &nbsp;&nbsp; 20 Minutes ",
-    "source": "Google News",
-    "category": "High-tech",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.210396+00:00"
-  },
-  {
-    "id": "68ca8f709b32cafb",
-    "title": "Ecoles d’ingénieurs post-prépa : le calendrier des concours d’entrée en 2026 - Le Parisien",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc2MyV0RwY0RJTUFhU2d4UW1HYXlJd2NpVU5DaDJOYm0wNy1QaEY3ZGlVNFN4X05mM0xLRXNvbm5FV0x5SnVGVnZWX1ZaRERyXzFfTFR3MkpKMDBOS2pCNU1INE9rSTlfTXJTSGt0M0otZERXMF9WcTYwYkUzb0dQalN5U3N1Q2dfeVlWLWE5SURNZVAtYWNpM2hsVTF5X05rNE4yN05HZmNZX1VDMHFhWEFST1JQaVZfYmRKVFY1Q2VYNm53UmVJc2F0d0JIUVd2TXZZWUxuMmNxdWF0ZV9MYjRXLWZBTHM?oc=5",
-    "description": " Ecoles d’ingénieurs post-prépa : le calendrier des concours d’entrée en 2026 &nbsp;&nbsp; Le Parisien ",
-    "source": "Google News",
-    "category": "High-tech",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.210417+00:00"
-  },
-  {
-    "id": "80ce085ade5b3640",
-    "title": "Couche-Tard se met dans l'ambiance des Fêtes avec le Calendrier de l'avent Couche-Tard",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1041f4456a40f5ae38823229c08b16&url=https%3a%2f%2fwww.newswire.ca%2ffr%2fnews-releases%2fcouche-tard-se-met-dans-l-ambiance-des-fetes-avec-le-calendrier-de-l-avent-couche-tard-897208415.html&c=12965148032450843051&mkt=en-us",
-    "description": "/CNW/ -- Cette année, Couche-Tard rend la période des Fêtes encore plus festive avec le retour de son calendrier de l'avent! Du 1er au 31 décembre 2026, ...",
-    "source": "Bing News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.494677+00:00"
-  },
-  {
-    "id": "2d4cc856670d729b",
-    "title": "Concours Calendrier de l’Avent Rodez",
-    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1041f4456a40f5ae38823229c08b16&url=https%3a%2f%2funidivers.fr%2fevent%2fconcours-calendrier-de-lavent-rodez-aveyron-2026-12-01%2f&c=10721672665014985082&mkt=en-us",
-    "description": "À Rodez, l’événement « Concours Calendrier de l’Avent Rodez » est annoncé du mardi 1 décembre 2026 au jeudi 24 décembre 2026. Département : Aveyron.",
-    "source": "Bing News",
-    "category": "Jeux vidéo",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:12.494724+00:00"
-  },
-  {
-    "id": "5f1fdff0511a3896",
-    "title": "Subnautica 2 : le concours Pioneer Logs ferme le 19 décembre 2026 à 8 h 59, heure de Paris - jeu.video",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YZ0FBeTJjeWtBOTJ2NkhmNTFCang5STdaOVF2WWZWamZ4R3otQ2Y5LXRhUElqbE5Vb0NaX3hsX3pCbG9WcjVJaFpvVVUwZlVPZjVhdUxiU3RhU29uTUpFX0FPci1qVGxJY2JKVg?oc=5",
-    "description": " Subnautica 2 : le concours Pioneer Logs ferme le 19 décembre 2026 à 8 h 59, heure de Paris &nbsp;&nbsp; jeu.video ",
-    "source": "Google News",
-    "category": "High-tech",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:13.079901+00:00"
-  },
-  {
-    "id": "5bbf0c6386955448",
-    "title": "Concours Circuit 2026 : les 10 artistes retenus parmi près de 400 candidatures - Info-lux.com",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdmZXWWxJWHZqVktUdFNqQXR4LUpzZjJIR3Q4RUZwTFo3RXBIS0EwdnVpWGFjTDRRckJQbU8wOWtOWnhsUU9BUGtIV2RVV0dJWkZ2T1djMnVtQkdjZ3I4VVpXdWRsWHJPRGlEbGp1TEw1eUI0eVlZdVFPcFR6UHloZjdVYlNQdkU1a0ZDYQ?oc=5",
-    "description": " Concours Circuit 2026 : les 10 artistes retenus parmi près de 400 candidatures &nbsp;&nbsp; Info-lux.com ",
-    "source": "Google News",
-    "category": "High-tech",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:13.080494+00:00"
-  },
-  {
-    "id": "a62f91018037e779",
-    "title": "Concours international et salon du Chat Dammarie les Lys 5 et 6 décembre 2026 - jds.fr",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONXE3ek5BWUx1N01QbjU5RFNueVBwTmsxWU9TOERJdE5WaHZ4MUl0UVVVX3RJMV9VNHdtajRRbVpUaldXck80X3dDLXJ4UWNONjNKUm9US1BQWUJCRVowY2I0ZzFCTzB0R2NWV2FBSFRWdWdGNzZWcEt0b2N2UDBCY0JqVnJlTnhqTlVkNUhJOHNLYmxmWFFVcDdKX0ZjcEtBN0t6alRvYVg5QUt3em45YUx5SnZFN2FlMTJBT2FRQVlyZzREajgyZnRYeDM4TFF3?oc=5",
-    "description": " Concours international et salon du Chat Dammarie les Lys 5 et 6 décembre 2026 &nbsp;&nbsp; jds.fr ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:13.080629+00:00"
-  },
-  {
-    "id": "d362ae72806f64ea",
-    "title": "Gagner votre JBL Charge 6 pour fêter nos 1000 abonnés sur Instagram - 20 Minutes",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaC10QzRZVzZPSzlxbnBaTWN6UTNwMjNOTThEdGRsWE5LX1J4SjdiV2JJdHBtMGhfb2NvT042VkZNWkVUM0FhUS1GTVZMSTh4cHdBbGhvWjk4ZVNPMTFTWnp2aWZwdHpRcFFKYkpBNFhCS3p3dTlLdEplT1pBWThhV2hqMy1qOXdyVUFvcURWRlFoWWdxbHF5MG1xMzBoOVozc0kzMHhjT29DeFpfZk9ZbV9UbFM3d2ZqNXJzckt2Ym55eEtsUUxPNk1VVUMyaEUwWUU1Tg?oc=5",
-    "description": " Gagner votre JBL Charge 6 pour fêter nos 1000 abonnés sur Instagram &nbsp;&nbsp; 20 Minutes ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:13.080727+00:00"
-  },
-  {
-    "id": "7724afb9be718683",
-    "title": "Miss France 2026. Miss Provence et Miss Aquitaine s’excusent après avoir insulté le top 12 du concours dans une vidéo - Ouest-France",
-    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOUjFvOURZMm1DWXdSN01TZFJNMk1yQm9tcjdQSjBleXRibnhjQnJvLTd6b253REkyY1g0ZHdUajlkQ1dlaG5OSlh3ajZCNC03R28xYTBsZ0pEMVFCbWtKWW1yNVlyUm55QTNjU055SEF5RDNOSkl4T0ptdm9rY2dyYm1RQ2kzRjVwdjFESVdqRmhMTExJYk1zZmVlSTJwSzZBNGpaTHRDbWp2cm9iX3R4WWRhMmVJblJRdVlhN1JrLUZ2bTVQaFJxT2ZhZXNJTU1NR1BZYzdibHhZNXY3V2JKemZha054elNGd1VsY1dyeEcyWnZBbUFiS3VuY3hlMDg1WnIyZjdUNjBTd0ViUklpWlNFbFg4Z1ZnaFhra3djM2dyTzY1M1BrRjFvOGZjVGIw?oc=5",
-    "description": " Miss France 2026. Miss Provence et Miss Aquitaine s’excusent après avoir insulté le top 12 du concours dans une vidéo &nbsp;&nbsp; Ouest-France ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:13.080851+00:00"
-  },
-  {
-    "id": "d8106c9cc38f116f",
-    "title": "Concours: Remporte tes places pour le LL Festival organisé les 18 et 19 décembre 2026 au Louvexpo - RTBF",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVWZyVVdqUE0wYkd2YWl4NTdsWFJwNWd5blRmVVl1VjAxS0dLa0NQRlJFWlBHaThITGM4eE81R0xER1E3bkJGLS1VM3lsb2Y1N2loN193S3c4M0J6NnQwMEgzOFB4MTI2M2psU0RrZzhWbGk5SGNEdWFfVWJPZFo0Yk1LWk8xcGVfRnNxRktmdU9tdWhqbTNISTdXbGNIMXRvcm5YOTJGdUl1bjFDX1YwNUdqRVVYYldJQUhMdUZYLW14Z3pnTUZVMVk4aWxhdw?oc=5",
-    "description": " Concours: Remporte tes places pour le LL Festival organisé les 18 et 19 décembre 2026 au Louvexpo &nbsp;&nbsp; RTBF ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:13.081542+00:00"
-  },
-  {
-    "id": "7d462c35b17a2dd5",
-    "title": "Miss France 2026 : découvrez en photos les 30 candidates régionales au concours ! - Femme Actuelle",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdzNYWU04a3VGcEpwbkdXZ2dTdU5ZZzhxbDhBeWk2WlJ5Z1o2UkpiWEJUdlhDUkd3cUxselhZRWJ4bWZaTlNoZVd6UGJCcVpKdEVOV2FPZks0RmNuZmE4Q3dMdWRJQ1U3OFByUlgtSzZwZUk1OXpkQTRFU1ZMMkpLeE5xMUJBTlc1X3FrSDVoUTVqWmRDX1lnQlJfdjctaTI5clJTU3lOdjJxSmtBVk01aXFJZWd2WGxSdVdJY1JZbEt1eVZQYTgwVg?oc=5",
-    "description": " Miss France 2026 : découvrez en photos les 30 candidates régionales au concours ! &nbsp;&nbsp; Femme Actuelle ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:13.081686+00:00"
-  },
-  {
-    "id": "703c74b8e9222ebf",
-    "title": "Le grand concours de Noël mercredi 02 décembre 2026 sur TMC : résumé et diffusions - Programme TV Ouest-France",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbnhuRTdQd1ZLUGdxZzBPeUZ5YXBKVmRUZXA2QjNGQlJ1RmIyaWlDWGlaSE04WFRuNmhVbDR5bDhUNWlZUVgwZ2VDRlZVWnVtRVo3ZHBzQnhFRW1YNEluaklYbnk2T19qV3d5NTMzVVlOaUdsOV9nYzVoemo3VldmTE9JOXVQTlVuYlE3cWpFZ25JcGFwYlUzT0J3?oc=5",
-    "description": " Le grand concours de Noël mercredi 02 décembre 2026 sur TMC : résumé et diffusions &nbsp;&nbsp; Programme TV Ouest-France ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:13.081806+00:00"
-  },
-  {
-    "id": "ebaeca6e72de27bf",
-    "title": "Le grand concours - Emission 3 (Partie 1) du 20 janvier 2026 - TF1+",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRWVUMmgtb2JXMUIxWDBDMDg4VmRrSUpzWUdTaHdMZXN6U0RoS0xSVVVudlhCZTY4UXVuMkNJeEU2T1N4Q2I5dTdiYUQ1YWZ4TFQ2OUJZdlJ3N25oZFlueHNMSm9Oa1JtWHE3WTZrWlh6eGRqWmxEZGtyMENSZUhFZDh5RzJERU1DNnBSbnQydVB3eVUwdnUtT2ZZWDczR0RuQTVzUWx0YVBSd0E?oc=5",
-    "description": " Le grand concours - Emission 3 (Partie 1) du 20 janvier 2026 &nbsp;&nbsp; TF1+ ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:15.519323+00:00"
-  },
-  {
-    "id": "926df288b863232c",
-    "title": "LE GRAND JEU DU TOUR DE FRANCE 2026 : règlement et gagnants du jeu concours - www.francetelevisions.fr",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3NUc0x3NnV2dHd5NndUVkl0RldSajVoRnhwZXp5a3NReS16NERQUTFTaExVbTJWM0c2dW9HSHVuc2pFTXNGa3d2TjZ1ejZJWGNON1VYQXNhVGlHZHhCRmJMcUpEWFgtSEJfMFotbi1vNUR0WDNEckctc3VQcGlnaWwyZTl6dEhrTzYtcnJ0YXQtUHM2SWw1MDNR?oc=5",
-    "description": " LE GRAND JEU DU TOUR DE FRANCE 2026 : règlement et gagnants du jeu concours &nbsp;&nbsp; www.francetelevisions.fr ",
-    "source": "Google News",
-    "category": "Jeux vidéo",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:16.049839+00:00"
-  },
-  {
-    "id": "baf3b42b685c6f18",
-    "title": "Roland-Garros 2026 : Combien vont gagner les joueurs (prize money) - 20 Minutes",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR0FtMW5lSzNoZ0VHWHYwMVVzekE3UHpEM1RzMWFfTHlVcUg5LXZtd0g1SFRmMTdoYXhuRm9tcndJbjRJQ2MxWkRnb0FJc25sUWprMkdCNTN3bjZJS2pVdjhYV0pxM2p5TUdMclVkV3RYWUZSQXc5RHRybkZVWHo5QkJ1UktPdWpUcUFuWHkxYlJCb0NFOXZnUnN3TmRnNUpYTjdCV1dOMHA1aVphdlNvUUNXcXo5RWtBOFdMVUNNb1JsdHFreEJubC0zNG9iWWVvOF9fUEYtYTJYMndYQnV0dDJkWQ?oc=5",
-    "description": " Roland-Garros 2026 : Combien vont gagner les joueurs (prize money) &nbsp;&nbsp; 20 Minutes ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:16.050182+00:00"
-  },
-  {
-    "id": "975cc54af49a4b58",
-    "title": "Jackpot EuroMillions : 130 M€ à gagner ce vendredi 4 décembre 2026 - FDJ",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tZTJPQ0VOa0I2d0x1MzlRck9UOXphOFhCUkVabGwyTjhMWHBhdVBUSGtCTEZLM0NUU2dtMkFIb19iV0hlV0NQODIyQi12c3p2NlVIcVRHb2lJOGdtd3lfa2xZTkRJa2hfajBoZzVn?oc=5",
-    "description": " Jackpot EuroMillions : 130 M€ à gagner ce vendredi 4 décembre 2026 &nbsp;&nbsp; FDJ ",
-    "source": "Google News",
-    "category": "Argent et bons d'achat",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:16.050439+00:00"
-  },
-  {
-    "id": "85faa3db16d838c6",
-    "title": "Le grand concours de Noël replay du 02/12/2026 : Le grand concours de Noël - TV-Programme.com",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTGEyNVpVTUFVOVp3aU9iUVlfYkhINlFmWU5jZU8xdThIVEdDczUxZXE1N1pTb19YWGcwQ1VCYlBqZDZtbnVtaC1reWgyQ0tfZUk3d3ppeU5nX0tmS1BfMDlnMC1ZRDJhbTZyY0NWX3QteE01UXR6d1lTRlEwREhXbGlkT2ktTUdBdWRfTjB0b1hIMGNhckdBREV6R3V5aklxM29zSFpzdnBDbDg?oc=5",
-    "description": " Le grand concours de Noël replay du 02/12/2026 : Le grand concours de Noël &nbsp;&nbsp; TV-Programme.com ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:16.050470+00:00"
-  },
-  {
-    "id": "2ff39dea8ec91890",
-    "title": "EISA Maestro : voici les gagnants du concours photo international 2026 ! - Les Numériques",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNazhqMFZRcVh0N0V2ZDFnZFhla0lPREJnRzBxaU40ZC02QlEwcTVpNTl0c1R4RHBmX2hPTTVVcTYxVjM4elI2OGx0YUh4cUFKRlhaM3REeXA3SFRSYVZtMmRucldqM0dWOG51MDdDV2w0YWFTTmN1aE1NM25CMkZnUWxRdERMeXpaQVRDN1JLRHluX0JROHFWOUY0cG9tMEdsN2VPbkNad1drOURNMEtwNXZsM2YxTWtzQnZZbUM3aTZkMnUx?oc=5",
-    "description": " EISA Maestro : voici les gagnants du concours photo international 2026 ! &nbsp;&nbsp; Les Numériques ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.107164+00:00"
-  },
-  {
-    "id": "f16146bd910fad89",
-    "title": "Eurovision 2026 : quelle heure, quelle chaîne... tout savoir pour ne rien rater du célèbre concours de chant - Midi Libre",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT3pINWN0RlM0b3cwMkpDVWNZcHRXMFFEWXJqSHBONlNVd2VVTGhkWGVJMEh3LWxuWjNveHdlamkxWHNXWnBNY1h1QzBGSjBDRHFRWVVaZmtlVGlVM25WOVB1aFlEMWh0YnFqLU5WeENWaEpTeUhza3hjQmFoUVlkN2VhWXJDTzA0VHB4TjFMQU1reGZqZ1M1aG1LSVNMRFFxQ0s2VGs0QThmU2hDcGZ5MFF0SU5yOWRRMUNsUk9CSjlHRUpJYlQ5RlN1QTJnNlhPOUd0N1otU3o0ZEhiZ1NnRnpodERsdw?oc=5",
-    "description": " Eurovision 2026 : quelle heure, quelle chaîne... tout savoir pour ne rien rater du célèbre concours de chant &nbsp;&nbsp; Midi Libre ",
-    "source": "Google News",
-    "category": "Argent et bons d'achat",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.107612+00:00"
-  },
-  {
-    "id": "40c6af64ad938a58",
-    "title": "Miss France 2026 : la date et le lieu du concours annoncés - Le Parisien",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOXzZnN1EzSW94QXA5MVhJeFZQdHdid3pWUXBpTGRHbmpleURDQUp6WGcwclJrT2xRRmtMb25ZNDJfX2lrU1kta21HWktVUXFUYTgtVGV5MTcxTHpLQVVfZW8zUlNSTjdiM2RiamlEWEFjaGJNTWFCdU51dG5kcXBabUZzQkg3X3lGM0RRRXJaNnc1cUxnaGFtM1NWZjNUdGtXQ3BWWUxwTHNGdERCSWhidkVaOVc5R2IyZVJ4bDBRaFJnVTFsc204ZW1DVTBiVWlHek04T3dnMVVBT2JfZ214dDVNbmV3RlE?oc=5",
-    "description": " Miss France 2026 : la date et le lieu du concours annoncés &nbsp;&nbsp; Le Parisien ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.107800+00:00"
-  },
-  {
-    "id": "80ed80eec19aad4c",
-    "title": "Miss France 2026 (portrait) : qui est Charlène Laurin, la Miss Bourgogne qui avait déjà participé au concours - Divertissements : Orange",
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVGZWaGlmNHA1QmRzTHZPWjZ0SHNBOGhsRVpWR1AtR0dpTnVCaEtEWE1xbF81Zzl1MHFOZENLcHBaZHExaHEyc0tkc1Y5RXI3Skl6OHVsbFJMYkNnb05obkw5Q1F1Z284QTYwT2ZDeE4yWWZVMUo1OWlDMHhiazcwdTkyUFdZVGgybFg5TmFjMExBdk5vbGFKR0FqZS0xWVdMM1h1ajU5LU1MSTYzdW1CSDNaQ0llZGp3d3BlcU0zTVZLdllWM0UwN3UzWllYQ01mOEZiNmFKWTEzZnV1WUVwRXlaeUpxYVhkZDFWcFA4RlFYZXdPbU5ydUNBV19oZWdUVlh0am53?oc=5",
-    "description": " Miss France 2026 (portrait) : qui est Charlène Laurin, la Miss Bourgogne qui avait déjà participé au concours &nbsp;&nbsp; Divertissements : Orange ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.108066+00:00"
-  },
-  {
-    "id": "b41bb0f142936d9b",
-    "title": "Concours de Recrutement ONCF 2026 (150 Encadrants) - Dreamjob.ma",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc0ktay1VZWZOaVVoYnhocW01Um1EVXRNUnd4NTJncmRFWWgtZEVRaVRRVEhSMldhbmstM0ZPY25MZ1JQLTBuRlowWW94TlJWcDFDcnBEYVFTdXFwbDJsQWFTNldUSW1LRWFINldvY2I4ZVZtazNxNjdVbHhGbjRZY1hhcDlKUWIycXpF?oc=5",
-    "description": " Concours de Recrutement ONCF 2026 (150 Encadrants) &nbsp;&nbsp; Dreamjob.ma ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.108273+00:00"
-  },
-  {
-    "id": "03489b88d2fbd0b7",
-    "title": "Concours des vitrines de Noël 2026-2027 : inscrivez-vous ! - metz.fr",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbklaUFdtcE0tSVBERVVxMVB4cXBkWDgyRFNySzliZXZ0UlpqMWNxak82WlJhU3VWTFNYTkw5emNJeFQ3ZDFyalpnLU81V0J6ZTZCbWEwcEZqNUZ6ejIxTUhTSzAxRGJMdUlHbWtLOG1DRXp4VGRHcDdEczNPR0dEMDlhdEFvdjZuNnYxc19yZnBxODFfaV9R?oc=5",
-    "description": " Concours des vitrines de Noël 2026-2027 : inscrivez-vous ! &nbsp;&nbsp; metz.fr ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.935382+00:00"
-  },
-  {
-    "id": "9d3cb22ca2313371",
-    "title": "Concours de l'Épiphanie 2026 : découvrez les meilleurs gâteaux des rois, galettes et pompes à l'huile du Vaucluse - ici.fr",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYThtSXg5RzYxUmoydWU5cXV2bTludWdsdVFXbGpRZnRyUTgwb19INGN0ZUhBS1VsWGVvREpZNmlHNXNHOVp3V19jbHR6OWRnR19lV0NpRWxSZk9RcVROOGw0NXZ0QXNaT29sSlRVQ3VOamdLZnVZajJVbnd3eHBLeHJ1emxLcUNVLUtCNFhsRGR2Si1SdVVfNDExXy1CYWF4NS1rR0NyRnV4VFVUOVUxd25vd2JTY0s2aVBHczZJb0FsLTdWM0tQUU5RYzJuY3VBdWYtY3REODFGa25fenoyeHRJcVB1NkpRbE51OXdxaDJqeldSZmt4WU55U0hEN2s4ZU9ZUmh3Yw?oc=5",
-    "description": " Concours de l'Épiphanie 2026 : découvrez les meilleurs gâteaux des rois, galettes et pompes à l'huile du Vaucluse &nbsp;&nbsp; ici.fr ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:17.935682+00:00"
-  },
-  {
-    "id": "89de4899e39614f1",
-    "title": "🎁 ☃️ Concours - calendrier de l’avent / jour 2 : Angelina vous offre un brunch pour 4 d’une valeur de 45 € par personne ! ❄️Abonnez-vous à @angelina_paris , @pariszigzag et @renneszigzag ❄️Likez et enregistrez ce post ❄️Mentionnez en commentaire l - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SNFZvU0liLW1VMHBDZDA5b2ZhVFdmM29nUnJOcHlfQWVCVnd3ekEzLUJGS3BnTUNJdTUwQjJHcGVyazNhZXNJbWxod3J6bE43THc?oc=5",
-    "description": " 🎁 ☃️ Concours - calendrier de l’avent / jour 2 : Angelina vous offre un brunch pour 4 d’une valeur de 45 € par personne ! ❄️Abonnez-vous à @angelina_paris , @pariszigzag et @renneszigzag ❄️Likez et enregistrez ce post ❄️Mentionnez en commentaire l &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.547627+00:00"
-  },
-  {
-    "id": "e86013ab5c2990b0",
-    "title": "🌟 CALENDRIER DE L’AVENT JOUR 2 🌟 Une ambiance chill en attendant Noël. Aujourd’hui, on vous offre votre lot de 3 bougies Baobab Collection, de quoi ramener Tomorrowland directement dans votre salon.🦋 Pour participer : 🎄 Follow @FunRadio et @to - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WS2tQX0hjM1RGYmNiRWl2anpHYkJFUHRncU51TjJvNDVXb0swUjkydHlXa3I5ajRwMzN4N2xXbzF3UUozTElDaXFNaWM3ZVR4cWc?oc=5",
-    "description": " 🌟 CALENDRIER DE L’AVENT JOUR 2 🌟 Une ambiance chill en attendant Noël. Aujourd’hui, on vous offre votre lot de 3 bougies Baobab Collection, de quoi ramener Tomorrowland directement dans votre salon.🦋 Pour participer : 🎄 Follow @FunRadio et @to &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548048+00:00"
-  },
-  {
-    "id": "f152fd2dd57519a9",
-    "title": "🎄 CALENDRIER DE L'AVENT LITTLE BALANCE – CASE N°1 🎁 On ouvre la première case avec un produit qui fait fondre tout le monde… la Meuuuh Box Saphir ! 🐄🧀 Une raclette pour 2 aux finitions bambou, avec son bleu Saphir et sa petite vache gravée. P - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iTXpMX1RLRzl1TGlSRUN4VEphZVgzYmp4dWNzOUhZLWk5YUczNklmQlVGZEg3aThyY0lURFZIckhCMHpwLUZhV0QtR2szdXhGaWc?oc=5",
-    "description": " 🎄 CALENDRIER DE L'AVENT LITTLE BALANCE – CASE N°1 🎁 On ouvre la première case avec un produit qui fait fondre tout le monde… la Meuuuh Box Saphir ! 🐄🧀 Une raclette pour 2 aux finitions bambou, avec son bleu Saphir et sa petite vache gravée. P &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548170+00:00"
-  },
-  {
-    "id": "783785d6b07a1b19",
-    "title": "JOUR 2 🌊 COOLENDRIER DE L’AVENT Aujourd’hui, The Cool Republic s’associe à The Suite Escapes et Sardineta pour un concours placé sous le signe de l’évasion ✨ Tentez de remporter : 🎁 150€ de bon d’achat à utiliser sur thecoolrepublic.com 🌊 2 nuits - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SczhuT3BRTll4al9RRGIyRmlpdno3TlhubWw3VHBNSTVOWGVmaWNwTlFiMUJiZ0VscmpyQlROdnZxWDA3Q1o0b3JQQlJEdHFxMHc?oc=5",
-    "description": " JOUR 2 🌊 COOLENDRIER DE L’AVENT Aujourd’hui, The Cool Republic s’associe à The Suite Escapes et Sardineta pour un concours placé sous le signe de l’évasion ✨ Tentez de remporter : 🎁 150€ de bon d’achat à utiliser sur thecoolrepublic.com 🌊 2 nuits &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548211+00:00"
-  },
-  {
-    "id": "bc2ad6dbe56ef02d",
-    "title": "Jour 2 ✨ Une Cluse rectangulaire de 30,6 mm sur bracelet acier doré à maillons. Petite, chic, et elle va avec absolument tout. 👉 Pour participer : abonne-toi à @ocarat et @cluse , like ce post et identifie l’ami(e) à qui tu l’offrirais. Bonus : partage-le en story pour - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Yemw5RWVpUl9zUzFiRTNaU3pTam80THZSVkozWTkzQ1hsWHJBQlo0R29DZ1JoWGRFb2VSbG9ZMkpySmVSbGlEbC1naDY1TEdyTEE?oc=5",
-    "description": " Jour 2 ✨ Une Cluse rectangulaire de 30,6 mm sur bracelet acier doré à maillons. Petite, chic, et elle va avec absolument tout. 👉 Pour participer : abonne-toi à @ocarat et @cluse , like ce post et identifie l’ami(e) à qui tu l’offrirais. Bonus : partage-le en story pour &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548340+00:00"
-  },
-  {
-    "id": "91b91f487f825f45",
-    "title": "✨ CALENDRIER DE L'AVENT - JOUR 1 ✨ Aujourd'hui, tentez de remporter la lampe Lito. Avec sa silhouette iconique, elle apporte une touche rétro et chaleureuse à votre décoration. L'audace d'un design singulier pour illuminer votre intérieur 🌟 Pour participe - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBveU1HZ1dLWEF1S2twMkkwVUM5Q0VpVlc0dS1qel84VW9HRHh2Y0RHVkxpejNQNGpEWk9PSmZhUTh1NzBzeFdOVDRBZ3hJbEpadFE?oc=5",
-    "description": " ✨ CALENDRIER DE L'AVENT - JOUR 1 ✨ Aujourd'hui, tentez de remporter la lampe Lito. Avec sa silhouette iconique, elle apporte une touche rétro et chaleureuse à votre décoration. L'audace d'un design singulier pour illuminer votre intérieur 🌟 Pour participe &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548462+00:00"
-  },
-  {
-    "id": "00750a41ea356d42",
-    "title": "🎄CALENDRIER DE L’AVENT - JOUR 2 🎄 En attendant Noël, on vous fait gagner une BD par jour 🎁 En jeu aujourd’hui : Sid Cooper - Tome 1 et 2, par Pendragon 🎸 Pour jouer : 🔸Abonnez-vous à @glenatbd et @lord.pendragon 🔸Likez la publication 🔸Dans le - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZaFh2SkVNbFNrbjlSa0VPbGxheFpneGdqZjJNRWQyTHktU2xXT0pDX2VmX3NLcVFYbWNfZ2x2bjNqMXdoQV9jX051MG1wVGFPUnc?oc=5",
-    "description": " 🎄CALENDRIER DE L’AVENT - JOUR 2 🎄 En attendant Noël, on vous fait gagner une BD par jour 🎁 En jeu aujourd’hui : Sid Cooper - Tome 1 et 2, par Pendragon 🎸 Pour jouer : 🔸Abonnez-vous à @glenatbd et @lord.pendragon 🔸Likez la publication 🔸Dans le &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Jeux vidéo",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548502+00:00"
-  },
-  {
-    "id": "24cbf31db59e4e4c",
-    "title": "JOUR 2 🎢✨ 4 entrées au Parc Astérix à gagner ! Deuxième jour de notre calendrier de l’Avent, deuxième surprise qui promet de faire sensation ! Aujourd’hui, accrochez-vous : on vous emmène au Parc Astérix pour une journée magique en famille ou entre am - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WWF9kQVVaenJrYzBrb002VlYxTFJBX3VGTEdIZlBrU3lYbDUxeUNHODY3S2NGR0lOMEIyNUlYRU1nVmgxYVhlM1dqbk1NZGlPM0E?oc=5",
-    "description": " JOUR 2 🎢✨ 4 entrées au Parc Astérix à gagner ! Deuxième jour de notre calendrier de l’Avent, deuxième surprise qui promet de faire sensation ! Aujourd’hui, accrochez-vous : on vous emmène au Parc Astérix pour une journée magique en famille ou entre am &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548543+00:00"
-  },
-  {
-    "id": "79615ce11c4e413c",
-    "title": "✨ JOUR 2 – CALENDRIER DE L’AVENT COOKUT x BALSAM HILL ✨ Aujourd’hui, @‌cookut et @balsamhillfr font entrer toute la magie de Noël dans votre maison 🎅 Un duo parfait pour des fêtes à la fois chaleureuses et gourmandes ❤️ À gagner : 🎄 Côté bals - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsM1o3Z0JtajRseVpWS1F5NFRjMV9yaXhTNWZ5anlXM3JielpDbWstdUs5RVA0VkpEUUJLOXJCTENjbTE0bkpSWjQwS05pZ2FjQkE?oc=5",
-    "description": " ✨ JOUR 2 – CALENDRIER DE L’AVENT COOKUT x BALSAM HILL ✨ Aujourd’hui, @‌cookut et @balsamhillfr font entrer toute la magie de Noël dans votre maison 🎅 Un duo parfait pour des fêtes à la fois chaleureuses et gourmandes ❤️ À gagner : 🎄 Côté bals &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548582+00:00"
-  },
-  {
-    "id": "01a61c6a86e6e85a",
-    "title": "🎅 OH, OH, OH ! Le calendrier de l’Avent du Petit Futé est lancé ! 🎄🎁 Et pour ouvrir cette toute première case, on vous réserve une surprise qui sent bon l’évasion ! ✨ À GAGNER : UN SÉJOUR DE 2 NUITS POUR 2 PERSONNES AVEC PETITS-DÉJEUNERS F - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Mc0ppSGwtSThIaG9jYV9McjNNNXg3NE1wS2wyRnJjTkxhUFlQRTEwTFRTZVFTM1hacmJLTXhXNlhTMVdCeXBITWVRRUV6RTZXNFE?oc=5",
-    "description": " 🎅 OH, OH, OH ! Le calendrier de l’Avent du Petit Futé est lancé ! 🎄🎁 Et pour ouvrir cette toute première case, on vous réserve une surprise qui sent bon l’évasion ! ✨ À GAGNER : UN SÉJOUR DE 2 NUITS POUR 2 PERSONNES AVEC PETITS-DÉJEUNERS F &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Voyages et séjours",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548653+00:00"
-  },
-  {
-    "id": "5ff4845f65303fe3",
-    "title": "📸 JEU CONCOURS | Transformez vos plus beaux souvenirs en tirages photo ! ✨ Tentez de remporter 1 kit imprimante photo Canon SELPHY QX20 + 20 tirages inclus. Compacte, sans fil et alimentée par batterie, elle imprime vos photos depuis votre smartpho - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43dXR1bm1FWHdGQ0RmNEhUcHc5dTNqd1QtUkhXVGRvX19tdEdkdjJHMlYwaWZ2Z1Vjbk1sSUxLeEpSSUhRSExYWGhlU0N6Y0x1QXc?oc=5",
-    "description": " 📸 JEU CONCOURS | Transformez vos plus beaux souvenirs en tirages photo ! ✨ Tentez de remporter 1 kit imprimante photo Canon SELPHY QX20 + 20 tirages inclus. Compacte, sans fil et alimentée par batterie, elle imprime vos photos depuis votre smartpho &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Jeux vidéo",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.548843+00:00"
-  },
-  {
-    "id": "525436002372e53f",
-    "title": "🎁 𝗖𝗮𝗹𝗲𝗻𝗱𝗿𝗶𝗲𝗿 𝗱𝗲 𝗹'𝗔𝘃𝗲𝗻𝘁 - 𝟭𝗲𝗿 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲 𝟮𝟬𝟮𝟲 ✨ Pour débuter ce calendrier, nous vous proposons de gagner aujourd'hui : 1 bon d'une valeur de CHF 250.- à faire valoir au restaurant Le Prestige @le_prestige_restaurant à Yverdon-les-Bains. - Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vbVFaY0gxT2FQQXJJY2s1TVE1S3FjdDVmdldyVmdUWTBRbF9Xb0NnSVU5MkV0SjFQcG5kVXNEazd6QklIeGhqLUZrNl94YnF6aWc?oc=5",
-    "description": " 🎁 𝗖𝗮𝗹𝗲𝗻𝗱𝗿𝗶𝗲𝗿 𝗱𝗲 𝗹'𝗔𝘃𝗲𝗻𝘁 - 𝟭𝗲𝗿 𝗱𝗲́𝗰𝗲𝗺𝗯𝗿𝗲 𝟮𝟬𝟮𝟲 ✨ Pour débuter ce calendrier, nous vous proposons de gagner aujourd'hui : 1 bon d'une valeur de CHF 250.- à faire valoir au restaurant Le Prestige @le_prestige_restaurant à Yverdon-les-Bains. &nbsp;&nbsp; Instagram ",
-    "source": "Google News",
-    "category": "Autres",
-    "score": 15,
-    "status": "À vérifier",
-    "found_at": "2026-12-02T16:06:19.550743+00:00"
+    "found_at": "2026-12-01T18:56:17.865568+00:00",
+    "interest_score": 15,
+    "competition_level": "Inconnue",
+    "theoretical_probability_percent": null,
+    "statistics_reliable": false
   }
 ]
