@@ -101,28 +101,13 @@ def extract_statistics(text):
     return comments, winners
 
 def competition_analysis(comments, winners):
-    if comments is None or winners is None or comments <= 0 or winners <= 0:
-        return {
-            "competition_level": "Inconnue",
-            "theoretical_probability": None,
-            "competition_score": None,
-            "statistics_reliable": False
-        }
-
-    # Hypothèse simplificatrice : un commentaire = un participant.
-    probability = min(100, (winners / comments) * 100)
-
-    if probability >= 5:
-        level = "Faible"
-    elif probability >= 1:
-        level = "Modérée"
-    elif probability >= 0.1:
-        level = "Élevée"
-    else:
-        level = "Très élevée"
-
-    # Score de concurrence : 100 = concurrence faible.
-    score = min(100, max(0, round(probability * 10)))
+    return {
+        "competition_level": "Inconnue",
+        "theoretical_probability": None,
+        "competition_score": None,
+        "statistics_reliable": False,
+        "chance_priority": "Inconnue"
+    }
 
     return {
         "competition_level": level,
