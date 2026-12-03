@@ -5,6 +5,7 @@ import hashlib
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
+import time
 
 from datetime import datetime, timezone
 from pathlib import Path
@@ -14,12 +15,27 @@ ROOT = Path(__file__).parent
 CONFIG_FILE = ROOT / "config.json"
 DATA_DIR = ROOT / "data"
 OUTPUT_FILE = DATA_DIR / "contests.json"
+GEOCACHE_FILE = DATA_DIR / "geocache.json"
+GEO_CACHE = {}
 
 HEADERS = {
     "User-Agent": "AventHunter2026/3.0 (public RSS scanner)"
 }
 
 MIN_INTEREST_SCORE = 75
+
+# Coordonnées approximatives des 9 villes de référence.
+LOCAL_CENTERS = {
+    "Tarbes": (43.2327, -0.0781),
+    "Saint-Gaudens": (43.1080, 0.7240),
+    "Toulouse": (43.6045, 1.4440),
+    "Agen": (44.2049, 0.6210),
+    "Auch": (43.6460, 0.5880),
+    "Cahors": (44.4475, 1.4400),
+    "Rocamadour": (44.7990, 1.6180),
+    "Souillac": (44.8970, 1.4770),
+    "Gaillac": (43.9010, 1.8960)
+}
 
 # Bonus de pertinence : ce sont des points de classement, pas des chances de gagner.
 LOCAL_BONUSES = {
@@ -250,27 +266,139 @@ def competition_analysis(participants, winners):
     return result
 
 
+def extract_prize_value(text):
+    """Repère une valeur de lot explicitement annoncée en euros."""
+    values = []
+    patterns = [
+        r"(?:valeur|d'une valeur|d’une valeur|pour une valeur de|estimé à|estimée à)\\s*(?:de)?\\s*([\\d\\s.,]+)\\s*(?:€|euros?)",
+        r"([\\d\\s.,]+)\\s*(?:€|euros?)\\s*(?:de lots?|de cadeaux?)?"
+    ]
+    for pattern in patterns:
+        for match in re.finditer(pattern, text or "", re.IGNORECASE):
+            raw = match.group(1).replace(" ", "").replace("\\u00a0", "").replace(",", ".")
+            try:
+                value = float(raw)
+                if 1 <= value <= 100000:
+                    values.append(value)
+            except ValueError:
+                pass
+    return max(values) if values else None
+
+
+def extract_location_candidates(text):
+    """Extrait quelques noms de lieux explicitement introduits dans le texte."""
+    pattern = (
+        r"\\b(?:à|a|près de|proche de|situé à|située à|basé à|basée à|"
+        r"se trouve à|dans la commune de|dans la ville de)\\s+"
+        r"([A-ZÀ-ÖØ-Þ][\\wÀ-ÿ'’.-]*(?:\\s+[A-ZÀ-ÖØ-Þ][\\wÀ-ÿ'’.-]*){0,3})"
+    )
+    candidates = []
+    for match in re.finditer(pattern, text or ""):
+        place = match.group(1).strip(" .,;:!?")
+        if place and place.lower() not in ("france", "instagram", "facebook"):
+            if place not in candidates:
+                candidates.append(place)
+    return candidates[:3]
+
+
+def geocode_place(place):
+    """Géocode une commune française avec Nominatim, puis met le résultat en cache."""
+    if place in GEO_CACHE:
+        return GEO_CACHE[place]
+
+    params = urllib.parse.urlencode({
+        "q": place + ", France",
+        "format": "jsonv2",
+        "limit": 1,
+        "countrycodes": "fr"
+    })
+    url = "https://nominatim.openstreetmap.org/search?" + params
+    try:
+        request = urllib.request.Request(
+            url,
+            headers={"User-Agent": "AventHunter2026/4.0 (contest location matching)"}
+        )
+        with urllib.request.urlopen(request, timeout=12) as response:
+            data = json.loads(response.read().decode("utf-8"))
+        if data:
+            result = (float(data[0]["lat"]), float(data[0]["lon"]))
+        else:
+            result = None
+    except Exception as error:
+        print(f"[GEO] Géocodage impossible pour {place}: {error}")
+        result = None
+
+    GEO_CACHE[place] = result
+    time.sleep(1.1)  # Respecte la politique d'utilisation du service public Nominatim.
+    return result
+
+
+def distance_km(point_a, point_b):
+    from math import radians, sin, cos, sqrt, atan2
+    lat1, lon1 = point_a
+    lat2, lon2 = point_b
+    dlat = radians(lat2 - lat1)
+    dlon = radians(lon2 - lon1)
+    a = sin(dlat / 2) ** 2 + cos(radians(lat1)) * cos(radians(lat2)) * sin(dlon / 2) ** 2
+    return 6371 * 2 * atan2(sqrt(a), sqrt(1 - a))
+
+
+def find_local_match(text, config):
+    """Renvoie le lieu et la distance les plus proches parmi les 9 centres."""
+    candidates = extract_location_candidates(text)
+    best = None
+    radius = float(config.get("local_radius_km", 50))
+    for place in candidates:
+        point = geocode_place(place)
+        if not point:
+            continue
+        nearest_city, nearest_distance = min(
+            ((city, distance_km(point, coords)) for city, coords in LOCAL_CENTERS.items()),
+            key=lambda item: item[1]
+        )
+        if nearest_distance <= radius and (best is None or nearest_distance < best["distance_km"]):
+            best = {
+                "place": place,
+                "reference_city": nearest_city,
+                "distance_km": round(nearest_distance, 1)
+            }
+    return best
+
+
 def contextual_bonus(text, config):
     """
     Bonus de pertinence géographique et thématique.
     Ne mesure jamais les chances de gagner ni le nombre de participants.
     """
     lower = (text or "").lower()
-    cities = config.get("local_cities", [])
-
-    local_city = any(city.lower() in lower for city in cities)
     local_business = any(word in lower for word in LOCAL_BUSINESS_KEYWORDS)
     coffee_specialist = any(word in lower for word in COFFEE_KEYWORDS)
     gift_card = any(word in lower for word in GIFT_CARD_KEYWORDS)
 
+    prize_value = extract_prize_value(text)
+    local_match = find_local_match(text, config) if local_business else None
+    minimum_prize = float(config.get("minimum_local_prize_eur", 50))
+    local_eligible = bool(
+        local_match
+        and prize_value is not None
+        and prize_value >= minimum_prize
+    )
+
     details = {
-        "local_city": LOCAL_BONUSES["local_city"] if local_city else 0,
-        "local_business": LOCAL_BONUSES["local_business"] if local_city and local_business else 0,
+        "local_city": LOCAL_BONUSES["local_city"] if local_eligible else 0,
+        "local_business": LOCAL_BONUSES["local_business"] if local_eligible else 0,
         "coffee_specialist": LOCAL_BONUSES["coffee_specialist"] if coffee_specialist else 0,
         "gift_card": LOCAL_BONUSES["gift_card"] if gift_card else 0
     }
+    metadata = {
+        "local_eligible": local_eligible,
+        "local_place": local_match["place"] if local_match else None,
+        "local_reference_city": local_match["reference_city"] if local_match else None,
+        "local_distance_km": local_match["distance_km"] if local_match else None,
+        "prize_value_eur": prize_value
+    }
 
-    return details, sum(details.values())
+    return details, sum(details.values()), metadata
 
 
 def interest_score(base, comments=None, winners=None, bonus=0):
@@ -356,7 +484,7 @@ def parse_feed(content, source, config=None):
         analysis = competition_analysis(participants, winners)
 
         base = basic_score(text)
-        bonus_details, bonus_total = contextual_bonus(text, config)
+        bonus_details, bonus_total, local_metadata = contextual_bonus(text, config)
         score = interest_score(base, comments, winners, bonus_total)
 
         contest = {
@@ -375,6 +503,7 @@ def parse_feed(content, source, config=None):
             "interest_score": score,
             "context_bonus": bonus_total,
             "context_bonus_details": bonus_details,
+            **local_metadata,
 
             "comments_count": comments,
             "winners_count": winners,
@@ -415,6 +544,9 @@ def main():
     config = load_json(CONFIG_FILE, {})
 
     DATA_DIR.mkdir(exist_ok=True)
+
+    global GEO_CACHE
+    GEO_CACHE = load_json(GEOCACHE_FILE, {})
 
     previous = load_json(OUTPUT_FILE, [])
 
@@ -470,10 +602,11 @@ def main():
 
         base = item.get("score", 0) or 0
         text = (item.get("title", "") + " " + item.get("description", ""))
-        bonus_details, bonus_total = contextual_bonus(text, config)
+        bonus_details, bonus_total, local_metadata = contextual_bonus(text, config)
 
         item["context_bonus"] = bonus_total
         item["context_bonus_details"] = bonus_details
+        item.update(local_metadata)
         item["interest_score"] = interest_score(
             base, comments, winners, bonus_total
         )
@@ -506,6 +639,8 @@ def main():
 
     maximum = int(config.get("max_results", 500))
     results = results[:maximum]
+
+    GEOCACHE_FILE.write_text(json.dumps(GEO_CACHE, ensure_ascii=False, indent=2), encoding="utf-8")
 
     OUTPUT_FILE.write_text(
         json.dumps(results, ensure_ascii=False, indent=2),
