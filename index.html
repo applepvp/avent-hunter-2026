@@ -280,6 +280,7 @@ footer{
 <script>
 let contests = [];
 let currentTab = "all";
+let visibleLimit = 100;
 
 let saved = JSON.parse(localStorage.getItem("ah_saved") || "[]");
 
@@ -434,7 +435,9 @@ function render(){
     return;
   }
 
-  list.innerHTML = filtered.map(x => {
+  const visible = filtered.slice(0, visibleLimit);
+
+  list.innerHTML = visible.map(x => {
     const id = String(x.id || x.url || "");
     const isSaved = saved.includes(id);
 
@@ -534,7 +537,17 @@ function render(){
 
       </div>
     </article>`;
-  }).join("");
+  }).join("") + (filtered.length > visible.length
+    ? '<div class="empty" style="grid-column:1/-1"><button id="loadMore">Afficher 100 concours supplémentaires (' + (filtered.length - visible.length) + ' restants)</button></div>'
+    : "");
+
+  const loadMore = document.getElementById("loadMore");
+  if(loadMore){
+    loadMore.addEventListener("click",() => {
+      visibleLimit += 100;
+      render();
+    });
+  }
 
   list.querySelectorAll("[data-save-id]").forEach(button => {
     button.addEventListener("click",() => {
@@ -546,6 +559,7 @@ function render(){
 document.querySelectorAll("[data-tab]").forEach(button => {
   button.addEventListener("click",() => {
     currentTab = button.dataset.tab;
+    visibleLimit = 100;
 
     document.querySelectorAll("[data-tab]").forEach(tab => {
       tab.classList.toggle("active",tab === button);
@@ -555,9 +569,9 @@ document.querySelectorAll("[data-tab]").forEach(button => {
   });
 });
 
-document.getElementById("search").addEventListener("input",render);
-document.getElementById("category").addEventListener("change",render);
-document.getElementById("sort").addEventListener("change",render);
+document.getElementById("search").addEventListener("input",() => { visibleLimit = 100; render(); });
+document.getElementById("category").addEventListener("change",() => { visibleLimit = 100; render(); });
+document.getElementById("sort").addEventListener("change",() => { visibleLimit = 100; render(); });
 
 async function load(){
   try{
