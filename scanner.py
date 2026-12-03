@@ -5,6 +5,7 @@ import hashlib
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
+
 from datetime import datetime, timezone
 from pathlib import Path
 from html import unescape
@@ -14,20 +15,37 @@ CONFIG_FILE = ROOT / "config.json"
 DATA_DIR = ROOT / "data"
 OUTPUT_FILE = DATA_DIR / "contests.json"
 
-HEADERS = {"User-Agent": "AventHunter2026/2.0 (public RSS scanner)"}
+HEADERS = {
+    "User-Agent": "AventHunter2026/3.0 (public RSS scanner)"
+}
+
+MIN_INTEREST_SCORE = 75
 
 CATEGORIES = {
-    "High-tech": ["iphone", "samsung", "ordinateur", "pc", "console",
-                  "playstation", "xbox", "nintendo", "téléphone"],
-    "Argent et bons d'achat": ["argent", "euro", "euros", "bon d'achat",
-                               "carte cadeau", "gift card", "chèque cadeau"],
-    "Voyages et séjours": ["voyage", "séjour", "week-end", "hôtel",
-                           "vacances", "billet d'avion"],
-    "Électroménager": ["aspirateur", "robot", "cafetière", "air fryer",
-                       "lave-linge", "réfrigérateur"],
-    "Jeux vidéo": ["jeu vidéo", "gaming", "steam", "manette", "jeu"],
+    "High-tech": [
+        "iphone", "samsung", "ordinateur", "pc", "console",
+        "playstation", "xbox", "nintendo", "téléphone",
+        "smartphone", "tablette", "airpods"
+    ],
+    "Argent et bons d'achat": [
+        "argent", "euro", "euros", "bon d'achat",
+        "carte cadeau", "gift card", "chèque cadeau"
+    ],
+    "Voyages et séjours": [
+        "voyage", "séjour", "week-end", "hôtel",
+        "vacances", "billet d'avion", "croisière"
+    ],
+    "Électroménager": [
+        "aspirateur", "robot", "cafetière", "air fryer",
+        "lave-linge", "réfrigérateur"
+    ],
+    "Jeux vidéo": [
+        "jeu vidéo", "gaming", "steam", "manette",
+        "playstation", "xbox", "nintendo"
+    ],
     "Autres": []
 }
+
 
 def load_json(path, default):
     try:
@@ -35,56 +53,105 @@ def load_json(path, default):
     except (OSError, json.JSONDecodeError):
         return default
 
+
 def fetch(url):
     request = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(request, timeout=20) as response:
         return response.read()
 
+
 def google_url(query):
     params = urllib.parse.urlencode({
-        "q": query, "hl": "fr", "gl": "FR", "ceid": "FR:fr"
+        "q": query,
+        "hl": "fr",
+        "gl": "FR",
+        "ceid": "FR:fr"
     })
     return "https://news.google.com/rss/search?" + params
 
+
 def bing_url(query):
-    return "https://www.bing.com/news/search?format=rss&" + urllib.parse.urlencode({"q": query})
+    params = urllib.parse.urlencode({"q": query})
+    return "https://www.bing.com/news/search?format=rss&" + params
+
 
 def reddit_url(query):
-    params = urllib.parse.urlencode({"q": query, "sort": "new", "t": "month"})
+    params = urllib.parse.urlencode({
+        "q": query,
+        "sort": "new",
+        "t": "month"
+    })
     return "https://www.reddit.com/search.rss?" + params
+
 
 def classify(text):
     lower = text.lower()
+
     for category, keywords in CATEGORIES.items():
         if any(word in lower for word in keywords):
             return category
+
     return "Autres"
 
+
 def basic_score(text):
+    """
+    Score d'intérêt sur 100.
+    Ce score mesure la pertinence du concours,
+    pas les chances de gagner.
+    """
     lower = text.lower()
-    points = 0
-    for word in ["concours", "gagner", "cadeau", "tirage au sort",
-                 "calendrier de l'avent", "participer"]:
-        if word in lower:
-            points += 10
-    for word in ["instagram", "2026", "gratuit"]:
-        if word in lower:
-            points += 5
-    return min(points, 100)
+    score = 0
+
+    rules = {
+        "concours": 20,
+        "jeu concours": 10,
+        "gagner": 15,
+        "cadeau": 10,
+        "tirage au sort": 15,
+        "participer": 5,
+        "instagram": 5,
+        "gratuit": 5,
+        "lot": 5,
+        "règlement": 3,
+        "date limite": 3,
+        "ouvert": 3
+    }
+
+    for keyword, points in rules.items():
+        if keyword in lower:
+            score += points
+
+    return min(score, 100)
+
 
 def extract_count(text, patterns):
-    """Extrait un nombre uniquement si un libellé explicite est présent."""
+    """
+    Extrait un nombre associé à un libellé précis.
+    Exemples : 1500 participants, 1,5k gagnants.
+    """
     for pattern in patterns:
         match = re.search(pattern, text, re.IGNORECASE)
-        if match:
-            raw = match.group(1).lower().replace(" ", "").replace(",", ".")
-            try:
-                if raw.endswith("k"):
-                    return int(float(raw[:-1]) * 1000)
-                return int(float(raw))
-            except ValueError:
-                pass
+
+        if not match:
+            continue
+
+        raw = match.group(1).lower()
+        raw = raw.replace(" ", "").replace("\u00a0", "")
+
+        try:
+            if raw.endswith("k"):
+                value = float(raw[:-1].replace(",", ".")) * 1000
+            else:
+                value = float(raw.replace(",", "."))
+
+            return int(value)
+
+        except ValueError:
+            continue
+
     return None
+
 
 def extract_statistics(text):
     comments = extract_count(text, [
@@ -95,13 +162,27 @@ def extract_statistics(text):
     winners = extract_count(text, [
         r"([\d\s.,]+k?)\s*gagnants?",
         r"([\d\s.,]+k?)\s*winners?",
-        r"([\d\s.,]+k?)\s*personnes\s+à\s+gagner"
+        r"([\d\s.,]+k?)\s*personnes\s+gagnantes"
     ])
 
-    return comments, winners
+    # On cherche un nombre de participants explicitement annoncé.
+    # Les commentaires ne sont jamais utilisés comme substitut.
+    participants = extract_count(text, [
+        r"([\d\s.,]+k?)\s*participants?",
+        r"([\d\s.,]+k?)\s*participant·e?s?",
+        r"([\d\s.,]+k?)\s*entrants?"
+    ])
 
-def competition_analysis(comments, winners):
-    return {
+    return comments, winners, participants
+
+
+def competition_analysis(participants, winners):
+    """
+    Calcule une probabilité indicative uniquement si la source
+    annonce explicitement participants et gagnants.
+    """
+
+    result = {
         "competition_level": "Inconnue",
         "theoretical_probability": None,
         "competition_score": None,
@@ -109,43 +190,103 @@ def competition_analysis(comments, winners):
         "chance_priority": "Inconnue"
     }
 
-    return {
+    if (
+        participants is None
+        or winners is None
+        or participants <= 0
+        or winners <= 0
+        or winners > participants
+    ):
+        return result
+
+    probability = (winners / participants) * 100
+
+    if probability > 5:
+        priority = "Priorité 1"
+        level = "Faible"
+
+    elif probability >= 1:
+        priority = "Priorité 2"
+        level = "Modérée"
+
+    else:
+        priority = "Sous les seuils"
+        level = "Élevée"
+
+    result.update({
         "competition_level": level,
-        "theoretical_probability": round(probability, 4),
-        "competition_score": score,
-        "statistics_reliable": False
-    }
+        "theoretical_probability": round(probability, 2),
+        "competition_score": round(probability, 2),
+        "statistics_reliable": True,
+        "chance_priority": priority
+    })
 
-def interest_score(base, comments, winners):
-    score = min(50, base)
+    return result
 
-    if comments is not None and winners is not None:
-        analysis = competition_analysis(comments, winners)
-        if analysis["competition_score"] is not None:
-            score += round(analysis["competition_score"] * 0.5)
 
-    return min(100, score)
+def interest_score(base, comments=None, winners=None):
+    """
+    Le score d'intérêt est indépendant de la probabilité de gagner.
+    """
+    return min(100, max(0, int(base or 0)))
+
+
+def assign_priority(contest):
+    score = contest.get("interest_score", 0) or 0
+    probability = contest.get("theoretical_probability_percent")
+    reliable = contest.get("statistics_reliable", False)
+
+    if score < MIN_INTEREST_SCORE:
+        return "Score insuffisant", 3
+
+    if not reliable or probability is None:
+        return "Inconnue", 4
+
+    if probability > 5:
+        return "Priorité 1", 1
+
+    if probability >= 1:
+        return "Priorité 2", 2
+
+    return "Sous les seuils", 3
+
 
 def parse_feed(content, source):
     root = ET.fromstring(content)
+
     entries = root.findall(".//item")
+
     if not entries:
-        entries = root.findall(".//{http://www.w3.org/2005/Atom}entry")
+        entries = root.findall(
+            ".//{http://www.w3.org/2005/Atom}entry"
+        )
 
     results = []
 
     for item in entries:
+
         def get(tag):
             node = item.find(tag)
+
             if node is None:
-                node = item.find("{http://www.w3.org/2005/Atom}" + tag)
-            return (node.text or "").strip() if node is not None else ""
+                node = item.find(
+                    "{http://www.w3.org/2005/Atom}" + tag
+                )
+
+            return (
+                (node.text or "").strip()
+                if node is not None
+                else ""
+            )
 
         title = get("title")
         link = get("link")
 
         if not link:
-            node = item.find("{http://www.w3.org/2005/Atom}link")
+            node = item.find(
+                "{http://www.w3.org/2005/Atom}link"
+            )
+
             if node is not None:
                 link = node.attrib.get("href", "")
 
@@ -154,40 +295,76 @@ def parse_feed(content, source):
         if not title or not link:
             continue
 
-        description = unescape(re.sub(r"<[^>]+>", " ", description))
+        description = unescape(
+            re.sub(r"<[^>]+>", " ", description)
+        )
+
         text = title + " " + description
 
-        comments, winners = extract_statistics(text)
-        analysis = competition_analysis(comments, winners)
+        comments, winners, participants = extract_statistics(text)
 
-        results.append({
-            "id": hashlib.sha256(link.encode()).hexdigest()[:16],
+        analysis = competition_analysis(participants, winners)
+
+        base = basic_score(text)
+        score = interest_score(base, comments, winners)
+
+        contest = {
+            "id": hashlib.sha256(
+                link.encode()
+            ).hexdigest()[:16],
+
             "title": title,
             "url": link,
             "description": description[:1000],
             "source": source,
+
             "category": classify(text),
-            "score": basic_score(text),
-            "interest_score": interest_score(
-                basic_score(text), comments, winners
-            ),
+
+            "score": base,
+            "interest_score": score,
+
             "comments_count": comments,
             "winners_count": winners,
+            "participants_count": participants,
+
             "competition_level": analysis["competition_level"],
+
             "theoretical_probability_percent":
                 analysis["theoretical_probability"],
-            "statistics_reliable": analysis["statistics_reliable"],
+
+            "competition_score":
+                analysis["competition_score"],
+
+            "statistics_reliable":
+                analysis["statistics_reliable"],
+
+            "chance_priority":
+                analysis["chance_priority"],
+
             "status": "À vérifier",
-            "found_at": datetime.now(timezone.utc).isoformat()
-        })
+
+            "found_at": datetime.now(
+                timezone.utc
+            ).isoformat()
+        }
+
+        priority, rank = assign_priority(contest)
+
+        contest["priority"] = priority
+        contest["priority_rank"] = rank
+
+        results.append(contest)
 
     return results
 
+
 def main():
     config = load_json(CONFIG_FILE, {})
+
     DATA_DIR.mkdir(exist_ok=True)
 
     previous = load_json(OUTPUT_FILE, [])
+
     if not isinstance(previous, list):
         previous = []
 
@@ -199,6 +376,7 @@ def main():
 
     sources = config.get("sources", {})
     queries = config.get("search_queries", [])
+
     found = 0
 
     for query in queries:
@@ -206,41 +384,70 @@ def main():
 
         if sources.get("google_news", True):
             feeds.append(("Google News", google_url(query)))
+
         if sources.get("bing_news", True):
             feeds.append(("Bing News", bing_url(query)))
+
         if sources.get("reddit", True):
             feeds.append(("Reddit", reddit_url(query)))
 
         for source, url in feeds:
             try:
                 content = fetch(url)
+
                 for item in parse_feed(content, source):
                     if item["url"] not in by_url:
                         by_url[item["url"]] = item
                         found += 1
+
             except Exception as error:
                 print(f"[ERREUR] {source} / {query}: {error}")
 
     results = list(by_url.values())
 
-    # Recalcul des scores pour les anciens résultats également.
+    # Mise à jour des informations de tous les concours,
+    # y compris ceux déjà enregistrés.
     for item in results:
+
         comments = item.get("comments_count")
         winners = item.get("winners_count")
-        base = item.get("score", 0)
+        participants = item.get("participants_count")
 
-        analysis = competition_analysis(comments, winners)
-        item["interest_score"] = interest_score(base, comments, winners)
+        analysis = competition_analysis(participants, winners)
+
+        base = item.get("score", 0) or 0
+
+        item["interest_score"] = interest_score(
+            base, comments, winners
+        )
+
         item["competition_level"] = analysis["competition_level"]
-        item["theoretical_probability_percent"] = analysis["theoretical_probability"]
+
+        item["theoretical_probability_percent"] = (
+            analysis["theoretical_probability"]
+        )
+
+        item["competition_score"] = analysis["competition_score"]
+
         item["statistics_reliable"] = analysis["statistics_reliable"]
 
+        item["chance_priority"] = analysis["chance_priority"]
+
+        priority, rank = assign_priority(item)
+
+        item["priority"] = priority
+        item["priority_rank"] = rank
+
+    # Les meilleures chances fiables passent en premier,
+    # puis les concours dont les chances sont inconnues.
     results.sort(
-        key=lambda item: item.get("interest_score", 0),
-        reverse=True
+        key=lambda item: (
+            item.get("priority_rank", 4),
+            -(item.get("interest_score", 0) or 0)
+        )
     )
 
-    maximum = int(config.get("max_results", 300))
+    maximum = int(config.get("max_results", 500))
     results = results[:maximum]
 
     OUTPUT_FILE.write_text(
@@ -250,6 +457,22 @@ def main():
 
     print(f"Analyse terminée : {found} nouveaux résultats.")
     print(f"Total enregistré : {len(results)}")
+
+    print(
+        "Priorité 1 :",
+        sum(1 for x in results if x.get("priority") == "Priorité 1")
+    )
+
+    print(
+        "Priorité 2 :",
+        sum(1 for x in results if x.get("priority") == "Priorité 2")
+    )
+
+    print(
+        "Probabilité inconnue :",
+        sum(1 for x in results if x.get("priority") == "Inconnue")
+    )
+
 
 if __name__ == "__main__":
     main()
