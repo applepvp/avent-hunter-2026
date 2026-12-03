@@ -5,266 +5,556 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Avent Hunter 2026</title>
+
 <style>
 :root {
   color-scheme: dark;
-  --bg:#10131c; --panel:#191e2b; --border:#2b3345;
-  --text:#f4f5fa; --muted:#9ba5b8; --accent:#e5a83b;
+  --bg:#10131c;
+  --panel:#191e2b;
+  --border:#2b3345;
+  --text:#f4f5fa;
+  --muted:#9ba5b8;
+  --accent:#e5a83b;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
-header{padding:28px 5%;background:#191e2b;border-bottom:1px solid var(--border)}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,sans-serif
+}
+header{
+  padding:28px 5%;
+  background:#191e2b;
+  border-bottom:1px solid var(--border)
+}
 h1{margin:0;font-size:28px}
 h1 span{color:var(--accent)}
 header p{color:var(--muted);margin-bottom:0}
 main{max-width:1300px;margin:auto;padding:25px 18px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px}
-.stat,.filters,.contest{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:17px}
-.stat strong{font-size:27px;color:var(--accent);display:block}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+  margin-bottom:24px
+}
+.stat,.filters,.contest{
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:17px
+}
+.stat strong{
+  font-size:27px;
+  color:var(--accent);
+  display:block
+}
 .stat small{color:var(--muted)}
-.filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-bottom:18px}
-input,select{width:100%;padding:13px;border-radius:8px;border:1px solid var(--border);background:#10131c;color:white}
-#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+
+.tabs{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:18px
+}
+.tab{
+  padding:12px 18px;
+  border:1px solid var(--border);
+  border-radius:9px;
+  background:var(--panel);
+  color:var(--text);
+  cursor:pointer;
+  font-weight:bold
+}
+.tab.active{
+  background:#343e53;
+  border-color:var(--accent)
+}
+.tab.p1.active{border-color:#55cf91}
+.tab.p2.active{border-color:#e5c15b}
+
+.filters{
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:12px;
+  margin-bottom:18px
+}
+input,select{
+  width:100%;
+  padding:13px;
+  border-radius:8px;
+  border:1px solid var(--border);
+  background:#10131c;
+  color:white
+}
+#list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:14px
+}
 .contest h3{margin:12px 0;line-height:1.4}
-.contest p{color:var(--muted);font-size:13px;line-height:1.5}
-.tag{display:inline-block;background:#343044;color:#f1c875;padding:5px 9px;border-radius:20px;font-size:11px}
-.score{float:right;color:var(--accent);font-weight:bold}
-.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
-.metric{background:#10131c;border:1px solid var(--border);border-radius:8px;padding:10px}
-.metric strong{display:block;font-size:17px;margin-top:5px}
+.contest p{
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.5
+}
+.tag{
+  display:inline-block;
+  background:#343044;
+  color:#f1c875;
+  padding:5px 9px;
+  border-radius:20px;
+  font-size:11px
+}
+.score{
+  float:right;
+  color:var(--accent);
+  font-weight:bold
+}
+.priority{
+  font-weight:bold;
+  margin:12px 0;
+  font-size:14px
+}
+.priority1{color:#55cf91}
+.priority2{color:#e5c15b}
+
+.metrics{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+  margin:14px 0
+}
+.metric{
+  background:#10131c;
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:10px
+}
+.metric strong{
+  display:block;
+  font-size:17px;
+  margin-top:5px
+}
 .metric small{color:var(--muted);font-size:11px}
-.level{font-weight:bold;margin:10px 0}
+
 .good{color:#55cf91}
 .medium{color:#e5c15b}
 .bad{color:#ef8585}
 .unknown{color:#9ba5b8}
-.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-button,.open{border:0;border-radius:7px;padding:9px 12px;cursor:pointer;text-decoration:none;font-size:12px}
-.open{background:var(--accent);color:#171717}
-button{background:#343e53;color:white}
-button.active{background:#267b59}
-.empty{color:var(--muted);padding:30px;text-align:center;grid-column:1/-1}
-.note{font-size:11px;color:var(--muted);line-height:1.4}
-footer{padding:25px;text-align:center;color:var(--muted);font-size:12px}
-@media(max-width:750px){
- .stats{grid-template-columns:repeat(2,1fr)}
- .filters{grid-template-columns:1fr}
+
+.actions{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:14px
 }
-@media(max-width:400px){.stats{grid-template-columns:1fr}}
+button,.open{
+  border:0;
+  border-radius:7px;
+  padding:9px 12px;
+  cursor:pointer;
+  text-decoration:none;
+  font-size:12px
+}
+.open{background:var(--accent);color:#171717}
+.actions button{background:#343e53;color:white}
+.actions button.active{background:#267b59}
+
+.empty{
+  color:var(--muted);
+  padding:30px;
+  text-align:center;
+  grid-column:1/-1;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:12px
+}
+.note{
+  font-size:11px;
+  color:var(--muted);
+  line-height:1.5
+}
+footer{
+  padding:25px;
+  text-align:center;
+  color:var(--muted);
+  font-size:12px
+}
+
+@media(max-width:750px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .filters{grid-template-columns:1fr}
+}
+@media(max-width:400px){
+  .stats{grid-template-columns:1fr}
+}
 </style>
 </head>
+
 <body>
 <header>
-<h1>🎄 AVENT <span>HUNTER</span> 2026</h1>
-<p>Ton radar personnel des jeux concours et calendriers de l'Avent.</p>
+  <h1>🎄 AVENT <span>HUNTER</span> 2026</h1>
+  <p>Ton radar personnel des jeux concours toute l'année.</p>
 </header>
 
 <main>
+
 <section class="stats">
-<div class="stat"><strong id="total">–</strong><small>Concours détectés</small></div>
-<div class="stat"><strong id="high">–</strong><small>Scores prioritaires (75+)</small></div>
-<div class="stat"><strong id="known">–</strong><small>Concurrences évaluables</small></div>
-<div class="stat"><strong id="saved">0</strong><small>Concours sauvegardés</small></div>
+  <div class="stat">
+    <strong id="total">–</strong>
+    <small>Concours détectés</small>
+  </div>
+  <div class="stat">
+    <strong id="high">–</strong>
+    <small>Priorité 1 : plus de 5 %</small>
+  </div>
+  <div class="stat">
+    <strong id="medium">–</strong>
+    <small>Priorité 2 : 1 à 5 %</small>
+  </div>
+  <div class="stat">
+    <strong id="saved">0</strong>
+    <small>Favoris sauvegardés</small>
+  </div>
+</section>
+
+<section class="tabs">
+  <button class="tab p1 active" data-tab="1">
+    🟢 Priorité 1 · Plus de 5 %
+  </button>
+  <button class="tab p2" data-tab="2">
+    🟡 Priorité 2 · 1 à 5 %
+  </button>
+  <button class="tab" data-tab="saved">
+    ⭐ Mes favoris
+  </button>
 </section>
 
 <section class="filters">
-<input id="search" placeholder="🔎 Rechercher un concours...">
-<select id="category">
-<option value="">Toutes les catégories</option>
-<option>High-tech</option>
-<option>Argent et bons d'achat</option>
-<option>Voyages et séjours</option>
-<option>Électroménager</option>
-<option>Jeux vidéo</option>
-<option>Autres</option>
-</select>
-<select id="sort">
-<option value="interest">Meilleur score d'intérêt</option>
-<option value="comments">Moins de commentaires</option>
-<option value="probability">Meilleures chances théoriques</option>
-<option value="recent">Plus récents</option>
-</select>
+  <input id="search" placeholder="🔎 Rechercher un concours...">
+
+  <select id="category">
+    <option value="">Toutes les catégories</option>
+    <option>High-tech</option>
+    <option>Argent et bons d'achat</option>
+    <option>Voyages et séjours</option>
+    <option>Électroménager</option>
+    <option>Jeux vidéo</option>
+    <option>Autres</option>
+  </select>
+
+  <select id="sort">
+    <option value="interest">Meilleur score d'intérêt</option>
+    <option value="probability">Meilleures chances</option>
+    <option value="comments">Moins de commentaires</option>
+    <option value="recent">Plus récents</option>
+  </select>
 </section>
 
-<div id="list"><div class="empty">Chargement des concours...</div></div>
+<div id="list">
+  <div class="empty">Chargement des concours...</div>
+</div>
+
+<p class="note">
+  Les probabilités sont indicatives et dépendent des nombres de participants
+  et de gagnants annoncés dans les sources. Elles ne constituent pas une
+  garantie de gain.
+</p>
+
 </main>
 
 <footer>
-Avent Hunter 2026 · Analyse des sources publiques ·
-Données actualisées après chaque scan
+  Avent Hunter 2026 · Analyse des sources publiques ·
+  Actualisation après chaque scan
 </footer>
 
 <script>
-let contests=[];
-let saved=JSON.parse(localStorage.getItem("ah_saved")||"[]");
+let contests = [];
+let currentTab = "1";
+
+let saved = JSON.parse(localStorage.getItem("ah_saved") || "[]");
 
 function esc(value){
- return String(value??"").replace(/[&<>"']/g,c=>({
- "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
- })[c]);
+  return String(value ?? "").replace(/[&<>"']/g,c=>({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[c]);
 }
 
 function safeUrl(value){
- try{
-  const u=new URL(value);
-  return ["http:","https:"].includes(u.protocol)?u.href:"#";
- }catch{return "#";}
+  try{
+    const u = new URL(value);
+    return ["http:","https:"].includes(u.protocol) ? u.href : "#";
+  }catch{
+    return "#";
+  }
 }
 
 function number(value){
- return Number.isFinite(Number(value))?Number(value):null;
+  if(value === null || value === undefined || value === "") return null;
+  const n = Number(value);
+  return Number.isFinite(n) ? n : null;
 }
 
-function updateStats(){
- document.getElementById("total").textContent=contests.length;
- document.getElementById("high").textContent=
-  contests.filter(x=>(number(x.interest_score)??0)>=75).length;
- document.getElementById("known").textContent=
-  contests.filter(x=>x.comments_count!==null &&
-   x.comments_count!==undefined &&
-   x.winners_count!==null &&
-   x.winners_count!==undefined).length;
- document.getElementById("saved").textContent=saved.length;
+function getProbability(x){
+  return number(x.theoretical_probability_percent);
 }
 
-function toggleSaved(id){
- saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];
- localStorage.setItem("ah_saved",JSON.stringify(saved));
- updateStats();
- render();
+function getScore(x){
+  return number(x.interest_score) ?? number(x.score) ?? 0;
 }
 
-function competitionClass(level){
- if(level==="Faible")return "good";
- if(level==="Modérée")return "medium";
- if(level==="Élevée"||level==="Très élevée")return "bad";
- return "unknown";
+function getPriority(x){
+  const score = getScore(x);
+  const probability = getProbability(x);
+
+  if(score < 75 || probability === null || probability < 1){
+    return 0;
+  }
+
+  if(probability > 5) return 1;
+  return 2;
+}
+
+function getParticipants(x){
+  return number(x.participants_count) ?? number(x.participants);
+}
+
+function getWinners(x){
+  return number(x.winners_count) ?? number(x.winners);
+}
+
+function getComments(x){
+  return number(x.comments_count) ?? number(x.comments);
 }
 
 function formatNumber(value){
- const n=number(value);
- return n===null?"Inconnu":n.toLocaleString("fr-FR");
+  return value === null
+    ? "Inconnu"
+    : value.toLocaleString("fr-FR");
+}
+
+function updateStats(){
+  document.getElementById("total").textContent = contests.length;
+
+  document.getElementById("high").textContent =
+    contests.filter(x => getPriority(x) === 1).length;
+
+  document.getElementById("medium").textContent =
+    contests.filter(x => getPriority(x) === 2).length;
+
+  document.getElementById("saved").textContent = saved.length;
+}
+
+function toggleSaved(id){
+  saved = saved.includes(id)
+    ? saved.filter(x => x !== id)
+    : [...saved,id];
+
+  localStorage.setItem("ah_saved",JSON.stringify(saved));
+
+  updateStats();
+  render();
+}
+
+function competitionClass(level){
+  if(level === "Faible") return "good";
+  if(level === "Modérée") return "medium";
+  if(level === "Élevée" || level === "Très élevée") return "bad";
+  return "unknown";
 }
 
 function render(){
- const q=document.getElementById("search").value.toLowerCase();
- const cat=document.getElementById("category").value;
- const sort=document.getElementById("sort").value;
+  const q = document.getElementById("search").value.toLowerCase();
+  const cat = document.getElementById("category").value;
+  const sort = document.getElementById("sort").value;
 
- let filtered=contests.filter(x=>
-  (!cat||x.category===cat)&&
-  ((x.title||"")+" "+(x.description||"")).toLowerCase().includes(q)
- );
+  let filtered = contests.filter(x => {
+    const priority = getPriority(x);
+    const id = String(x.id || x.url || "");
 
- filtered.sort((a,b)=>{
-  if(sort==="comments"){
-   const av=number(a.comments_count);
-   const bv=number(b.comments_count);
-   if(av===null)return 1;
-   if(bv===null)return -1;
-   return av-bv;
-  }
-  if(sort==="probability"){
-   const av=number(a.theoretical_probability_percent);
-   const bv=number(b.theoretical_probability_percent);
-   if(av===null)return 1;
-   if(bv===null)return -1;
-   return bv-av;
-  }
-  if(sort==="recent"){
-   return new Date(b.found_at||0)-new Date(a.found_at||0);
-  }
-  return (number(b.interest_score)??0)-(number(a.interest_score)??0);
- });
+    const tabMatch = currentTab === "saved"
+      ? saved.includes(id) && priority !== 0
+      : priority === Number(currentTab);
 
- const list=document.getElementById("list");
+    const categoryMatch = !cat || x.category === cat;
 
- if(!filtered.length){
-  list.innerHTML='<div class="empty">Aucun concours correspondant.</div>';
-  return;
- }
+    const text = ((x.title || "") + " " + (x.description || "")).toLowerCase();
+    const searchMatch = text.includes(q);
 
- list.innerHTML=filtered.map(x=>{
-  const id=String(x.id||x.url||"");
-  const isSaved=saved.includes(id);
-  const level=x.competition_level||"Inconnue";
-  const probability=number(x.theoretical_probability_percent);
-  const comments=x.comments_count;
-  const winners=x.winners_count;
-  const interest=number(x.interest_score)??number(x.score)??0;
-
-  let probabilityText=probability===null
-   ?"Non calculable"
-   :probability.toLocaleString("fr-FR")+" %";
-
-  let reliability=x.statistics_reliable===true
-   ?"Statistiques vérifiées"
-   :"Estimation indicative, non vérifiée";
-
-  return `<article class="contest">
-   <span class="tag">${esc(x.category||"Autres")}</span>
-   <span class="score">${interest}/100</span>
-
-   <h3>${esc(x.title)}</h3>
-   <p>${esc(x.description||"Aucune description disponible").slice(0,240)}</p>
-
-   <div class="metrics">
-    <div class="metric">
-     <small>Commentaires détectés</small>
-     <strong>${formatNumber(comments)}</strong>
-    </div>
-    <div class="metric">
-     <small>Gagnants annoncés</small>
-     <strong>${formatNumber(winners)}</strong>
-    </div>
-    <div class="metric">
-     <small>Niveau de concurrence</small>
-     <strong class="${competitionClass(level)}">${esc(level)}</strong>
-    </div>
-    <div class="metric">
-     <small>Chance théorique</small>
-     <strong>${probabilityText}</strong>
-    </div>
-   </div>
-
-   <p class="note">${reliability}</p>
-   <p>Source : ${esc(x.source||"Inconnue")}<br>
-   Détecté : ${esc(x.found_at||"Date inconnue").slice(0,10)}</p>
-
-   <div class="actions">
-    <a class="open" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">Voir le concours ↗</a>
-    <button class="${isSaved?"active":""}" data-save-id="${esc(id)}">
-     ${isSaved?"★ Sauvegardé":"☆ Sauvegarder"}
-    </button>
-   </div>
-  </article>`;
- }).join("");
-
- list.querySelectorAll("[data-save-id]").forEach(button=>{
-  button.addEventListener("click",()=>{
-   toggleSaved(button.dataset.saveId);
+    return tabMatch && categoryMatch && searchMatch;
   });
- });
+
+  filtered.sort((a,b) => {
+    if(sort === "comments"){
+      const av = getComments(a);
+      const bv = getComments(b);
+      if(av === null) return 1;
+      if(bv === null) return -1;
+      return av - bv;
+    }
+
+    if(sort === "probability"){
+      return (getProbability(b) ?? -1) - (getProbability(a) ?? -1);
+    }
+
+    if(sort === "recent"){
+      return new Date(b.found_at || 0) - new Date(a.found_at || 0);
+    }
+
+    return getScore(b) - getScore(a);
+  });
+
+  const list = document.getElementById("list");
+
+  if(!filtered.length){
+    const message = currentTab === "saved"
+      ? "Aucun favori correspondant. Ajoute des concours avec le bouton ☆ Sauvegarder."
+      : "Aucun concours ne correspond à cette priorité pour le moment. Le scanner ajoutera les nouveaux résultats lors de ses prochains passages.";
+
+    list.innerHTML = `<div class="empty">${message}</div>`;
+    return;
+  }
+
+  list.innerHTML = filtered.map(x => {
+    const id = String(x.id || x.url || "");
+    const isSaved = saved.includes(id);
+
+    const priority = getPriority(x);
+    const probability = getProbability(x);
+    const participants = getParticipants(x);
+    const winners = getWinners(x);
+    const comments = getComments(x);
+    const interest = getScore(x);
+
+    const level = x.competition_level || "Inconnue";
+
+    const probabilityText = probability === null
+      ? "Non calculable"
+      : probability.toLocaleString("fr-FR") + " %";
+
+    const priorityLabel = priority === 1
+      ? "🟢 PRIORITÉ 1 · Plus de 5 %"
+      : "🟡 PRIORITÉ 2 · 1 à 5 %";
+
+    const reliability = x.statistics_reliable === true
+      ? "Chiffres annoncés dans la source · probabilité indicative"
+      : "Statistiques non confirmées";
+
+    return `
+    <article class="contest">
+
+      <span class="tag">${esc(x.category || "Autres")}</span>
+      <span class="score">${interest}/100</span>
+
+      <div class="priority ${priority === 1 ? "priority1" : "priority2"}">
+        ${priorityLabel}
+      </div>
+
+      <h3>${esc(x.title || "Concours sans titre")}</h3>
+
+      <p>${esc(x.description || "Aucune description disponible").slice(0,240)}</p>
+
+      <div class="metrics">
+
+        <div class="metric">
+          <small>Participants annoncés</small>
+          <strong>${formatNumber(participants)}</strong>
+        </div>
+
+        <div class="metric">
+          <small>Gagnants annoncés</small>
+          <strong>${formatNumber(winners)}</strong>
+        </div>
+
+        <div class="metric">
+          <small>Commentaires détectés</small>
+          <strong>${formatNumber(comments)}</strong>
+        </div>
+
+        <div class="metric">
+          <small>Chance théorique</small>
+          <strong>${probabilityText}</strong>
+        </div>
+
+      </div>
+
+      <p class="note">${reliability}</p>
+
+      <p>
+        Niveau de concurrence :
+        <strong class="${competitionClass(level)}">${esc(level)}</strong>
+        <br>
+        Source : ${esc(x.source || "Inconnue")}
+        <br>
+        Détecté : ${esc(x.found_at || "Date inconnue").slice(0,10)}
+      </p>
+
+      <div class="actions">
+
+        <a class="open"
+           href="${esc(safeUrl(x.url))}"
+           target="_blank"
+           rel="noopener noreferrer">
+          Voir le concours ↗
+        </a>
+
+        <button class="${isSaved ? "active" : ""}"
+                data-save-id="${esc(id)}">
+          ${isSaved ? "★ Sauvegardé" : "☆ Sauvegarder"}
+        </button>
+
+      </div>
+    </article>`;
+  }).join("");
+
+  list.querySelectorAll("[data-save-id]").forEach(button => {
+    button.addEventListener("click",() => {
+      toggleSaved(button.dataset.saveId);
+    });
+  });
 }
+
+document.querySelectorAll("[data-tab]").forEach(button => {
+  button.addEventListener("click",() => {
+    currentTab = button.dataset.tab;
+
+    document.querySelectorAll("[data-tab]").forEach(tab => {
+      tab.classList.toggle("active",tab === button);
+    });
+
+    render();
+  });
+});
 
 document.getElementById("search").addEventListener("input",render);
 document.getElementById("category").addEventListener("change",render);
 document.getElementById("sort").addEventListener("change",render);
 
 async function load(){
- try{
-  const response=await fetch("data/contests.json?refresh="+Date.now());
-  if(!response.ok)throw Error("Fichier indisponible");
-  const data=await response.json();
-  if(!Array.isArray(data))throw Error("Format incorrect");
+  try{
+    const response = await fetch("data/contests.json?refresh=" + Date.now());
 
-  contests=data;
-  updateStats();
-  render();
- }catch(e){
-  document.getElementById("list").innerHTML=
-  '<div class="empty">Impossible de charger les concours. Réessaie dans quelques instants.</div>';
- }
+    if(!response.ok) throw Error("Fichier indisponible");
+
+    const data = await response.json();
+
+    if(!Array.isArray(data)) throw Error("Format incorrect");
+
+    contests = data;
+
+    updateStats();
+    render();
+
+  }catch(e){
+    document.getElementById("list").innerHTML =
+      '<div class="empty">Impossible de charger les concours. Réessaie dans quelques instants.</div>';
+  }
 }
 
 load();
