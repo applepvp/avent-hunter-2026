@@ -35,5 +35,208 @@
   "Courcelles": [
     48.3732096,
     6.0376277
-  ]
+  ],
+  "Paris": [
+    48.8588897,
+    2.320041
+  ],
+  "Lourdes": [
+    43.0940904,
+    -0.0464975
+  ],
+  "Laubadère": [
+    43.2455641,
+    0.0634927
+  ],
+  "St": [
+    43.6977174,
+    7.2753831
+  ],
+  "Confolens": [
+    46.0150236,
+    0.6728934
+  ],
+  "Confolens    Le Populaire": null,
+  "Connerré": [
+    48.0604578,
+    0.4933923
+  ],
+  "Narbonne": [
+    43.1837757,
+    3.0041906
+  ],
+  "Bellac": [
+    46.1206219,
+    1.0500627
+  ],
+  "Saint-Omer": [
+    50.7515771,
+    2.2534183
+  ],
+  "Strasbourg": [
+    48.584614,
+    7.7507127
+  ],
+  "Chartres": [
+    48.4438601,
+    1.4881434
+  ],
+  "Chartres    L’Écho Républicain": null,
+  "Nevers": [
+    46.9876601,
+    3.1577203
+  ],
+  "Béthune": [
+    50.5309351,
+    2.6389115
+  ],
+  "Béthune    Nord Littoral": null,
+  "Vannes... À Auray": [
+    47.7038408,
+    -2.9541075
+  ],
+  "Trouville": [
+    49.3679823,
+    0.0809113
+  ],
+  "Trouville    Actu.fr": null,
+  "Saint-Saulge": [
+    47.1047883,
+    3.5145038
+  ],
+  "Ma Boulangerie Café": [
+    47.2670719,
+    -2.2534617
+  ],
+  "Loches": [
+    47.1281692,
+    0.9979549
+  ],
+  "Sablé-sur-Sarthe": [
+    47.8400712,
+    -0.3352048
+  ],
+  "Bercy Village": [
+    48.8330311,
+    2.3863995
+  ],
+  "Bercy Village    World": null,
+  "Bailleul": [
+    50.7396668,
+    2.7349286
+  ],
+  "Rouen": [
+    49.4404591,
+    1.0939658
+  ],
+  "Paris    Journal": [
+    48.8884298,
+    2.3328404
+  ],
+  "Rezé": [
+    47.1905456,
+    -1.5695287
+  ],
+  "Rezé    Ouest-France": null,
+  "Brunstatt": [
+    47.7165607,
+    7.3294114
+  ],
+  "Saint-Brevin": [
+    47.2385737,
+    -2.1556206
+  ],
+  "Champsac": [
+    45.7009227,
+    0.9563524
+  ],
+  "Nantes    Ouest-France": [
+    47.2339108,
+    -1.6606437
+  ],
+  "Coulommiers": [
+    48.8121301,
+    3.0843818
+  ],
+  "Villiers-Saint-Frédéric": [
+    48.8196898,
+    1.8914159
+  ],
+  "Argenton": [
+    48.74289,
+    -0.0223386
+  ],
+  "Rue": [
+    50.272874,
+    1.6673051
+  ],
+  "Rue    Actu.fr": null,
+  "Maîche": [
+    47.2520567,
+    6.800917
+  ],
+  "Mondeville": [
+    49.1770906,
+    -0.3200702
+  ],
+  "Bordeaux  Le Moko Coffee": null,
+  "Bordeaux": [
+    44.841225,
+    -0.5800364
+  ],
+  "Bordeaux  Moko Coffee": null,
+  "Concarneau": [
+    47.8757017,
+    -3.9223889
+  ],
+  "Lyon": [
+    45.7578137,
+    4.8320114
+  ],
+  "Lyon    Lyon Demain": null,
+  "Bordeaux  Un": [
+    48.4384028,
+    1.4522606
+  ],
+  "Bordeaux    Bouger": null,
+  "Paris    Le Figaro": null,
+  "Paris  Les": [
+    48.8534015,
+    2.3487885
+  ],
+  "Périgueux": [
+    45.1840214,
+    0.7160392
+  ],
+  "Périgueux    Sud Ouest": [
+    45.1842752,
+    0.7111049
+  ],
+  "Châteaubriant": [
+    47.7194057,
+    -1.3757282
+  ],
+  "Noël": [
+    44.7018407,
+    0.6756442
+  ],
+  "Noël    Le Télégramme": null,
+  "La Meilleure Boulangerie": [
+    49.0989193,
+    2.5221672
+  ],
+  "Lille": [
+    50.6365654,
+    3.0635282
+  ],
+  "Mulhouse": [
+    47.7467233,
+    7.3389937
+  ],
+  "Limoges": [
+    45.8354243,
+    1.2644847
+  ],
+  "Noël Valeur": null,
+  "Metz Participer": null
 }
