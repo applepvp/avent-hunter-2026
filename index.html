@@ -449,6 +449,13 @@ function render(){
     const interest = getScore(x);
 
     const level = x.competition_level || "Inconnue";
+    const directInstagram = x.instagram_url || x.instagram_profile_url;
+    const contestLink = directInstagram || x.url;
+    const contestLinkLabel = x.instagram_url
+      ? "Ouvrir la publication Instagram ↗"
+      : x.instagram_profile_url
+        ? "Ouvrir le compte Instagram ↗"
+        : "Voir la fiche source ↗";
 
     const probabilityText = probability === null
       ? "Non calculable"
@@ -524,10 +531,10 @@ function render(){
       <div class="actions">
 
         <a class="open"
-           href="${esc(safeUrl(x.url))}"
+           href="${esc(safeUrl(contestLink))}"
            target="_blank"
            rel="noopener noreferrer">
-          Voir le concours ↗
+          ${contestLinkLabel}
         </a>
 
         <button class="${isSaved ? "active" : ""}"
