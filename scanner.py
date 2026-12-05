@@ -102,6 +102,45 @@ def fetch(url):
         return response.read()
 
 
+
+
+def extract_instagram_links(html):
+    """Extrait les liens Instagram directs présents dans une fiche concours."""
+    if not html:
+        return None, None
+    decoded = unescape(html).replace("\\/", "/")
+    urls = re.findall(
+        r'''https?://(?:www\.)?instagram\.com/[A-Za-z0-9._/-]+/?(?:\?[^\s"'<>]*)?''',
+        decoded,
+        re.IGNORECASE
+    )
+    post_url = None
+    profile_url = None
+    for raw in urls:
+        url = raw.rstrip(".,;:!?)")
+        url = url.split("&amp;")[0]
+        path = urllib.parse.urlparse(url).path.strip("/")
+        if not path or path.lower().startswith(("accounts/", "explore/", "about/")):
+            continue
+        parts = path.split("/")
+        if parts[0].lower() in {"p", "reel", "reels", "tv"} and len(parts) > 1:
+            post_url = "https://www.instagram.com/" + "/".join(parts[:2]) + "/"
+            break
+        if profile_url is None and len(parts) == 1:
+            profile_url = "https://www.instagram.com/" + parts[0] + "/"
+    return post_url, profile_url
+
+
+def enrich_instagram_link(contest_url):
+    """Ouvre la fiche agrégateur et cherche son lien Instagram d'origine."""
+    try:
+        html = fetch(contest_url).decode("utf-8", errors="replace")
+        return extract_instagram_links(html)
+    except Exception as error:
+        print(f"[INSTAGRAM] Impossible d'extraire le lien depuis {contest_url}: {error}")
+        return None, None
+
+
 def google_url(query):
     params = urllib.parse.urlencode({
         "q": query,
@@ -610,7 +649,19 @@ def scrape_jcg_pages(config):
         ET.SubElement(node, "title").text = result["title"]
         ET.SubElement(node, "link").text = result["link"]
         ET.SubElement(node, "description").text = result["description"]
-    return parse_feed(ET.tostring(root, encoding="utf-8"), "JeuxConcoursGratuits", config)
+    parsed = parse_feed(ET.tostring(root, encoding="utf-8"), "JeuxConcoursGratuits", config)
+
+    # La fiche JCG contient le lien vers la publication Instagram d'origine.
+    # On enrichit un lot limité à chaque passage pour ne pas surcharger le site.
+    for contest in parsed[:40]:
+        post_url, profile_url = enrich_instagram_link(contest["url"])
+        contest["instagram_url"] = post_url
+        contest["instagram_profile_url"] = profile_url
+        if not post_url and not profile_url:
+            print(f"[INSTAGRAM] Aucun lien direct trouvé : {contest['title']}")
+        time.sleep(0.35)
+
+    return parsed
 
 
 def main():
