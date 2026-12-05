@@ -107,7 +107,22 @@ for contest in eligible:
             f" à {contest.get('local_distance_km')} km de "
             f"{escape(str(contest.get('local_reference_city') or ''))}"
         )
-    link = escape(contest.get("url", ""), quote=True)
+    instagram_post = contest.get("instagram_url")
+    instagram_profile = contest.get("instagram_profile_url")
+    direct_instagram = instagram_post or instagram_profile
+
+    # Pour les fiches de l'agrégateur Instagram, ne plus envoyer le lien du blog
+    # si aucun lien Instagram direct n'a pu être extrait : la fiche sera réessayée.
+    if contest.get("source") == "JeuxConcoursGratuits" and not direct_instagram:
+        continue
+
+    destination = direct_instagram or contest.get("url", "")
+    link = escape(destination, quote=True)
+    link_label = (
+        "Ouvrir la publication Instagram" if instagram_post
+        else "Ouvrir le compte Instagram" if instagram_profile
+        else "Ouvrir le concours"
+    )
 
     message = (
         "🎁 <b>AVENT HUNTER — NOUVEAU CONCOURS</b>\n\n"
@@ -117,7 +132,7 @@ for contest in eligible:
         f"{prize_text}{local_text}\n"
         f"📁 Catégorie : {category}\n"
         f"🔎 Source : {escape(str(contest.get('source', 'Inconnue')))}\n\n"
-        f'<a href="{link}">Voir le concours</a>'
+        f'<a href="{link}">{link_label}</a>'
     )
 
     send_message(message)
