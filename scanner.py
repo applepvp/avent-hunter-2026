@@ -532,6 +532,7 @@ def parse_feed(content, source, config=None):
         )
 
         text = title + " " + description
+        instagram_post, instagram_profile = extract_instagram_links(link + " " + description)
 
         comments, winners, participants = extract_statistics(text)
 
@@ -550,6 +551,8 @@ def parse_feed(content, source, config=None):
             "url": link,
             "description": description[:1000],
             "source": source,
+            "instagram_url": instagram_post,
+            "instagram_profile_url": instagram_profile,
 
             "category": classify(text),
 
@@ -717,6 +720,11 @@ def main():
         if item["url"] not in by_url:
             by_url[item["url"]] = item
             found += 1
+        else:
+            # Complète les anciennes fiches quand le lien Instagram devient disponible.
+            for field in ("instagram_url", "instagram_profile_url"):
+                if item.get(field):
+                    by_url[item["url"]][field] = item[field]
 
     results = list(by_url.values())
 
