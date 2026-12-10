@@ -454,5 +454,41 @@
   "Beaufort-en-Vallée": [
     47.431256,
     -0.2124557
-  ]
+  ],
+  "Gramat": [
+    44.7789948,
+    1.723394
+  ],
+  "Chambéry Valeur": null,
+  "Chambéry Participer": null,
+  "Bordeaux Valeur": null,
+  "Plaisir Valeur": null,
+  "Plaisir Participer": null,
+  "Hochfelden Valeur": null,
+  "Hochfelden Participer": null,
+  "Val Cenis": [
+    45.2763451,
+    6.8649827
+  ],
+  "Val-Cenis Participer": null,
+  "Quiberon Participer": null,
+  "La Rochelle Valeur": null,
+  "Caen Valeur": null,
+  "Chamonix": [
+    45.9230969,
+    6.8700009
+  ],
+  "Chamonix-Mont-Blanc Participer": null,
+  "Day": [
+    49.4953585,
+    4.6898703
+  ],
+  "Lyon Valeur": null,
+  "Nîmes": [
+    43.8374249,
+    4.3600687
+  ],
+  "Rennes Valeur": null,
+  "Rennes Participer": null,
+  "Nantes Participer": null
 }
