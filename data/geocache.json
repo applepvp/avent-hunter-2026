@@ -528,5 +528,36 @@
     -2.7599079
   ],
   "Vannes Participer": null,
-  "Le Havre Participer": null
+  "Le Havre Participer": null,
+  "Tea": [
+    46.1446829,
+    5.2774352
+  ],
+  "Maillezais": [
+    46.3712942,
+    -0.7391873
+  ],
+  "Maillezais    Ouest-France": null,
+  "Rodez": [
+    44.3511408,
+    2.5728493
+  ],
+  "Clermont-Ferrand": [
+    45.7774551,
+    3.0819427
+  ],
+  "Saint-Louis Participer": null,
+  "Saint-Lary": [
+    42.816936,
+    0.3219538
+  ],
+  "Strasbourg Valeur": null,
+  "Saint-Denis Valeur": null,
+  "Saint-Denis Participer": null,
+  "Saint-Paul-de-Vence Participer": null,
+  "Dijon": [
+    47.3215806,
+    5.0414701
+  ],
+  "Dijon Participer": null
 }
