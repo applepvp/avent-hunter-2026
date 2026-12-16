@@ -606,5 +606,22 @@
   "Gap Valeur": null,
   "Morestel Valeur": null,
   "Paris Participer Recevez": null,
-  "Valence Participer": null
+  "Valence Participer": null,
+  "Escalquens": [
+    43.51833,
+    1.5620474
+  ],
+  "Boulogne-sur-Mer": [
+    50.7259985,
+    1.6118771
+  ],
+  "Boulogne-sur-Mer    Nord Littoral": [
+    50.6947828,
+    1.5709106
+  ],
+  "Nice": [
+    43.7009358,
+    7.2683912
+  ],
+  "Nice    Tribuca.net": null
 }
