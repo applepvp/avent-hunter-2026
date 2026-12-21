@@ -753,5 +753,27 @@
   ],
   "Hyères Valeur": null,
   "Hyères Participer": null,
-  "Montpellier Valeur": null
+  "Montpellier Valeur": null,
+  "Plaisance-du-Touch": [
+    43.5650991,
+    1.2956832
+  ],
+  "Combourg": [
+    48.4104391,
+    -1.7500622
+  ],
+  "Combourg    Ouest-France": null,
+  "Amiens": [
+    49.8941708,
+    2.2956951
+  ],
+  "Paris    Le Parisien": [
+    48.8338185,
+    2.3177425
+  ],
+  "Montigny-le-Bretonneux Participer": null,
+  "Calais": [
+    50.9524769,
+    1.8538446
+  ]
 }
