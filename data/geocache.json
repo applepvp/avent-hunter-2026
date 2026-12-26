@@ -851,5 +851,15 @@
   "Bayeux Valeur": null,
   "Bayeux Participer": null,
   "Cappelle-en-Pévèle Valeur": null,
-  "Cappelle-en-Pévèle Participer": null
+  "Cappelle-en-Pévèle Participer": null,
+  "Annecy": [
+    45.8992348,
+    6.1288847
+  ],
+  "La Giettaz Valeur": null,
+  "La Giettaz Participer": null,
+  "Les Thomeaux": [
+    47.4079855,
+    1.0212476
+  ]
 }
